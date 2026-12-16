@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "musikey-finder"
+version = "0.1.0"
+description = "Python tooling for the musikey Apple Watch key-detection app (reference checks; later the analysis server)."
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+]
+
+[tool.setuptools]
+py-modules = []   # tools/ holds scripts, not an importable package

@@ -1,0 +1,69 @@
+import AVFoundation
+import Foundation
+
+/// Owns the microphone tap and the analyzer. All analysis runs on one serial queue;
+/// results are reported on that queue, so callers must hop to the main actor themselves.
+///
+/// `nonisolated` matters here: the audio tap runs on a real-time audio thread, and a
+/// main-actor-isolated closure would trap at runtime if called from there.
+nonisolated final class KeyPipeline: @unchecked Sendable {
+    private let engine = AVAudioEngine()
+    private let queue = DispatchQueue(label: "musikey.analysis")
+
+    // Touched only on `queue`.
+    private var analyzer: ChromaAnalyzer?
+    private var onUpdate: (@Sendable (KeyEstimate?, Double) -> Void)?
+    private var samplesSeen = 0
+    private var samplesAtLastReport = 0
+
+    /// Call after microphone permission has been granted.
+    func start(onUpdate: @escaping @Sendable (KeyEstimate?, Double) -> Void) throws {
+        let session = AVAudioSession.sharedInstance()
+        // .measurement turns off the system's automatic gain / voice processing,
+        // which would otherwise distort the spectrum we want to measure.
+        try session.setCategory(.record, mode: .measurement)
+        try session.setActive(true)
+
+        let input = engine.inputNode
+        let format = input.outputFormat(forBus: 0)
+        let sampleRate = format.sampleRate
+
+        queue.sync {
+            self.analyzer = ChromaAnalyzer(sampleRate: sampleRate)
+            self.onUpdate = onUpdate
+            self.samplesSeen = 0
+            self.samplesAtLastReport = 0
+        }
+
+        input.installTap(onBus: 0, bufferSize: 4096, format: format) { [weak self] buffer, _ in
+            guard let self, let channels = buffer.floatChannelData else { return }
+            // Copy out of the audio buffer right away; channel 0 is enough for key analysis.
+            let samples = Array(UnsafeBufferPointer(start: channels[0], count: Int(buffer.frameLength)))
+            self.queue.async { self.handle(samples) }
+        }
+        engine.prepare()
+        try engine.start()
+    }
+
+    func stop() {
+        engine.inputNode.removeTap(onBus: 0)
+        engine.stop()
+        try? AVAudioSession.sharedInstance().setActive(false)
+        queue.sync { self.onUpdate = nil }
+    }
+
+    private func handle(_ samples: [Float]) {
+        guard let analyzer, let onUpdate else { return }
+        analyzer.process(samples)
+        samplesSeen += samples.count
+
+        let reportEvery = Int(analyzer.sampleRate * 0.5)            // twice a second
+        guard samplesSeen - samplesAtLastReport >= reportEvery else { return }
+        samplesAtLastReport = samplesSeen
+
+        let estimate = analyzer.frameCount >= 3
+            ? KeyDetector.estimate(histogram: analyzer.histogram)
+            : nil
+        onUpdate(estimate, Double(samplesSeen) / analyzer.sampleRate)
+    }
+}
