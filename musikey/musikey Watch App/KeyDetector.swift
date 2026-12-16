@@ -18,6 +18,8 @@ nonisolated struct KeyCandidate: Equatable, Sendable {
 nonisolated struct KeyEstimate: Sendable {
     /// All 24 candidate keys, best first.
     let ranked: [KeyCandidate]
+    /// The 12-bin pitch-class histogram this estimate was computed from (not normalized).
+    let histogram: [Double]
     var best: KeyCandidate { ranked[0] }
     var runnerUp: KeyCandidate { ranked[1] }
     /// How far the winner leads the runner-up. Small = ambiguous (often relative major/minor).
@@ -47,7 +49,7 @@ nonisolated enum KeyDetector {
             }
         }
         candidates.sort { $0.score > $1.score }
-        return KeyEstimate(ranked: candidates)
+        return KeyEstimate(ranked: candidates, histogram: histogram)
     }
 
     private static func pearson(_ a: [Double], _ b: [Double]) -> Double? {

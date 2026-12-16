@@ -4,27 +4,37 @@ struct ContentView: View {
     @State private var model = KeyFinderModel()
 
     var body: some View {
-        VStack(spacing: 6) {
-            switch model.phase {
-            case .denied:
-                Text("Microphone access is off. Enable it in the Watch app on your iPhone.")
-                    .font(.footnote)
-            case .failed:
-                Text(model.errorMessage ?? "Could not start the microphone.")
-                    .font(.footnote)
-            default:
-                resultView
-            }
+        ScrollView {
+            VStack(spacing: 6) {
+                switch model.phase {
+                case .denied:
+                    Text("Microphone access is off. Enable it in the Watch app on your iPhone.")
+                        .font(.footnote)
+                case .failed:
+                    Text(model.errorMessage ?? "Could not start the microphone.")
+                        .font(.footnote)
+                default:
+                    resultView
+                }
 
-            if model.phase == .listening {
-                ProgressView(value: min(model.secondsHeard / KeyFinderModel.listenSeconds, 1))
-            }
+                if model.phase == .listening {
+                    ProgressView(value: min(model.secondsHeard / KeyFinderModel.listenSeconds, 1))
+                }
 
-            Button(model.phase == .listening ? "Stop" : "Listen") {
-                Task { await model.toggle() }
+                Button(model.phase == .listening ? "Stop" : "Listen") {
+                    Task { await model.toggle() }
+                }
+
+                if model.phase == .finished {
+                    ForEach(model.summaryLines, id: \.self) { line in
+                        Text(line)
+                            .font(.caption2)
+                            .foregroundStyle(.secondary)
+                    }
+                }
             }
+            .padding(.horizontal)
         }
-        .padding(.horizontal)
         .onDisappear { model.stop() }
     }
 

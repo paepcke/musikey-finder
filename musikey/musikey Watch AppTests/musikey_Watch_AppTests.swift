@@ -60,4 +60,26 @@ struct KeyDetectionTests {
         #expect(analyzer.frameCount == 0)
         #expect(KeyDetector.estimate(histogram: analyzer.histogram) == nil)
     }
+
+    // MARK: session log
+
+    /// A histogram shaped exactly like the Krumhansl-Kessler profile of the given key.
+    func profileHistogram(tonic: Int, mode: KeyMode) -> [Double] {
+        let profile = mode == .major ? KeyDetector.majorProfile : KeyDetector.minorProfile
+        return (0..<12).map { profile[($0 - tonic + 12) % 12] }
+    }
+
+    @Test func sessionLogSummarizesWavering() throws {
+        let log = SessionLog(directory: nil)
+        let cMajor = try #require(KeyDetector.estimate(histogram: profileHistogram(tonic: 0, mode: .major)))
+        let aMinor = try #require(KeyDetector.estimate(histogram: profileHistogram(tonic: 9, mode: .minor)))
+        log.record(seconds: 1, estimate: cMajor)
+        log.record(seconds: 2, estimate: aMinor)
+        log.record(seconds: 3, estimate: cMajor)
+        log.record(seconds: 4, estimate: cMajor)
+        let lines = log.finish()
+        #expect(lines.first == "C major 75%")
+        #expect(lines.contains("A minor 25%"))
+        #expect(log.switches == 2)
+    }
 }

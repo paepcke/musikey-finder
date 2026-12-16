@@ -10,11 +10,14 @@ final class KeyFinderModel {
     var estimate: KeyEstimate?
     var secondsHeard: Double = 0
     var errorMessage: String?
+    /// How the estimate wavered during the last session (shown after it ends).
+    var summaryLines: [String] = []
 
     /// Listening stops by itself after this long.
     static let listenSeconds = 20.0
 
     private let pipeline = KeyPipeline()
+    private var log: SessionLog?
 
     func toggle() async {
         if phase == .listening { stop() } else { await start() }
@@ -28,11 +31,13 @@ final class KeyFinderModel {
         estimate = nil
         secondsHeard = 0
         errorMessage = nil
+        summaryLines = []
         do {
             try pipeline.start { [weak self] estimate, seconds in
                 // Called on the analysis queue: hop to the main actor.
                 Task { @MainActor in self?.apply(estimate, seconds) }
             }
+            log = SessionLog()
             phase = .listening
         } catch {
             errorMessage = error.localizedDescription
@@ -43,13 +48,18 @@ final class KeyFinderModel {
     func stop() {
         guard phase == .listening else { return }
         pipeline.stop()
+        summaryLines = log?.finish() ?? []
+        log = nil
         phase = estimate == nil ? .idle : .finished
     }
 
     private func apply(_ newEstimate: KeyEstimate?, _ seconds: Double) {
         guard phase == .listening else { return }       // ignore stragglers after stop
         secondsHeard = seconds
-        if let newEstimate { estimate = newEstimate }
+        if let newEstimate {
+            estimate = newEstimate
+            log?.record(seconds: seconds, estimate: newEstimate)
+        }
         if seconds >= Self.listenSeconds { stop() }
     }
 }
