@@ -67,3 +67,19 @@ __pycache__/
 *.pyc
 *.egg-info/
 .env
+
+# Test audio corpora (large; keep out of git, re-downloadable)
+test_music/**/*.wav
+test_music/**/*.ogg
+test_music/**/*.mp3
+test_music/**/*.flac
+test_music/**/*.zip
+test_music/**/__MACOSX/
+test_music/gtzan/keys_lerch/
+test_music/gtzan/keys_visal/
+
+# SwiftPM build output
+.build/
+
+# GTZAN bookkeeping files
+test_music/gtzan/audio/_marsyas_mf/
