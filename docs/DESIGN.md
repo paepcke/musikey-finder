@@ -130,3 +130,30 @@ Results (MIREX = exact 1.0, fifth 0.5, relative 0.3, parallel 0.2):
 - **Open items:** test on a real Apple Watch SE 3 (Developer Mode, deployment target 26.6); the Vultr "second opinion"
   server; classical ground truth with mode labels (GTZAN classical has family labels only); the app's probabilities
   are calibrated on GTZAN, so expect the 0.4 confidence threshold to move on other music.
+
+### Real-watch test (Apple Watch SE 3): pending (2026-12-17)
+
+Status: not done. The simulator results (speaker -> Mac microphone -> watch simulator) and the held-out GTZAN test
+stand; what the real watch would add is its own microphone path.
+
+What was done: team ID 64KHSF28Y7 is set on all targets; iPhone 14 Pro (iOS 27.3) has Developer Mode on and shows as
+`connected` in `xcrun devicectl list devices`; the iPhone was registered to the developer account on the first build.
+
+What blocked it:
+- The `musikey` target is a Watch-only container (`ITSWatchOnlyContainer`); running its scheme fails with
+  "WatchOnlyAppContainerNotInstallable". The `musikey Watch App` scheme must be run, with the physical watch as destination.
+- The physical watch never appears: not under Devices in Product > Destination, not in Device Hub, and not in
+  `xcrun devicectl list devices` (only simulators and the iPhone). The watch's Settings > Privacy & Security shows no
+  Developer Mode item, which only appears after Xcode has connected to the watch.
+- The iPhone's Watch app keeps showing "Finish Setting Up Your Apple Watch"; tapping it opens a black screen that
+  dismisses without error. The watch (watchOS 27.3) also asked to sign in to the Apple Account again.
+- Tried without success: Developer Mode on the iPhone, restarting iPhone, watch and Xcode, removing sparky from the
+  iPhone's Developer > Paired Computers and re-trusting, keeping the watch awake and near the iPhone, checking that
+  the iPad shows as `available (paired)` (so sparky reaches devices over the network).
+- Wi-Fi and Bluetooth on the Mac are reportedly needed for Xcode to detect a watch. Other Xcode 27 users report
+  the same symptom (watch absent from devicectl, no Developer Mode item) on Apple's developer forums.
+
+Next step if wanted: unpair and re-pair the watch (Watch app > All Watches > Unpair; restore from the backup that iOS
+makes), then re-check `devicectl list devices`; the Developer Mode toggle should appear once a watch row shows up. Install via
+the `musikey Watch App` scheme. Logs come back through Device Hub or Xcode > installed apps > Download Container
+(the app writes `musikey-*.tsv` into its Documents folder); copy them to `tools/data/` and add rows to `sessions.csv`.
