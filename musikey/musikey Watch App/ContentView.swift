@@ -36,19 +36,29 @@ struct ContentView: View {
             .padding(.horizontal)
         }
         .onDisappear { model.stop() }
+        .task {
+            // Test hook: `xcrun simctl launch <udid> <bundle id> -autolisten` starts listening without a tap.
+            if ProcessInfo.processInfo.arguments.contains("-autolisten"), model.phase == .idle {
+                await model.start()
+            }
+        }
     }
 
     @ViewBuilder
     private var resultView: some View {
         if let estimate = model.estimate {
-            Text(estimate.best.name)
+            Text(estimate.isConfident ? estimate.best.name : estimate.best.name + "?")
                 .font(.title2.bold())
+                .foregroundStyle(estimate.isConfident ? Color.primary : Color.orange)
                 .minimumScaleFactor(0.6)
                 .lineLimit(1)
             Text("or \(estimate.runnerUp.name)")
                 .font(.footnote)
                 .foregroundStyle(.secondary)
-            Text(String(format: "r %.2f, lead %.2f", estimate.best.score, estimate.margin))
+            Text("\(estimate.isConfident ? "" : "unsure, ")votes \(estimate.agreement)/\(estimate.votes.count)")
+                .font(.caption2)
+                .foregroundStyle(estimate.isConfident ? Color.secondary : Color.orange)
+            Text(String(format: "p %.2f, lead %.2f", estimate.best.score, estimate.margin))
                 .font(.caption2)
                 .foregroundStyle(.secondary)
         } else {

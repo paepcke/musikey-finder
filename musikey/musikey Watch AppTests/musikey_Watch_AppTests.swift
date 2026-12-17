@@ -82,4 +82,34 @@ struct KeyDetectionTests {
         #expect(lines.contains("A minor 25%"))
         #expect(log.switches == 2)
     }
+
+    // MARK: regression tests from real recordings (final histograms of logged sessions, tools/data/)
+
+    /// Fauré, Cantique de Jean Racine (D-flat major). Krumhansl alone says A-flat major (the dominant);
+    /// Temperley and Aarden-Essen say D-flat major, and the vote must side with them.
+    @Test func faureHistogramVotesForDFlatMajor() throws {
+        let histogram: [Double] = [0.1063, 0.0840, 0.0451, 0.0698, 0.0315, 0.1183, 0.1066, 0.0514, 0.2148, 0.0604, 0.0686, 0.0430]
+        let estimate = try #require(KeyDetector.estimate(histogram: histogram))
+        #expect(estimate.best.tonic == 1 && estimate.best.mode == .major)
+        #expect(estimate.isConfident)
+        #expect(estimate.agreement == 2)
+    }
+
+    /// Wayfaring Stranger (A minor): the three symbolic profile sets disagree (only one agrees with the learned
+    /// model), but the learned model names A minor. Its probability is near the confidence threshold, so we do
+    /// not assert on `isConfident`.
+    @Test func wayfaringStrangerIsAMinor() throws {
+        let histogram: [Double] = [0.0702, 0.0383, 0.1216, 0.0867, 0.0918, 0.0443, 0.0650, 0.0648, 0.0951, 0.1935, 0.0571, 0.0715]
+        let estimate = try #require(KeyDetector.estimate(histogram: histogram))
+        #expect(estimate.best.tonic == 9 && estimate.best.mode == .minor)
+        #expect(estimate.agreement == 1)
+    }
+
+    /// Sixteen Tons: a nearly flat histogram, so there is no trustworthy answer.
+    @Test func sixteenTonsIsUnsure() throws {
+        let histogram: [Double] = [0.0741, 0.0590, 0.0815, 0.0711, 0.0524, 0.0572, 0.1141, 0.0975, 0.1095, 0.0802, 0.0969, 0.1066]
+        let estimate = try #require(KeyDetector.estimate(histogram: histogram))
+        #expect(!estimate.isConfident)
+        #expect(estimate.best.score < KeyDetector.minProbability)
+    }
 }

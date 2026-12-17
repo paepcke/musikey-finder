@@ -13,6 +13,8 @@ nonisolated final class ChromaAnalyzer {
     let frameSize: Int
     let hopSize: Int
     let minRMS: Float
+    /// Each bin contributes |X|^magnitudeExponent (1 = plain magnitude; >1 favors strong partials).
+    let magnitudeExponent: Double
 
     private let log2n: vDSP_Length
     private let fftSetup: FFTSetup
@@ -27,12 +29,15 @@ nonisolated final class ChromaAnalyzer {
 
     /// - Parameters:
     ///   - tuningCents: how many cents the recording is sharp of A=440 (0 for now; tuning estimation comes later).
-    ///   - minFrequency/maxFrequency: analysis band. Below ~100 Hz the bins are too coarse to separate semitones.
+    ///   - minFrequency/maxFrequency: analysis band. Below ~100 Hz the bins are too coarse to separate semitones;
+    ///     above ~800 Hz overtones add more noise than information (GTZAN sweep, 2026-12-16).
+    ///   - magnitudeExponent: 1.5 beat 1.0 on the GTZAN dev and validation splits; compressing (<1) was much worse.
     init(sampleRate: Double,
          tuningCents: Double = 0,
          minFrequency: Double = 100,
-         maxFrequency: Double = 2000,
-         minRMS: Float = 0.002) {
+         maxFrequency: Double = 800,
+         minRMS: Float = 0.002,
+         magnitudeExponent: Double = 1.5) {
         let n = sampleRate >= 32_000 ? 16_384 : 8_192     // ~0.37 s at 44.1 kHz, ~3 Hz bins
         let log2n = vDSP_Length(n.trailingZeroBitCount)
         guard let setup = vDSP_create_fftsetup(log2n, FFTRadix(kFFTRadix2)) else {
@@ -42,6 +47,7 @@ nonisolated final class ChromaAnalyzer {
         self.frameSize = n
         self.hopSize = n / 2
         self.minRMS = minRMS
+        self.magnitudeExponent = magnitudeExponent
         self.log2n = log2n
         self.fftSetup = setup
         self.window = (0..<n).map { Float(0.5 - 0.5 * cos(2 * Double.pi * Double($0) / Double(n))) }
@@ -96,7 +102,7 @@ nonisolated final class ChromaAnalyzer {
         var chroma = [Double](repeating: 0, count: 12)
         for k in 1..<half {
             let pc = binToPitchClass[k]
-            if pc >= 0 { chroma[pc] += Double(power[k]).squareRoot() }
+            if pc >= 0 { chroma[pc] += pow(Double(power[k]), magnitudeExponent / 2) }     // |X|^exponent
         }
         let total = chroma.reduce(0, +)
         guard total > 0 else { return }
