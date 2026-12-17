@@ -3,16 +3,20 @@ Apple watch centered identification of tonal keys in music. Will use server as e
 
 ## Status
 Stage 1 (watch only): the app listens through the watch microphone for 20 seconds, builds a pitch-class
-histogram, and matches it against the 24 Krumhansl-Kessler key profiles. The best key, the runner-up, and
-the correlation margin are shown live. Not yet done: tuning estimation, smoothing for modulations,
-the server-side second opinion.
+histogram, and scores it against three published key-profile sets (Krumhansl-Kessler, Temperley,
+Aarden-Essen). The consensus key, the runner-up, and how many profile sets agree are shown live; when
+the sets disagree or the fit is poor the app says "unsure". Every session is logged (console, a .tsv
+file, and a summary on the watch). Not yet done: tuning estimation, bass handling, smoothing for
+modulations, the server-side second opinion.
 
 ## Layout
 ```
 musikey/                    Xcode project (watchOS 26.6+, Swift Testing)
   musikey Watch App/        app sources: ChromaAnalyzer, KeyDetector, KeyPipeline, KeyFinderModel, ContentView
   musikey Watch AppTests/   unit tests (synthetic chord progressions, no microphone needed)
-tools/                      Python reference implementation of the pipeline
+tools/                      Python reference implementation of the pipeline (musikey_ref.py),
+                            synthetic check, and the log evaluator
+  data/                     logged listening sessions (.tsv) and sessions.csv: songs, reference keys, URLs
 server/                     (planned) analysis service on the Vultr instance
 docs/                       design notes
 ```
@@ -26,9 +30,9 @@ the iPhone and the watch first.
 From the repository root, with the `musikey-finder` conda environment active:
 ```
 pip install -e .
-python tools/check_key_pipeline.py
+python tools/check_key_pipeline.py     # synthetic chords; exits non-zero if any key is wrong
+python tools/evaluate_logs.py          # re-score the logged sessions in tools/data against their reference keys
 ```
-This runs the NumPy port of the key-detection pipeline on synthetic chord progressions and exits non-zero
-if any key is detected wrongly.
+See `tools/data/README.md` for how to add a new session.
 
 See `docs/DESIGN.md` for the design.

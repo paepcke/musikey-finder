@@ -1,0 +1,44 @@
+order,wav,genre,reference,log_file,live_found,live_relation,live_pair_hit,live_r,live_votes,live_confident,offline_found,offline_relation,offline_pair_hit,offline_r,offline_votes,offline_confident,collected_at
+4,audio/rock/rock.00090.wav,rock,F major,musikey-20261216-140356.tsv,F major,exact,1,0.527,2,1,G major,other,0,0.596,1,0,2026-12-16T22:06:11
+5,audio/classical/classical.00048.wav,classical,F♯ major or its relative minor,musikey-20261216-140425.tsv,E♭ minor,pair-hit,1,0.712,1,0,E♭ minor,pair-hit,1,0.753,2,1,2026-12-16T22:06:11
+6,audio/country/country.00048.wav,country,A# major,musikey-20261216-140453.tsv,F major,fifth,0,0.763,3,1,F major,fifth,0,0.799,2,1,2026-12-16T22:06:11
+7,audio/country/country.00058.wav,country,D# major,musikey-20261216-141036.tsv,E♭ major,exact,1,0.795,3,1,E♭ major,exact,1,0.791,2,1,2026-12-16T14:20:07
+8,audio/jazz/jazz.00091.wav,jazz,F major or its relative minor,musikey-20261216-141104.tsv,D♭ major,pair-miss,0,0.547,3,1,A♭ major,pair-miss,0,0.728,1,0,2026-12-16T14:20:07
+9,audio/blues/blues.00048.wav,blues,D# minor,musikey-20261216-141133.tsv,G♯ minor,fifth,0,0.588,1,0,E♭ major,parallel,0,0.598,1,0,2026-12-16T14:20:07
+10,audio/hiphop/hiphop.00046.wav,hiphop,B minor,musikey-20261216-141202.tsv,E major,other,0,0.474,2,0,A minor,other,0,0.455,2,0,2026-12-16T14:20:07
+11,audio/rock/rock.00073.wav,rock,G minor,musikey-20261216-141230.tsv,G major,parallel,0,0.686,3,1,G major,parallel,0,0.747,3,1,2026-12-16T14:20:07
+12,audio/metal/metal.00036.wav,metal,A♭ major or its relative minor,musikey-20261216-141259.tsv,E major,pair-miss,0,0.337,2,0,E major,pair-miss,0,0.235,0,0,2026-12-16T14:20:07
+13,audio/disco/disco.00077.wav,disco,C major,musikey-20261216-141327.tsv,A minor,relative,1,0.754,3,1,A minor,relative,1,0.783,3,1,2026-12-16T14:20:07
+14,audio/pop/pop.00009.wav,pop,F# minor,musikey-20261216-141356.tsv,E major,other,0,0.665,3,1,E major,other,0,0.613,2,1,2026-12-16T14:20:07
+15,audio/reggae/reggae.00015.wav,reggae,A# major,musikey-20261216-141424.tsv,B♭ major,exact,1,0.694,3,1,B♭ major,exact,1,0.787,3,1,2026-12-16T14:20:07
+16,audio/classical/classical.00028.wav,classical,G major or its relative minor,musikey-20261216-141453.tsv,G major,pair-hit,1,0.922,3,1,G major,pair-hit,1,0.930,3,1,2026-12-16T14:20:07
+17,audio/country/country.00023.wav,country,F major,musikey-20261216-141521.tsv,F major,exact,1,0.582,2,1,F major,exact,1,0.855,2,1,2026-12-16T14:20:07
+18,audio/jazz/jazz.00071.wav,jazz,C major,musikey-20261216-141550.tsv,F minor,other,0,0.633,1,0,C minor,parallel,0,0.720,1,0,2026-12-16T14:20:07
+19,audio/blues/blues.00065.wav,blues,C minor,musikey-20261216-141618.tsv,F major,other,0,0.611,2,1,C major,parallel,0,0.628,1,0,2026-12-16T14:20:07
+20,audio/hiphop/hiphop.00038.wav,hiphop,G minor,musikey-20261216-141647.tsv,D major,other,0,0.271,2,0,D minor,fifth,0,0.398,1,0,2026-12-16T14:20:07
+21,audio/rock/rock.00022.wav,rock,D# major,musikey-20261216-141716.tsv,E♭ minor,parallel,1,0.578,1,0,E♭ major,exact,0,0.641,3,1,2026-12-16T14:20:07
+22,audio/metal/metal.00041.wav,metal,A minor,musikey-20261216-141744.tsv,A minor,exact,1,0.494,2,0,A minor,exact,1,0.567,3,1,2026-12-16T14:20:07
+23,audio/disco/disco.00040.wav,disco,G minor,musikey-20261216-141813.tsv,G minor,exact,1,0.541,2,1,G minor,exact,1,0.659,2,1,2026-12-16T14:20:07
+24,audio/pop/pop.00090.wav,pop,G major,musikey-20261216-141841.tsv,G major,exact,1,0.826,2,1,D major,fifth,0,0.793,1,0,2026-12-16T14:20:07
+25,audio/reggae/reggae.00095.wav,reggae,C major,musikey-20261216-141910.tsv,A minor,relative,1,0.807,3,1,A minor,relative,1,0.827,3,1,2026-12-16T14:20:07
+26,audio/classical/classical.00052.wav,classical,F major or its relative minor,musikey-20261216-141939.tsv,F major,pair-hit,1,0.340,1,0,F major,pair-hit,1,0.549,1,0,2026-12-16T14:20:07
+27,audio/rock/rock.00072.wav,rock,G major,musikey-20261216-184933.tsv,D major,fifth,0,0.426,3,1,D major,fifth,0,0.507,3,1,2026-12-16T18:59:04
+28,audio/metal/metal.00067.wav,metal,E minor,musikey-20261216-185002.tsv,E minor,exact,0,0.281,0,0,E minor,exact,0,0.339,0,0,2026-12-16T18:59:04
+29,audio/country/country.00022.wav,country,B major,musikey-20261216-185030.tsv,G♯ minor,relative,1,0.556,3,1,G♯ minor,relative,1,0.455,2,1,2026-12-16T18:59:04
+30,audio/disco/disco.00093.wav,disco,F major,musikey-20261216-185059.tsv,A minor,other,0,0.215,3,0,A minor,other,0,0.202,3,0,2026-12-16T18:59:04
+31,audio/pop/pop.00008.wav,pop,G# major,musikey-20261216-185127.tsv,A♭ major,exact,1,0.259,1,0,D♭ major,fifth,0,0.264,2,0,2026-12-16T18:59:04
+32,audio/reggae/reggae.00058.wav,reggae,B minor,musikey-20261216-185156.tsv,B minor,exact,1,0.513,3,1,B minor,exact,1,0.511,3,1,2026-12-16T18:59:04
+33,audio/blues/blues.00031.wav,blues,D minor,musikey-20261216-185225.tsv,D major,parallel,1,0.660,3,1,D major,parallel,1,0.653,3,1,2026-12-16T18:59:04
+34,audio/hiphop/hiphop.00003.wav,hiphop,A minor,musikey-20261216-185254.tsv,B minor,other,0,0.113,0,0,C minor,other,0,0.220,2,0,2026-12-16T18:59:04
+35,audio/jazz/jazz.00095.wav,jazz,C major,musikey-20261216-185322.tsv,D minor,other,0,0.686,2,1,D minor,other,0,0.450,0,1,2026-12-16T18:59:04
+36,audio/classical/classical.00093.wav,classical,C major or its relative minor,musikey-20261216-185351.tsv,F major,pair-miss,0,0.436,0,1,C major,pair-hit,1,0.713,3,1,2026-12-16T18:59:04
+37,audio/rock/rock.00081.wav,rock,C minor,musikey-20261216-185419.tsv,A♭ major,other,0,0.443,1,1,A♭ major,other,0,0.367,1,0,2026-12-16T18:59:04
+38,audio/metal/metal.00083.wav,metal,E minor,musikey-20261216-185448.tsv,E minor,exact,1,0.230,0,0,E minor,exact,1,0.283,1,0,2026-12-16T18:59:04
+39,audio/country/country.00011.wav,country,G major,musikey-20261216-185516.tsv,G major,exact,1,0.304,1,0,G major,exact,1,0.528,2,1,2026-12-16T18:59:04
+40,audio/disco/disco.00028.wav,disco,G minor,musikey-20261216-185545.tsv,D minor,fifth,0,0.298,0,0,G minor,exact,1,0.424,2,1,2026-12-16T18:59:04
+41,audio/pop/pop.00094.wav,pop,D# major,musikey-20261216-185613.tsv,A♭ major,fifth,0,0.515,2,1,A♭ major,fifth,0,0.414,1,1,2026-12-16T18:59:04
+42,audio/reggae/reggae.00038.wav,reggae,E major,musikey-20261216-185642.tsv,E major,exact,1,0.184,3,0,E major,exact,1,0.267,3,0,2026-12-16T18:59:04
+43,audio/blues/blues.00083.wav,blues,A# minor,musikey-20261216-185710.tsv,B♭ minor,exact,0,0.324,0,0,B♭ major,parallel,1,0.378,2,0,2026-12-16T18:59:04
+44,audio/hiphop/hiphop.00069.wav,hiphop,A minor,musikey-20261216-185739.tsv,A minor,exact,0,0.385,1,0,A minor,exact,0,0.411,1,1,2026-12-16T18:59:04
+45,audio/jazz/jazz.00007.wav,jazz,A# minor,musikey-20261216-185808.tsv,B♭ minor,exact,1,0.840,3,1,B♭ minor,exact,1,0.887,3,1,2026-12-16T18:59:04
+46,audio/classical/classical.00022.wav,classical,B♭ major or its relative minor,musikey-20261216-185836.tsv,F major,pair-miss,0,0.611,3,1,F major,pair-miss,0,0.765,3,1,2026-12-16T18:59:04

@@ -23,11 +23,46 @@ iPhone. An always-on Vultr instance may help.
 2. Fold FFT bins between 100 Hz and 2 kHz onto 12 pitch classes (C = 0), octaves collapsed.
 3. Each frame's chroma vector is normalized to sum 1 and added to a running 12-bin histogram.
    Frames below RMS 0.002 are skipped as silence.
-4. Pearson correlation of the histogram with 24 rotated Krumhansl-Kessler profiles (12 major, 12 minor).
-   Rotating a profile by n semitones transposes it, so the winner gives tonic and mode.
-5. The UI shows the best key, the runner-up, r, and the lead over the runner-up.
+4. Pearson correlation of the histogram with 24 rotated profiles (12 major, 12 minor), for each of three
+   profile sets: Krumhansl-Kessler (listening experiments), Temperley (Kostka-Payne corpus) and
+   Aarden-Essen (Essen folk songs). Rotating a profile by n semitones transposes it.
+5. Consensus: the key with the highest mean correlation over the three sets. The result is "confident"
+   only if at least 2 of 3 sets pick that key as their own winner and its mean r is at least 0.5;
+   otherwise the UI shows the key with a "?" and "unsure".
+6. The UI shows the consensus key, the runner-up, votes, r, and the lead over the runner-up.
+
+Why a vote: on a Fauré recording (D♭ major) the Krumhansl profile alone answered A♭ major, the dominant,
+because it weights the fifth heavily; the other two profile sets answered D♭ major with a clear lead.
 
 `tools/check_key_pipeline.py` is a NumPy port of steps 1-4 used for validation.
+
+## Key profile sources
+Values in `KeyDetector.swift` and `tools/musikey_ref.py` were checked against music21's source
+(`music21/analysis/discrete.py`, which cites the Humdrum `keycor` manual, https://extras.humdrum.org/man/keycor/).
+- **Krumhansl-Kessler**: Krumhansl & Kessler (1982), "Tracing the dynamic changes in perceived tonal
+  organization in a spatial representation of musical keys", Psychological Review 89(4); also Krumhansl (1990),
+  *Cognitive Foundations of Musical Pitch* (Oxford). keycor: "strong tendency to identify the dominant key as the tonic".
+- **Temperley / Kostka-Payne**: Temperley, "A Bayesian key-finding model" (MIREX 2005 abstract) and *Music and
+  Probability* (MIT Press, 2007), Table 6.1. keycor: "strong tendency to identify the relative major as the tonic
+  in minor keys". One library (partitura) prints 0.048 for the minor profile's second value where MuseScore and
+  music21 print 0.084, which looks like a typo; we use 0.084.
+- **Aarden-Essen**: Aarden (2003), *Dynamic melodic expectancy*, PhD thesis, Ohio State, from the Essen Folksong
+  Collection. keycor: "weak tendency to identify the subdominant key as the tonic". music21 says the origin of the
+  minor weights is unknown and recommends the set for major keys only.
+
+Search keywords: "humdrum keycor Aarden-Essen weights", "music21 discrete.py AardenEssen TemperleyKostkaPayne",
+"Temperley Bayesian key-finding model Kostka-Payne profiles", "Krumhansl Kessler 1982 tracing the dynamic changes".
+
+## Evidence so far
+`tools/data/sessions.csv` lists the songs tried, their reference keys and where each reference came from
+(`user-stated` or `unverified-claim`). `python tools/evaluate_logs.py` re-scores the logged sessions.
+Findings from the first three logs (references: Fauré D♭ major, Wayfaring Stranger A minor, Sixteen Tons B minor):
+- Fauré: found by the vote, not by Krumhansl alone (which said A♭, the dominant).
+- Wayfaring Stranger: the consensus was A minor in 36 of 39 estimates, but the final one is flagged unsure
+  because Aarden-Essen voted D major (A natural minor and D Dorian share the same notes).
+- Sixteen Tons: flagged unsure almost throughout (near-flat histogram: bass-heavy, percussive, possibly detuned);
+  the reference B minor ranked #2. Krumhansl alone said B minor all along.
+- When the app was confident it was right in 60 of 64 estimates.
 
 ## Known weaknesses
 - Relative major/minor (C vs Am) and dominant (C vs G) confusion; the UI shows the runner-up for this reason.
@@ -35,6 +70,63 @@ iPhone. An always-on Vultr instance may help.
 - Bins below about 100 Hz are too coarse to separate semitones, so bass fundamentals are not used directly.
 
 ## Next
-1. Tuning estimation (histogram of peak deviations from the nearest semitone).
-2. Sliding-window estimate with smoothing for modulations.
-3. Server option: Essentia key extractor behind HTTPS with a token.
+1. Grow the corpus in tools/data and use it to tune the confidence thresholds.
+2. Tuning estimation (histogram of peak deviations from the nearest semitone).
+3. Bass handling (longer FFT / lower band edge) and percussion suppression.
+4. Sliding-window estimate with smoothing for modulations.
+5. Real-watch test (the simulator listens through the Mac's mic and a distant speaker).
+6. Server option: Essentia key extractor behind HTTPS with a token.
+
+## Offline evaluation on GTZAN (2026-12-16)
+
+Corpus: GTZAN (1000 clips, 30 s, 10 genres) under `test_music/gtzan`, labels from Lerch and VISAL merged in
+`manifest.csv`. **Gold** tracks: both label sources agree (mode label usable), plus all of classical (VISAL only:
+relative-major key family). Fixed split, `tools/data/gtzan_splits.csv` (60 % dev with 5 CV folds, 20 % val, 20 % test,
+stratified by genre, seed 20261216). Validation/test use is logged in `tools/data/split_uses.log`. **The test split
+has not been used yet**; it gets one final measurement (`--final-test`).
+
+Tools: `eval_gtzan.py` (score the app's pipeline), `sweep_cv.py` (front-end sweep), `sweep_tuning_mode.py` (tuning,
+mode bias, harmonic spill, confidence), `learn_profiles.py` (learned key model), `swift_eval/` + `compare_eval.py`
+(the real Swift code vs the Python port: identical on all 1000 tracks), `gtzan_live.py` / `gtzan_batch.py`
+(random speaker-to-microphone tests; the watch app accepts the launch argument `-autolisten`).
+
+Results (MIREX = exact 1.0, fifth 0.5, relative 0.3, parallel 0.2):
+- Baseline (100-2000 Hz, |X|, three-profile vote): dev 0.604, val 0.555.
+- Front end |X|^1.5, 100-800 Hz: dev 0.653, val 0.686. Lowering the bass floor to 50-70 Hz, longer FFT, and magnitude
+  compression (<1) did not help (compression hurt a lot).
+- No gain: tuning estimation, subtracting harmonic spill (3rd/5th/7th partials), a minor-key bias (+0.01, not adopted).
+- Learned key model (softmax regression, 24 weights + 2 biases, tonic-aligned): 5-fold CV on dev 0.702 (+0.048 over
+  the vote, z 2.9); on val 0.762 vs 0.686 (+0.076, z 2.5). It replaces the vote as the decision; the symbolic
+  profile sets remain as informational votes. Confidence = probability of the winning key >= 0.4 (dev CV: 59 % of tracks,
+  73 % exact; below it 40 % exact).
+- Speaker path (sparky's speaker, 23 tracks, before the new front end): live and offline results agreed on 14 of 23 tracks,
+  with similar accuracy.
+- Session log columns `r_best`, `r_second`, `r_third` now hold the learned model's probabilities (older logs: correlations).
+
+### Held-out test and later experiments (2026-12-16)
+
+- **Final test (143 mode-labeled tracks never used for training or choices):** learned model MIREX 0.715, exact 60.8 %;
+  the old three-profile vote on the same front end 0.645, 52.4 % (difference +0.069, z 2.3). The shipped model was fit
+  on dev+val (575 tracks); the test split was measured once (`tools/learn_profiles.py --train dev,val --eval-split test
+  --final-test`, logged in `tools/data/split_uses.log`). Do not tune against it any more.
+- **Genre-specific models (`tools/genre_oracle.py`, `tools/genre_predict.py`, dev only):** with the *true* genre, shared
+  weights plus lightly shrunk per-genre offsets gain +0.045 MIREX (0.702 -> 0.747, z 3.1). With a genre guessed from
+  45 cheap audio features (55 % accuracy; blues 22 %, hip-hop 24 %, rock 29 %) the gain vanishes (+0.007, z 0.7;
+  hard assignment -0.011). Not pursued: it would need a much better genre classifier than the watch should carry.
+- **Bass-band histogram as extra input (`tools/bass_experiment.py`, dev only):** four band/FFT variants, all within noise
+  of the main-only model (best +0.012, z 1.1); parallel-key errors did not drop. Dropped.
+- **Why two biases:** a softmax is unchanged by adding one constant to all 24 logits, so only the difference between
+  the major and minor bias matters (a major/minor prior, fit to GTZAN's label mix, favoring minor by about 3.4x). Likewise
+  the 12 weights per mode only matter up to an additive constant, because `12h - 1` sums to zero.
+- **Your own songs at fixed start offsets (`tools/songs_batch.py`, speaker -> simulator microphone):**
+  Wayfaring Stranger A minor at 60 s and 120 s; Sixteen Tons B minor at 60 s and 120 s (the old vote said unsure/F# major);
+  Faure Cantique (D-flat major): 0 s and 30 s D-flat major (p 0.93, 0.92), 60 s and 120 s F minor, 90 s A-flat major
+  (p 0.89), 150 s B-flat minor. The middle of the piece sits in neighboring keys (dominant, relative minors), so one
+  20 s window answers "what key is this stretch in", not "what key is the piece in".
+- **Usage rule:** choose the segment yourself, preferably the last ~20 s of a piece, which usually ends on the tonic
+  (fade-outs and non-tonic endings are the exceptions). Temporal tracking (decayed histogram, HMM over per-window key
+  probabilities) was considered and not built: it only matters if the app must find the home key without a human
+  choosing the segment.
+- **Open items:** test on a real Apple Watch SE 3 (Developer Mode, deployment target 26.6); the Vultr "second opinion"
+  server; classical ground truth with mode labels (GTZAN classical has family labels only); the app's probabilities
+  are calibrated on GTZAN, so expect the 0.4 confidence threshold to move on other music.
