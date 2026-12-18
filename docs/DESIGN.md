@@ -184,3 +184,32 @@ WAV (5485 fetched; 4 corrupt FMA mp3s skipped; audio is git-ignored, licences ar
 Decision: keep the shipped model (no significant gain, so no change to the Swift constants and tests). FMAK is kept as a
 second, larger evaluation set (histograms in `tools/data/fmak_hist.npz`). `tools/data/model_gtzan_fmak.npz` holds the
 retrained weights in case they are wanted later.
+
+## Front-end variants, segments and a hidden layer (2026-12-18)
+
+All numbers: artist-grouped 5-fold CV on GTZAN gold dev+val (575) + FMAK train+val (4574); no test split touched.
+Features cached once by `tools/extract_features.py` (first 20 s, four 5 s segments, four front ends; 28 s of compute);
+comparison in `tools/feature_cv.py`; hidden layer as in `tools/nonlinear_cv.py`. Paired difference against the shipped
+front end (v0, 20 s histogram, linear softmax; MIREX 0.633, exact 52.3%).
+
+| Config | MIREX | exact | vs shipped (z) |
+|---|---|---|---|
+| shipped: v0, 20 s histogram, linear | 0.633 | 52.3% | |
+| cqt (own constant-Q, 1 bin/semitone) | 0.577 | 46.8% | -0.056 (-12) |
+| harm (sub-harmonic credit f/2, f/3) | 0.639 | 53.0% | +0.006 (2.2) |
+| peak (local spectral maxima only) | 0.637 | 53.0% | +0.004 (1.7) |
+| v0 + harm + peak concatenated, linear | 0.644 | 53.5% | +0.012 (5.5) |
+| v0 + harm + peak, 16 hidden units | **0.655** | **54.7%** | **+0.022 (6.0)** |
+| v0 + cqt + harm + peak, 16 hidden units | 0.649 | 54.2% | +0.016 (4.1) |
+| v0, four 5 s segments, linear | 0.629 | 51.8% | -0.004 (-1.8) |
+| v0, four segments, 16 hidden units | 0.604 | 48.6% | -0.029 (-6.6) |
+| v0 + harm + peak, four segments, linear | 0.640 | 53.2% | +0.007 (3.2) |
+| v0, 20 s, 16 hidden units | 0.642 | 53.3% | +0.009 (2.7) |
+
+Findings: (1) temporal segments do not help: the segment models overfit or only match the 20 s histogram; (2) my constant-Q
+chroma is much worse than the FFT-bin fold (a single bin per semitone centred on A = 440 is fragile to detuning; the FFT fold
+sums every bin within a semitone), and it dilutes the other variants; (3) harmonic credit and peak picking each help a
+little and add up, and the 16-unit hidden layer adds a bit more: +0.022 MIREX (+2.4 points exact) in total. About fifteen
+configurations were compared here, so treat the best number as somewhat optimistic; the z-scores are not corrected for that.
+Shipping it would mean three accumulators plus a 36-input hidden layer in Swift, a new confidence threshold and the full
+Swift == Python check. Open: final test on the FMAK and GTZAN test splits (second and third use) only if we decide to ship.

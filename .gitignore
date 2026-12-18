@@ -86,3 +86,6 @@ test_music/gtzan/audio/_marsyas_mf/
 
 # FMAK download cache (FMA metadata, annotation copy)
 test_music/fmak/_cache/
+tools/data/features_shards/
+tools/data/features.npz
+tools/data/feature_cv_base.npy

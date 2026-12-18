@@ -29,9 +29,9 @@ def design(H):
 def fit(A, y, hid, lam, lam_h, epochs=300, lr=0.03, seed=0):
     rng = np.random.default_rng(seed)
     n = len(A)
-    P = {"w": np.zeros((2, 12)), "b": np.zeros(2)}
+    P = {"w": np.zeros((2, A.shape[2])), "b": np.zeros(2)}
     if hid:
-        P.update(U=rng.normal(0, 0.3, (2, hid, 12)), c=np.zeros((2, hid)), v=rng.normal(0, 0.1, (2, hid)))
+        P.update(U=rng.normal(0, 0.3, (2, hid, A.shape[2])), c=np.zeros((2, hid)), v=rng.normal(0, 0.1, (2, hid)))
     m1 = {k: np.zeros_like(v) for k, v in P.items()}
     m2 = {k: np.zeros_like(v) for k, v in P.items()}
     for ep in range(1, epochs + 1):
