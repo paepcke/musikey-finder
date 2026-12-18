@@ -157,3 +157,30 @@ Next step if wanted: unpair and re-pair the watch (Watch app > All Watches > Unp
 makes), then re-check `devicectl list devices`; the Developer Mode toggle should appear once a watch row shows up. Install via
 the `musikey Watch App` scheme. Logs come back through Device Hub or Xcode > installed apps > Download Container
 (the app writes `musikey-*.tsv` into its Documents folder); copy them to `tools/data/` and add rows to `sessions.csv`.
+
+## FMAKv2 as out-of-domain test and extra training data (2026-12-17)
+
+Data: FMAKv2 (Zenodo 12759100, CC BY 4.0): 5489 Free Music Archive songs with song-level key and mode from one annotator.
+`tools/fmak_fetch.py` reads only those tracks out of `fma_large.zip` (range requests) into `test_music/fmak/` as 22.05 kHz mono
+WAV (5485 fetched; 4 corrupt FMA mp3s skipped; audio is git-ignored, licences are per artist). Labels are balanced
+(2810 major / 2679 minor) and genre metadata is mostly missing (3065 tracks have no `genre_top`).
+
+1. **Out-of-domain test of the shipped (GTZAN-trained) model**, `tools/eval_fmak.py`, whole set, first 20 s of each clip:
+   exact 49.5%, MIREX 0.609 on 5483 tracks (GTZAN held-out test: 60.8%, 0.715). Random guessing is 4.2% / 0.104; always
+   answering C major is 10.0% / 0.190. Learned model beats the best single symbolic profile set (Temperley 0.593).
+   Confident (p >= 0.4): 74.5% coverage, 56.1% exact; unsure: 30.3% exact. Major 53.1% exact, minor 45.8%.
+2. **Splits**: `tools/fmak_splits.py`, 60/20/20 grouped by artist (1365 artists; train 3369, val 1206, test 910 tracks),
+   seed 20261217, record in `tools/data/fmak_splits.csv`. Uses are logged in `tools/data/split_uses.log`.
+3. **Training experiments** (`tools/train_fmak.py`; the softmax of the app, L2 swept): on FMAK validation, GTZAN-only 0.631,
+   FMAK-train-only 0.651, GTZAN + FMAK train 0.651 (+0.020, z 2.6 against GTZAN-only). Config fixed in advance as GTZAN
+   dev+val + FMAK train+val, lam 0.01. **Final FMAK test (909 tracks): shipped 0.606 -> new 0.612 MIREX (+0.006, z 0.7);
+   exact 50.7% -> 51.0%. GTZAN test, second use: 0.715 -> 0.720 (z 0.3).** The validation gain did not survive the test.
+4. **Cross-check**: a model trained on FMAK train only (never saw GTZAN) scores 0.716 on GTZAN dev+val (shipped 0.722, trained on
+   it). The model transfers both ways: the limit is the representation (a 12-bin histogram and about 22 effective
+   parameters), not the amount of data. More of the same data cannot help; only richer features or a richer model can.
+5. **Confidence**: the new model is less confident (at p >= 0.4 only 36% coverage, 66% exact on FMAK test; at 0.3: 58%, 60%).
+   Any retrained model needs its threshold re-chosen; the shipped model's 0.4 gives 74.5% coverage on FMAK.
+
+Decision: keep the shipped model (no significant gain, so no change to the Swift constants and tests). FMAK is kept as a
+second, larger evaluation set (histograms in `tools/data/fmak_hist.npz`). `tools/data/model_gtzan_fmak.npz` holds the
+retrained weights in case they are wanted later.
