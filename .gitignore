@@ -83,3 +83,6 @@ test_music/gtzan/keys_visal/
 
 # GTZAN bookkeeping files
 test_music/gtzan/audio/_marsyas_mf/
+
+# FMAK download cache (FMA metadata, annotation copy)
+test_music/fmak/_cache/

@@ -9,6 +9,8 @@ description = "Python tooling for the musikey Apple Watch key-detection app (ref
 requires-python = ">=3.10"
 dependencies = [
     "numpy",
+    "pandas",      # tools/fmak_fetch.py (FMA metadata)
+    "remotezip",   # tools/fmak_fetch.py (read single tracks out of the 93 GB fma_large.zip)
 ]
 
 [tool.setuptools]

@@ -1,3 +1,4 @@
 2026-12-17T02:30:19	split=val	configs=shortlist
 2026-12-17T02:41:44	split=val	learn_profiles
 2026-12-17T03:06:54	split=test	learn_profiles
+2026-12-18T02:16:25	split=fmak-out-of-domain	eval_fmak
