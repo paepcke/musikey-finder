@@ -4,3 +4,5 @@
 2026-12-18T02:16:25	split=fmak-out-of-domain	eval_fmak
 2026-12-18T02:28:38	split=fmak-test	train_fmak --final
 2026-12-18T02:28:39	split=test	train_fmak --final (2nd GTZAN test use)
+2026-12-18T21:54:33	split=fmak-test	final_mlp (2nd use)
+2026-12-18T21:54:33	split=test	final_mlp (3rd GTZAN test use)

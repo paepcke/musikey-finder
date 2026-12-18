@@ -213,3 +213,25 @@ little and add up, and the 16-unit hidden layer adds a bit more: +0.022 MIREX (+
 configurations were compared here, so treat the best number as somewhat optimistic; the z-scores are not corrected for that.
 Shipping it would mean three accumulators plus a 36-input hidden layer in Swift, a new confidence threshold and the full
 Swift == Python check. Open: final test on the FMAK and GTZAN test splits (second and third use) only if we decide to ship.
+
+### Candidate production model: held-out test (2026-12-18)
+
+Model (`tools/final_mlp.py`): front ends v0 + harmonic credit + peak picking (3 x 12 = 36 inputs, 20 s histograms), tonic-tied,
+linear term plus 16 tanh hidden units per mode (L2 0.01 on the linear weights, 0.001 on the hidden part), trained on GTZAN gold
+dev+val + FMAK train+val (5149 tracks). Size and decay were fixed from the cross-validation sweep (8/16/32 units and three
+decays all gave MIREX 0.648-0.655; 16 units, decay 0.001 was the best). Weights: `tools/data/model_mlp.npz`.
+
+Out-of-fold on the training pool: MIREX 0.655, exact 54.7%. Confidence from the winning probability, out-of-fold:
+p >= 0.4 gives 75.8% coverage with 62.0% exact (unsure: 31.6%); p >= 0.5 gives 58.3% coverage, 67.4% exact.
+
+Test splits (each logged in `split_uses.log`; nothing was tuned on them):
+
+| Split | Shipped model | New model | Paired difference |
+|---|---|---|---|
+| FMAK test (909 tracks, artist-disjoint) | MIREX 0.606, exact 50.7% | MIREX 0.645, exact 55.3% | +0.039 (z 3.8) |
+| GTZAN test (143 tracks) | MIREX 0.715, exact 60.8% | MIREX 0.754, exact 66.4% | +0.039 (z 1.8) |
+
+At the same threshold p >= 0.4 the new model is both more confident and more accurate when confident (FMAK test: 75.8%
+coverage and 62.3% exact, against 69.3% and 57.3% for the shipped model), so the threshold stays 0.4. The gain on test is
+larger than the cross-validation estimate (+0.022); the earlier linear retrain on FMAK had gained only +0.006 on the same FMAK
+test split, so the improvement comes from the front ends plus the hidden layer, not from more data.
