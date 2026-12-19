@@ -260,3 +260,8 @@ Result (2026-12-18, run on the Mac): all 9 unit tests pass. Real Swift code agai
 with the same key, votes and confidence flag (max probability difference 0.0000 at three decimals); FMAK (every tenth track, 548
 compared, 1 skipped as too quiet) 548/548 identical. The hidden-layer model is in the watch app and verified; still to do:
 the live speaker test with the new model, and the real-watch install.
+
+First live run of the hidden-layer build (2026-12-18, simulator, speaker playback, fixed offsets 60 s and 120 s): Wayfaring Stranger (A minor) and
+Sixteen Tons (B minor) correct in all four windows, with higher probabilities than the previous build (0.59-0.89 vs 0.48-0.71). Fauré at 60 s and 120 s
+gives F minor (3/3 symbolic votes; unsure at 60 s, p 0.71 at 120 s). Andreas heard both windows as clearly minor, so F minor is probably the right local key
+and the D♭ major reference is the piece's home key, not a per-window label. Fixed-window scores against a single global key undercount for modulating music.
