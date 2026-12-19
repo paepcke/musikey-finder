@@ -1,14 +1,30 @@
 import Accelerate
 import Foundation
 
-/// Turns a stream of mono PCM samples into a running 12-bin pitch-class histogram.
+/// The three 12-bin pitch-class histograms the key model reads (each sums the per-frame, sum-to-1 chroma vectors).
+nonisolated struct ChromaFeatures: Equatable, Sendable {
+    /// FFT bins 100-800 Hz, each folded onto its nearest semitone.
+    let app: [Double]
+    /// Like `app`, but a bin's energy also counts, with less weight, for the pitch class one octave and one octave plus a
+    /// fifth below it (so overtones of a bass note vote for the note itself).
+    let harmonic: [Double]
+    /// Like `app`, but only local spectral maxima count (drum and reverb noise between the partials is ignored).
+    let peak: [Double]
+}
+
+/// Turns a stream of mono PCM samples into running 12-bin pitch-class histograms.
 ///
 /// Pipeline per frame:  window -> real FFT -> magnitude per bin -> fold each bin
-/// onto its pitch class (octaves collapsed) -> normalize -> add to the histogram.
+/// onto its pitch class (octaves collapsed) in three ways (see `ChromaFeatures`) -> normalize each -> add to its histogram.
 ///
 /// `nonisolated` so it can run on a background queue even though the project
 /// defaults to main-actor isolation. Not thread-safe: use from one queue only.
 nonisolated final class ChromaAnalyzer {
+    /// Harmonic credit: a bin at f also votes for the pitch class of f/2 and f/3 with these weights (k = 1, 2, 3),
+    /// for bins up to `harmonicLimit` Hz, provided f/k lies in the analysis band.
+    static let harmonicWeights: [Double] = [1.0, 0.5, 1.0 / 3.0]
+    static let harmonicLimit = 2400.0
+
     let sampleRate: Double
     let frameSize: Int
     let hopSize: Int
@@ -21,11 +37,25 @@ nonisolated final class ChromaAnalyzer {
     private let window: [Float]
     /// For FFT bin k: pitch class 0...11 (0 = C), or -1 if the bin is outside the analysis band.
     private let binToPitchClass: [Int]
+    /// The FFT bins inside the analysis band.
+    private let bandBins: [Int]
+    /// Harmonic credit entries: FFT bin, pitch class it votes for, weight.
+    private let harmonicBin: [Int]
+    private let harmonicPitchClass: [Int]
+    private let harmonicWeight: [Double]
+    /// Magnitudes are needed only below this bin (the harmonic limit).
+    private let magnitudeLimit: Int
     private var pending: [Float] = []
 
     /// Sum over all analyzed frames; each frame contributes a chroma vector that sums to 1.
     private(set) var histogram = [Double](repeating: 0, count: 12)
+    private(set) var harmonicHistogram = [Double](repeating: 0, count: 12)
+    private(set) var peakHistogram = [Double](repeating: 0, count: 12)
     private(set) var frameCount = 0
+
+    var features: ChromaFeatures {
+        ChromaFeatures(app: histogram, harmonic: harmonicHistogram, peak: peakHistogram)
+    }
 
     /// - Parameters:
     ///   - tuningCents: how many cents the recording is sharp of A=440 (0 for now; tuning estimation comes later).
@@ -52,14 +82,39 @@ nonisolated final class ChromaAnalyzer {
         self.fftSetup = setup
         self.window = (0..<n).map { Float(0.5 - 0.5 * cos(2 * Double.pi * Double($0) / Double(n))) }
 
-        var map = [Int](repeating: -1, count: n / 2)
-        for k in 1..<(n / 2) {
+        func pitchClass(_ f: Double) -> Int {
+            let midi = 69 + 12 * log2(f / 440) - tuningCents / 100
+            return ((Int(midi.rounded()) % 12) + 12) % 12     // MIDI note number mod 12: C = 0
+        }
+
+        let half = n / 2
+        var map = [Int](repeating: -1, count: half)
+        var band: [Int] = []
+        for k in 1..<half {
             let f = Double(k) * sampleRate / Double(n)
             guard f >= minFrequency, f <= maxFrequency else { continue }
-            let midi = 69 + 12 * log2(f / 440) - tuningCents / 100
-            map[k] = ((Int(midi.rounded()) % 12) + 12) % 12     // MIDI note number mod 12: C = 0
+            map[k] = pitchClass(f)
+            band.append(k)
         }
         self.binToPitchClass = map
+        self.bandBins = band
+
+        var hBin: [Int] = [], hPc: [Int] = [], hW: [Double] = []
+        for (index, weight) in Self.harmonicWeights.enumerated() {
+            let divisor = Double(index + 1)
+            for k in 1..<half {
+                let f = Double(k) * sampleRate / Double(n)
+                let fundamental = f / divisor
+                guard f <= Self.harmonicLimit, fundamental >= minFrequency, fundamental <= maxFrequency else { continue }
+                hBin.append(k)
+                hPc.append(pitchClass(fundamental))
+                hW.append(weight)
+            }
+        }
+        self.harmonicBin = hBin
+        self.harmonicPitchClass = hPc
+        self.harmonicWeight = hW
+        self.magnitudeLimit = min(half, (hBin.max() ?? 0) + 2)
     }
 
     deinit { vDSP_destroy_fftsetup(fftSetup) }
@@ -98,15 +153,31 @@ nonisolated final class ChromaAnalyzer {
             }
         }
 
-        // Fold bins onto pitch classes. (Bin 0 packs DC+Nyquist; we start at k = 1.)
-        var chroma = [Double](repeating: 0, count: 12)
-        for k in 1..<half {
-            let pc = binToPitchClass[k]
-            if pc >= 0 { chroma[pc] += pow(Double(power[k]), magnitudeExponent / 2) }     // |X|^exponent
+        // |X|^exponent for every bin we use. (Bin 0 packs DC+Nyquist; we start at k = 1.)
+        var magnitude = [Double](repeating: 0, count: magnitudeLimit)
+        for k in 1..<magnitudeLimit {
+            magnitude[k] = pow(Double(power[k]), magnitudeExponent / 2)
         }
-        let total = chroma.reduce(0, +)
-        guard total > 0 else { return }
-        for pc in 0..<12 { histogram[pc] += chroma[pc] / total }       // every frame counts equally
+
+        var app = [Double](repeating: 0, count: 12)
+        var peak = [Double](repeating: 0, count: 12)
+        for k in bandBins {
+            let pc = binToPitchClass[k]
+            app[pc] += magnitude[k]
+            if power[k] > power[k - 1] && power[k] >= power[k + 1] { peak[pc] += magnitude[k] }
+        }
+        var harmonic = [Double](repeating: 0, count: 12)
+        for i in harmonicBin.indices {
+            harmonic[harmonicPitchClass[i]] += magnitude[harmonicBin[i]] * harmonicWeight[i]
+        }
+
+        let appTotal = app.reduce(0, +)
+        guard appTotal > 0 else { return }
+        for pc in 0..<12 { histogram[pc] += app[pc] / appTotal }       // every frame counts equally
+        let harmonicTotal = harmonic.reduce(0, +)
+        if harmonicTotal > 0 { for pc in 0..<12 { harmonicHistogram[pc] += harmonic[pc] / harmonicTotal } }
+        let peakTotal = peak.reduce(0, +)
+        if peakTotal > 0 { for pc in 0..<12 { peakHistogram[pc] += peak[pc] / peakTotal } }
         frameCount += 1
     }
 }

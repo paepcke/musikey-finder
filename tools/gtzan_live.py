@@ -189,7 +189,7 @@ def cmd_collect(a):
             continue
         row = by_wav[q["wav"]]
         final_hist = ev.read_log(p)[-1][1]
-        e = m.estimate_app(final_hist)
+        e = m.estimate_app(final_hist, ev.read_log3(p)[-1])
         r_live, tonic, mode, name = e["ranked"][0]
         live_rel, live_pair = score(row, (tonic, mode))
         _, off = g.run_one((row, 0.0, 20.0))

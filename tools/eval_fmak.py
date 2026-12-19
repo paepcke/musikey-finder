@@ -39,10 +39,11 @@ def run_one(args):
         return row, None, f"read failed: {e}"
     m.SR = float(sr)
     m.FRAME = 16384 if sr >= 32000 else 8192
-    hist, frames = m.histogram(x)
+    sums, frames = m.histogram3(x)
+    hist = sums[0]
     if frames < 3:
         return row, None, "too quiet"
-    e = m.estimate_app(hist)
+    e = m.estimate_app(hist, tuple(sums))
     r, tonic, mode, name = e["ranked"][0]
     return row, {"found": (tonic, mode), "name": name, "p": r, "agree": e["agreement"],
                  "confident": e["confident"], "hist": np.asarray(hist, dtype=float),
@@ -60,6 +61,7 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--out", default=str(DATA / "fmak_eval.csv"))
     ap.add_argument("--hist", default=str(DATA / "fmak_hist.npz"))
+    ap.add_argument("--no-log", action="store_true", help="do not record this run as a use of the out-of-domain test")
     a = ap.parse_args()
 
     rows = list(csv.DictReader(open(FMAK / "manifest.csv", encoding="utf-8")))
@@ -124,7 +126,7 @@ def main():
                         mode=np.array([row["mode"] for row, _ in ok]),
                         genre=np.array([row["genre"] for row, _ in ok]))
     print(f"\nper-track results: {a.out}\nhistograms: {a.hist}")
-    if not a.limit:
+    if not a.limit and not a.no_log:
         with open(DATA / "split_uses.log", "a") as f:
             f.write(f"{dt.datetime.now().isoformat(timespec='seconds')}\tsplit=fmak-out-of-domain\teval_fmak\n")
 

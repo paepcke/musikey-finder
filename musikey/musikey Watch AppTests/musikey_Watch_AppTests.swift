@@ -31,7 +31,7 @@ struct KeyDetectionTests {
     func detect(_ samples: [Float]) -> KeyCandidate? {
         let analyzer = ChromaAnalyzer(sampleRate: sampleRate)
         analyzer.process(samples)
-        return KeyDetector.estimate(histogram: analyzer.histogram)?.best
+        return KeyDetector.estimate(features: analyzer.features)?.best
     }
 
     // C F G C
@@ -58,7 +58,7 @@ struct KeyDetectionTests {
         let analyzer = ChromaAnalyzer(sampleRate: sampleRate)
         analyzer.process([Float](repeating: 0, count: 44_100))
         #expect(analyzer.frameCount == 0)
-        #expect(KeyDetector.estimate(histogram: analyzer.histogram) == nil)
+        #expect(KeyDetector.estimate(features: analyzer.features) == nil)
     }
 
     // MARK: session log
@@ -84,6 +84,7 @@ struct KeyDetectionTests {
     }
 
     // MARK: regression tests from real recordings (final histograms of logged sessions, tools/data/)
+    // Those sessions logged only the app histogram, so it stands in for the harmonic and peak histograms too.
 
     /// Fauré, Cantique de Jean Racine (D-flat major). Krumhansl alone says A-flat major (the dominant);
     /// Temperley and Aarden-Essen say D-flat major, and the vote must side with them.
@@ -111,5 +112,21 @@ struct KeyDetectionTests {
         let estimate = try #require(KeyDetector.estimate(histogram: histogram))
         #expect(!estimate.isConfident)
         #expect(estimate.best.score < KeyDetector.minProbability)
+    }
+    // MARK: the learned model against the Python reference (tools/musikey_ref.py mlp_probabilities)
+
+    /// The same three histograms through tools/musikey_ref.py gave these probabilities (keys 1 = D-flat major,
+    /// 8 = A-flat major, 17 = F minor); the Swift hidden layer must reproduce them.
+    @Test func learnedModelMatchesPythonReference() throws {
+        let features = ChromaFeatures(
+            app: [0.1063, 0.0840, 0.0451, 0.0698, 0.0315, 0.1183, 0.1066, 0.0514, 0.2148, 0.0604, 0.0686, 0.0430],
+            harmonic: [0.1301, 0.0712, 0.0505, 0.0612, 0.0355, 0.1010, 0.0895, 0.0644, 0.1802, 0.0801, 0.0709, 0.0654],
+            peak: [0.1180, 0.0902, 0.0420, 0.0655, 0.0288, 0.1301, 0.1175, 0.0471, 0.2019, 0.0560, 0.0577, 0.0452])
+        let p = try #require(KeyDetector.probabilities(features: features))
+        #expect(abs(p.reduce(0, +) - 1) < 1e-12)
+        #expect(abs(p[1] - 0.32236270872716327) < 1e-9)
+        #expect(abs(p[8] - 0.2095660582082458) < 1e-9)
+        #expect(abs(p[17] - 0.1881533281914986) < 1e-9)
+        #expect(abs(p[0] - 0.003799177827609562) < 1e-9)
     }
 }

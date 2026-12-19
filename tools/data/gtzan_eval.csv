@@ -1,1001 +1,1001 @@
 wav,genre,reference,labels_agree,found,relation,r,votes,confident
-audio/blues/blues.00000.wav,blues,G minor,1,G minor,exact,0.424,2,1
-audio/blues/blues.00001.wav,blues,E minor,0,C minor,other,0.378,2,0
-audio/blues/blues.00002.wav,blues,E minor,1,E minor,exact,0.774,2,1
-audio/blues/blues.00003.wav,blues,E minor,1,E minor,exact,0.574,1,1
-audio/blues/blues.00004.wav,blues,A# minor,1,B♭ minor,exact,0.508,1,1
-audio/blues/blues.00005.wav,blues,F# minor,0,G minor,other,0.836,2,1
-audio/blues/blues.00006.wav,blues,F minor,1,F minor,exact,0.714,0,1
-audio/blues/blues.00007.wav,blues,A# minor,1,B♭ minor,exact,0.448,0,1
-audio/blues/blues.00008.wav,blues,E minor,1,B minor,fifth,0.308,0,0
-audio/blues/blues.00009.wav,blues,G minor,1,G minor,exact,0.745,0,1
-audio/blues/blues.00010.wav,blues,F minor,1,C minor,fifth,0.652,3,1
-audio/blues/blues.00011.wav,blues,E minor,1,E minor,exact,0.711,1,1
-audio/blues/blues.00012.wav,blues,B minor,1,B minor,exact,0.804,3,1
-audio/blues/blues.00013.wav,blues,A# minor,1,B♭ minor,exact,0.686,0,1
-audio/blues/blues.00014.wav,blues,A# minor,1,B♭ minor,exact,0.383,0,0
-audio/blues/blues.00015.wav,blues,A# minor,1,B minor,other,0.547,3,1
-audio/blues/blues.00016.wav,blues,A minor,0,A minor,exact,0.715,3,1
-audio/blues/blues.00017.wav,blues,A minor,1,A minor,exact,0.673,3,1
-audio/blues/blues.00018.wav,blues,A# minor,0,B♭ minor,exact,0.132,0,0
-audio/blues/blues.00019.wav,blues,A minor,1,A minor,exact,0.727,1,1
-audio/blues/blues.00020.wav,blues,E minor,1,E minor,exact,0.608,0,1
-audio/blues/blues.00021.wav,blues,F minor,1,F minor,exact,0.357,0,0
-audio/blues/blues.00022.wav,blues,F minor,1,F minor,exact,0.417,0,1
-audio/blues/blues.00023.wav,blues,A minor,1,A major,parallel,0.640,3,1
-audio/blues/blues.00024.wav,blues,A# minor,1,B♭ minor,exact,0.596,0,1
-audio/blues/blues.00025.wav,blues,A# minor,1,B♭ major,parallel,0.548,3,1
-audio/blues/blues.00026.wav,blues,A# minor,0,E minor,other,0.458,1,1
-audio/blues/blues.00027.wav,blues,A# minor,0,E minor,other,0.732,1,1
-audio/blues/blues.00028.wav,blues,A# minor,1,A minor,other,0.334,0,0
-audio/blues/blues.00029.wav,blues,D minor,1,D minor,exact,0.868,3,1
-audio/blues/blues.00030.wav,blues,C minor,1,F major,other,0.404,2,1
-audio/blues/blues.00031.wav,blues,D minor,0,D major,parallel,0.653,3,1
-audio/blues/blues.00032.wav,blues,C minor,1,C minor,exact,0.306,0,0
-audio/blues/blues.00033.wav,blues,F minor,0,F major,parallel,0.749,3,1
-audio/blues/blues.00034.wav,blues,D minor,1,D minor,exact,0.831,2,1
-audio/blues/blues.00035.wav,blues,A# major,1,F major,fifth,0.273,3,0
-audio/blues/blues.00036.wav,blues,F minor,1,F minor,exact,0.385,0,0
-audio/blues/blues.00037.wav,blues,F minor,0,F minor,exact,0.939,3,1
-audio/blues/blues.00038.wav,blues,D minor,0,E♭ minor,other,0.504,1,1
-audio/blues/blues.00039.wav,blues,F minor,0,F major,parallel,0.808,3,1
-audio/blues/blues.00040.wav,blues,G# major,0,G♯ minor,parallel,0.316,0,0
-audio/blues/blues.00041.wav,blues,E minor,0,E♭ minor,other,0.353,0,0
-audio/blues/blues.00042.wav,blues,G minor,0,F♯ minor,other,0.272,0,0
-audio/blues/blues.00043.wav,blues,B minor,1,E major,other,0.319,2,0
-audio/blues/blues.00044.wav,blues,D# minor,1,G♯ minor,fifth,0.338,1,0
-audio/blues/blues.00045.wav,blues,D# minor,0,G♯ minor,fifth,0.254,0,0
-audio/blues/blues.00046.wav,blues,D# minor,1,E♭ minor,exact,0.353,0,0
-audio/blues/blues.00047.wav,blues,C# minor,1,C♯ minor,exact,0.642,3,1
-audio/blues/blues.00048.wav,blues,D# minor,1,E♭ minor,exact,0.357,0,0
-audio/blues/blues.00049.wav,blues,D# minor,0,B♭ minor,fifth,0.576,3,1
-audio/blues/blues.00050.wav,blues,B minor,1,B minor,exact,0.547,0,1
-audio/blues/blues.00051.wav,blues,E minor,1,E major,parallel,0.403,3,1
-audio/blues/blues.00052.wav,blues,G minor,1,C major,other,0.700,3,1
-audio/blues/blues.00053.wav,blues,G# minor,1,G♯ minor,exact,0.566,1,1
-audio/blues/blues.00054.wav,blues,A minor,1,A minor,exact,0.334,0,0
-audio/blues/blues.00055.wav,blues,G minor,1,G minor,exact,0.424,2,1
-audio/blues/blues.00056.wav,blues,E minor,1,E minor,exact,0.427,2,1
-audio/blues/blues.00057.wav,blues,B minor,1,B minor,exact,0.505,0,1
-audio/blues/blues.00058.wav,blues,G minor,0,G♯ minor,other,0.322,0,0
-audio/blues/blues.00059.wav,blues,G minor,1,G minor,exact,0.304,0,0
-audio/blues/blues.00060.wav,blues,A minor,1,A minor,exact,0.516,0,1
-audio/blues/blues.00061.wav,blues,G minor,1,E minor,other,0.124,0,0
-audio/blues/blues.00062.wav,blues,G minor,0,F major,other,0.422,2,1
-audio/blues/blues.00063.wav,blues,F minor,1,F minor,exact,0.281,0,0
-audio/blues/blues.00064.wav,blues,F minor,1,F major,parallel,0.637,2,1
-audio/blues/blues.00065.wav,blues,C minor,1,C minor,exact,0.625,1,1
-audio/blues/blues.00066.wav,blues,G minor,1,E minor,other,0.208,0,0
-audio/blues/blues.00067.wav,blues,G minor,1,G major,parallel,0.475,1,1
-audio/blues/blues.00068.wav,blues,F major,1,F major,exact,0.695,3,1
-audio/blues/blues.00069.wav,blues,G minor,1,C major,other,0.452,3,1
-audio/blues/blues.00070.wav,blues,F minor,1,F major,parallel,0.223,3,0
-audio/blues/blues.00071.wav,blues,F minor,1,F major,parallel,0.726,2,1
-audio/blues/blues.00072.wav,blues,F minor,0,G major,other,0.911,3,1
-audio/blues/blues.00073.wav,blues,D# minor,1,E♭ major,parallel,0.456,3,1
-audio/blues/blues.00074.wav,blues,D# minor,1,E♭ minor,exact,0.286,0,0
-audio/blues/blues.00075.wav,blues,C minor,0,A minor,other,0.522,3,1
-audio/blues/blues.00076.wav,blues,A# minor,0,B♭ major,parallel,0.867,3,1
-audio/blues/blues.00077.wav,blues,F minor,0,C major,other,0.186,1,0
-audio/blues/blues.00078.wav,blues,D# minor,1,E♭ minor,exact,0.456,0,1
-audio/blues/blues.00079.wav,blues,D# minor,1,E♭ minor,exact,0.704,3,1
-audio/blues/blues.00080.wav,blues,C minor,0,C major,parallel,0.571,3,1
-audio/blues/blues.00081.wav,blues,G minor,1,C major,other,0.325,2,0
-audio/blues/blues.00082.wav,blues,A minor,0,A major,parallel,0.505,2,1
-audio/blues/blues.00083.wav,blues,A# minor,0,B♭ major,parallel,0.378,2,0
-audio/blues/blues.00084.wav,blues,D# minor,0,C minor,other,0.557,1,1
-audio/blues/blues.00085.wav,blues,G minor,1,G major,parallel,0.655,3,1
-audio/blues/blues.00086.wav,blues,G minor,1,A minor,other,0.305,1,0
-audio/blues/blues.00087.wav,blues,F# minor,0,F♯ minor,exact,0.258,3,0
-audio/blues/blues.00088.wav,blues,(relative major only),,G minor,pair-hit,0.290,2,0
-audio/blues/blues.00089.wav,blues,A minor,1,A minor,exact,0.802,3,1
-audio/blues/blues.00090.wav,blues,E minor,1,E major,parallel,0.317,3,0
-audio/blues/blues.00091.wav,blues,E minor,1,E minor,exact,0.326,0,0
-audio/blues/blues.00092.wav,blues,(relative major only),,E major,pair-miss,0.428,2,1
-audio/blues/blues.00093.wav,blues,E minor,0,B minor,fifth,0.593,0,1
-audio/blues/blues.00094.wav,blues,A minor,0,A minor,exact,0.539,1,1
-audio/blues/blues.00095.wav,blues,E minor,1,B minor,fifth,0.258,0,0
-audio/blues/blues.00096.wav,blues,E minor,0,E major,parallel,0.941,3,1
-audio/blues/blues.00097.wav,blues,A minor,0,A minor,exact,0.264,2,0
-audio/blues/blues.00098.wav,blues,C minor,1,C major,parallel,0.256,3,0
-audio/blues/blues.00099.wav,blues,C minor,1,A minor,other,0.325,0,0
-audio/classical/classical.00000.wav,classical,(relative major only),,D major,pair-hit,0.758,2,1
-audio/classical/classical.00001.wav,classical,(relative major only),,B minor,pair-hit,0.912,3,1
-audio/classical/classical.00002.wav,classical,(relative major only),,A major,pair-hit,0.877,3,1
-audio/classical/classical.00003.wav,classical,(relative major only),,C major,pair-hit,0.907,3,1
-audio/classical/classical.00004.wav,classical,(relative major only),,G major,pair-miss,0.423,2,1
-audio/classical/classical.00005.wav,classical,(relative major only),,F minor,pair-miss,0.472,2,1
-audio/classical/classical.00006.wav,classical,(relative major only),,F minor,pair-miss,0.673,1,1
-audio/classical/classical.00007.wav,classical,(relative major only),,E♭ major,pair-hit,0.884,3,1
-audio/classical/classical.00008.wav,classical,(relative major only),,F major,pair-hit,0.755,3,1
-audio/classical/classical.00009.wav,classical,(relative major only),,E♭ major,pair-miss,0.592,0,1
-audio/classical/classical.00010.wav,classical,(relative major only),,B♭ major,pair-miss,0.782,3,1
-audio/classical/classical.00011.wav,classical,(relative major only),,C major,pair-miss,0.708,1,1
-audio/classical/classical.00012.wav,classical,(relative major only),,F major,pair-hit,0.993,3,1
-audio/classical/classical.00013.wav,classical,(relative major only),,G major,pair-hit,0.566,3,1
-audio/classical/classical.00014.wav,classical,(relative major only),,G major,pair-hit,0.868,3,1
-audio/classical/classical.00015.wav,classical,(relative major only),,E minor,pair-hit,0.402,3,1
-audio/classical/classical.00016.wav,classical,(relative major only),,D major,pair-miss,0.494,1,1
-audio/classical/classical.00017.wav,classical,(relative major only),,A minor,pair-miss,0.583,2,1
-audio/classical/classical.00018.wav,classical,(relative major only),,F minor,pair-hit,0.580,3,1
-audio/classical/classical.00019.wav,classical,(relative major only),,A♭ major,pair-hit,0.506,1,1
-audio/classical/classical.00020.wav,classical,(relative major only),,B♭ major,pair-miss,0.761,3,1
-audio/classical/classical.00021.wav,classical,(relative major only),,B♭ major,pair-hit,0.443,2,1
-audio/classical/classical.00022.wav,classical,(relative major only),,F major,pair-miss,0.765,3,1
-audio/classical/classical.00023.wav,classical,(relative major only),,E♭ major,pair-hit,0.874,2,1
-audio/classical/classical.00024.wav,classical,(relative major only),,G minor,pair-hit,0.657,3,1
-audio/classical/classical.00025.wav,classical,(relative major only),,G minor,pair-hit,0.468,3,1
-audio/classical/classical.00026.wav,classical,(relative major only),,G major,pair-miss,0.578,1,1
-audio/classical/classical.00027.wav,classical,(relative major only),,F major,pair-hit,0.935,3,1
-audio/classical/classical.00028.wav,classical,(relative major only),,G major,pair-hit,0.866,3,1
-audio/classical/classical.00029.wav,classical,(relative major only),,C major,pair-hit,0.662,3,1
-audio/classical/classical.00030.wav,classical,(relative major only),,B♭ major,pair-miss,0.454,3,1
-audio/classical/classical.00031.wav,classical,(relative major only),,F minor,pair-hit,0.172,0,0
-audio/classical/classical.00032.wav,classical,(relative major only),,D♭ major,pair-miss,0.508,1,1
-audio/classical/classical.00033.wav,classical,(relative major only),,C♯ minor,pair-miss,0.583,1,1
-audio/classical/classical.00034.wav,classical,(relative major only),,B♭ major,pair-miss,0.730,2,1
-audio/classical/classical.00035.wav,classical,(relative major only),,C♯ minor,pair-hit,0.449,3,1
-audio/classical/classical.00036.wav,classical,(relative major only),,C♯ minor,pair-miss,0.265,2,0
-audio/classical/classical.00037.wav,classical,(relative major only),,A minor,pair-hit,0.536,0,1
-audio/classical/classical.00038.wav,classical,(relative major only),,G major,pair-hit,0.356,2,0
-audio/classical/classical.00039.wav,classical,(relative major only),,B major,pair-miss,0.308,3,0
-audio/classical/classical.00040.wav,classical,(relative major only),,B major,pair-miss,0.451,1,1
-audio/classical/classical.00041.wav,classical,(relative major only),,C major,pair-miss,0.241,2,0
-audio/classical/classical.00042.wav,classical,(relative major only),,C major,pair-hit,0.658,1,1
-audio/classical/classical.00043.wav,classical,(relative major only),,E♭ major,pair-miss,0.992,3,1
-audio/classical/classical.00044.wav,classical,(relative major only),,A♭ major,pair-miss,0.584,2,1
-audio/classical/classical.00045.wav,classical,(relative major only),,C major,pair-hit,0.387,2,0
-audio/classical/classical.00046.wav,classical,(relative major only),,D major,pair-miss,0.318,1,0
-audio/classical/classical.00047.wav,classical,(relative major only),,E minor,pair-miss,0.765,3,1
-audio/classical/classical.00048.wav,classical,(relative major only),,G♯ minor,pair-miss,0.356,1,0
-audio/classical/classical.00049.wav,classical,(relative major only),,C major,pair-hit,0.776,3,1
-audio/classical/classical.00050.wav,classical,(relative major only),,D♭ major,pair-hit,0.979,2,1
-audio/classical/classical.00051.wav,classical,(relative major only),,D major,pair-hit,0.363,2,0
-audio/classical/classical.00052.wav,classical,(relative major only),,G minor,pair-miss,0.171,1,0
-audio/classical/classical.00053.wav,classical,(relative major only),,G minor,pair-miss,0.628,2,1
-audio/classical/classical.00054.wav,classical,(relative major only),,C minor,pair-miss,0.359,0,0
-audio/classical/classical.00055.wav,classical,(relative major only),,A major,pair-hit,0.521,1,1
-audio/classical/classical.00056.wav,classical,(relative major only),,G major,pair-hit,0.985,3,1
-audio/classical/classical.00057.wav,classical,(relative major only),,E♭ major,pair-miss,0.523,2,1
-audio/classical/classical.00058.wav,classical,(relative major only),,D minor,pair-miss,0.330,2,0
-audio/classical/classical.00059.wav,classical,(relative major only),,C major,pair-miss,0.346,1,0
-audio/classical/classical.00060.wav,classical,(relative major only),,C major,pair-hit,0.493,3,1
-audio/classical/classical.00061.wav,classical,(relative major only),,C major,pair-hit,0.937,2,1
-audio/classical/classical.00062.wav,classical,(relative major only),,B♭ major,pair-hit,0.425,2,1
-audio/classical/classical.00063.wav,classical,(relative major only),,B♭ major,pair-hit,0.942,2,1
-audio/classical/classical.00064.wav,classical,(relative major only),,A♭ major,pair-miss,0.524,1,1
-audio/classical/classical.00065.wav,classical,(relative major only),,D major,pair-miss,0.773,1,1
-audio/classical/classical.00066.wav,classical,(relative major only),,E♭ major,pair-miss,0.435,1,1
-audio/classical/classical.00067.wav,classical,(relative major only),,C major,pair-hit,0.956,3,1
-audio/classical/classical.00068.wav,classical,(relative major only),,F major,pair-hit,0.989,3,1
-audio/classical/classical.00069.wav,classical,(relative major only),,F major,pair-hit,0.975,3,1
-audio/classical/classical.00070.wav,classical,(relative major only),,F major,pair-hit,0.454,2,1
-audio/classical/classical.00071.wav,classical,(relative major only),,F major,pair-hit,0.926,3,1
-audio/classical/classical.00072.wav,classical,(relative major only),,B♭ major,pair-hit,0.627,2,1
-audio/classical/classical.00073.wav,classical,(relative major only),,F major,pair-hit,0.929,3,1
-audio/classical/classical.00074.wav,classical,(relative major only),,B♭ major,pair-hit,0.906,2,1
-audio/classical/classical.00075.wav,classical,(relative major only),,F minor,pair-miss,0.356,3,0
-audio/classical/classical.00076.wav,classical,(relative major only),,A♭ major,pair-hit,0.575,0,1
-audio/classical/classical.00077.wav,classical,(relative major only),,E♭ major,pair-hit,0.681,2,1
-audio/classical/classical.00078.wav,classical,(relative major only),,A♭ major,pair-hit,0.744,2,1
-audio/classical/classical.00079.wav,classical,(relative major only),,E♭ major,pair-hit,0.693,3,1
-audio/classical/classical.00080.wav,classical,(relative major only),,G major,pair-hit,0.289,0,0
-audio/classical/classical.00081.wav,classical,(relative major only),,D major,pair-hit,0.840,2,1
-audio/classical/classical.00082.wav,classical,(relative major only),,G minor,pair-miss,0.477,0,1
-audio/classical/classical.00083.wav,classical,(relative major only),,F major,pair-hit,0.991,3,1
-audio/classical/classical.00084.wav,classical,(relative major only),,G minor,pair-hit,0.698,1,1
-audio/classical/classical.00085.wav,classical,(relative major only),,B♭ major,pair-hit,0.622,2,1
-audio/classical/classical.00086.wav,classical,(relative major only),,E♭ major,pair-hit,0.822,3,1
-audio/classical/classical.00087.wav,classical,(relative major only),,G major,pair-hit,0.893,3,1
-audio/classical/classical.00088.wav,classical,(relative major only),,A♭ major,pair-hit,0.626,2,1
-audio/classical/classical.00089.wav,classical,(relative major only),,E major,pair-hit,0.519,2,1
-audio/classical/classical.00090.wav,classical,(relative major only),,E major,pair-hit,0.514,0,1
-audio/classical/classical.00091.wav,classical,(relative major only),,E major,pair-hit,0.928,2,1
-audio/classical/classical.00092.wav,classical,(relative major only),,E major,pair-hit,0.552,0,1
-audio/classical/classical.00093.wav,classical,(relative major only),,C major,pair-hit,0.713,3,1
-audio/classical/classical.00094.wav,classical,(relative major only),,G minor,pair-hit,0.547,3,1
-audio/classical/classical.00095.wav,classical,(relative major only),,B♭ major,pair-hit,0.863,3,1
-audio/classical/classical.00096.wav,classical,(relative major only),,G major,pair-miss,0.335,0,0
-audio/classical/classical.00097.wav,classical,(relative major only),,C major,pair-hit,0.434,2,1
-audio/classical/classical.00098.wav,classical,(relative major only),,F major,pair-hit,0.913,3,1
-audio/classical/classical.00099.wav,classical,(relative major only),,G major,pair-miss,0.316,1,0
-audio/country/country.00000.wav,country,A major,1,F♯ minor,relative,0.381,2,0
-audio/country/country.00001.wav,country,B major,1,B minor,parallel,0.445,1,1
-audio/country/country.00002.wav,country,A major,1,A major,exact,0.786,3,1
-audio/country/country.00003.wav,country,G major,1,G major,exact,0.387,2,0
-audio/country/country.00004.wav,country,E major,1,E major,exact,0.487,3,1
-audio/country/country.00005.wav,country,G major,1,G major,exact,0.567,2,1
-audio/country/country.00006.wav,country,A# major,1,B♭ major,exact,0.297,0,0
-audio/country/country.00007.wav,country,G# major,1,A♭ major,exact,0.440,3,1
-audio/country/country.00008.wav,country,E major,1,E major,exact,0.627,3,1
-audio/country/country.00009.wav,country,G minor,1,G minor,exact,0.526,0,1
-audio/country/country.00010.wav,country,C major,1,C major,exact,0.576,2,1
-audio/country/country.00011.wav,country,G major,1,G major,exact,0.528,2,1
-audio/country/country.00012.wav,country,C major,1,C major,exact,0.654,3,1
-audio/country/country.00013.wav,country,A major,1,A major,exact,0.657,3,1
-audio/country/country.00014.wav,country,A major,1,A major,exact,0.552,3,1
-audio/country/country.00015.wav,country,G# major,1,A♭ major,exact,0.366,2,0
-audio/country/country.00016.wav,country,F major,1,F major,exact,0.466,3,1
-audio/country/country.00017.wav,country,D major,1,G major,fifth,0.519,0,1
-audio/country/country.00018.wav,country,F major,1,F major,exact,0.795,2,1
-audio/country/country.00019.wav,country,C major,1,C major,exact,0.353,3,0
-audio/country/country.00020.wav,country,A# major,1,B♭ major,exact,0.650,3,1
-audio/country/country.00021.wav,country,F major,1,F major,exact,0.373,2,0
-audio/country/country.00022.wav,country,B major,1,G♯ minor,relative,0.455,2,1
-audio/country/country.00023.wav,country,F major,1,F major,exact,0.830,2,1
-audio/country/country.00024.wav,country,C major,1,C major,exact,0.740,2,1
-audio/country/country.00025.wav,country,(relative major only),,E minor,pair-hit,0.476,3,1
-audio/country/country.00026.wav,country,G major,1,D major,fifth,0.621,1,1
-audio/country/country.00027.wav,country,A major,1,A major,exact,0.680,3,1
-audio/country/country.00028.wav,country,D major,1,D major,exact,0.731,3,1
-audio/country/country.00029.wav,country,C# major,1,D♭ major,exact,0.576,3,1
-audio/country/country.00030.wav,country,D major,1,D major,exact,0.925,3,1
-audio/country/country.00031.wav,country,F major,1,C major,fifth,0.674,2,1
-audio/country/country.00032.wav,country,E major,1,E major,exact,0.662,2,1
-audio/country/country.00033.wav,country,E major,1,B major,fifth,0.687,3,1
-audio/country/country.00034.wav,country,D major,1,D major,exact,0.772,3,1
-audio/country/country.00035.wav,country,F major,1,F major,exact,0.488,2,1
-audio/country/country.00036.wav,country,C# major,1,D♭ major,exact,0.857,3,1
-audio/country/country.00037.wav,country,C# major,1,A♭ major,fifth,0.373,3,0
-audio/country/country.00038.wav,country,C major,1,G major,fifth,0.340,3,0
-audio/country/country.00039.wav,country,A major,1,A major,exact,0.555,3,1
-audio/country/country.00040.wav,country,G major,1,G major,exact,0.663,2,1
-audio/country/country.00041.wav,country,A minor,1,A minor,exact,0.684,2,1
-audio/country/country.00042.wav,country,A minor,1,A minor,exact,0.688,3,1
-audio/country/country.00043.wav,country,D major,1,D major,exact,0.501,3,1
-audio/country/country.00044.wav,country,E major,1,E major,exact,0.601,2,1
-audio/country/country.00045.wav,country,G# major,1,A♭ major,exact,0.489,3,1
-audio/country/country.00046.wav,country,D major,1,D major,exact,0.540,2,1
-audio/country/country.00047.wav,country,C major,1,C major,exact,0.891,3,1
-audio/country/country.00048.wav,country,A# major,1,F major,fifth,0.365,2,0
-audio/country/country.00049.wav,country,G major,1,G major,exact,0.780,3,1
-audio/country/country.00050.wav,country,C major,1,C major,exact,0.542,1,1
-audio/country/country.00051.wav,country,E major,1,E major,exact,0.835,3,1
-audio/country/country.00052.wav,country,F major,1,F major,exact,0.772,2,1
-audio/country/country.00053.wav,country,A minor,1,A minor,exact,0.707,2,1
-audio/country/country.00054.wav,country,D# major,1,E♭ major,exact,0.844,2,1
-audio/country/country.00055.wav,country,E major,1,E major,exact,0.758,3,1
-audio/country/country.00056.wav,country,F major,1,F major,exact,0.920,3,1
-audio/country/country.00057.wav,country,C# major,1,A♭ major,fifth,0.462,2,1
-audio/country/country.00058.wav,country,D# major,1,E♭ major,exact,0.814,3,1
-audio/country/country.00059.wav,country,D# major,1,A♭ major,fifth,0.878,1,1
-audio/country/country.00060.wav,country,F major,1,F major,exact,0.677,2,1
-audio/country/country.00061.wav,country,D major,1,D major,exact,0.786,2,1
-audio/country/country.00062.wav,country,D major,1,D minor,parallel,0.565,2,1
-audio/country/country.00063.wav,country,B minor,1,B minor,exact,0.520,3,1
-audio/country/country.00064.wav,country,F major,1,F major,exact,0.957,2,1
-audio/country/country.00065.wav,country,E major,1,E major,exact,0.452,3,1
-audio/country/country.00066.wav,country,D major,1,D major,exact,0.423,2,1
-audio/country/country.00067.wav,country,C# major,1,D♭ major,exact,0.449,2,1
-audio/country/country.00068.wav,country,D major,1,D major,exact,0.877,3,1
-audio/country/country.00069.wav,country,D major,1,D major,exact,0.862,3,1
-audio/country/country.00070.wav,country,E major,1,E major,exact,0.388,3,0
-audio/country/country.00071.wav,country,D major,1,G major,fifth,0.331,2,0
-audio/country/country.00072.wav,country,D major,1,F♯ minor,other,0.499,1,1
-audio/country/country.00073.wav,country,E major,1,E major,exact,0.531,2,1
-audio/country/country.00074.wav,country,G major,1,G major,exact,0.757,3,1
-audio/country/country.00075.wav,country,A major,1,A minor,parallel,0.662,1,1
-audio/country/country.00076.wav,country,D major,1,D major,exact,0.668,3,1
-audio/country/country.00077.wav,country,F major,1,F major,exact,0.806,2,1
-audio/country/country.00078.wav,country,A major,1,A major,exact,0.504,2,1
-audio/country/country.00079.wav,country,C major,1,C major,exact,0.772,2,1
-audio/country/country.00080.wav,country,G major,1,D major,fifth,0.507,2,1
-audio/country/country.00081.wav,country,A major,1,A major,exact,0.356,1,0
-audio/country/country.00082.wav,country,C major,1,C major,exact,0.368,2,0
-audio/country/country.00083.wav,country,E major,1,E major,exact,0.522,3,1
-audio/country/country.00084.wav,country,G major,1,G major,exact,0.569,2,1
-audio/country/country.00085.wav,country,A major,1,A major,exact,0.911,3,1
-audio/country/country.00086.wav,country,A# major,1,B♭ major,exact,0.403,3,1
-audio/country/country.00087.wav,country,G major,1,C major,fifth,0.473,0,1
-audio/country/country.00088.wav,country,E major,1,E major,exact,0.417,2,1
-audio/country/country.00089.wav,country,A major,1,A major,exact,0.715,3,1
-audio/country/country.00090.wav,country,E major,1,E major,exact,0.570,2,1
-audio/country/country.00091.wav,country,D# major,1,E♭ major,exact,0.631,2,1
-audio/country/country.00092.wav,country,G major,1,G major,exact,0.610,2,1
-audio/country/country.00093.wav,country,G major,1,G major,exact,0.485,0,1
-audio/country/country.00094.wav,country,C major,1,C major,exact,0.774,3,1
-audio/country/country.00095.wav,country,A# major,1,B♭ major,exact,0.727,3,1
-audio/country/country.00096.wav,country,G major,1,G major,exact,0.926,3,1
-audio/country/country.00097.wav,country,F major,1,F major,exact,0.853,3,1
-audio/country/country.00098.wav,country,C major,1,C major,exact,0.845,3,1
-audio/country/country.00099.wav,country,B major,1,F♯ major,fifth,0.292,2,0
-audio/disco/disco.00000.wav,disco,A minor,0,G major,other,0.283,0,0
-audio/disco/disco.00001.wav,disco,A minor,1,A minor,exact,0.402,2,1
-audio/disco/disco.00002.wav,disco,F major,0,B minor,other,0.367,0,0
-audio/disco/disco.00003.wav,disco,C minor,1,A minor,other,0.391,1,0
-audio/disco/disco.00004.wav,disco,E major,1,A major,fifth,0.230,0,0
-audio/disco/disco.00005.wav,disco,C minor,0,A minor,other,0.700,3,1
-audio/disco/disco.00006.wav,disco,C# minor,1,G♯ minor,fifth,0.357,0,0
-audio/disco/disco.00007.wav,disco,A major,1,A major,exact,0.722,3,1
-audio/disco/disco.00008.wav,disco,A minor,0,G♯ minor,other,0.450,0,1
-audio/disco/disco.00009.wav,disco,C minor,1,B♭ major,other,0.291,2,0
-audio/disco/disco.00010.wav,disco,A# minor,1,F minor,fifth,0.169,0,0
-audio/disco/disco.00011.wav,disco,A minor,1,A minor,exact,0.816,3,1
-audio/disco/disco.00012.wav,disco,C major,1,C major,exact,0.365,2,0
-audio/disco/disco.00013.wav,disco,E minor,1,A major,other,0.210,0,0
-audio/disco/disco.00014.wav,disco,F minor,1,F minor,exact,0.572,1,1
-audio/disco/disco.00015.wav,disco,E minor,1,G major,relative,0.375,1,0
-audio/disco/disco.00016.wav,disco,A major,1,A major,exact,0.267,2,0
-audio/disco/disco.00017.wav,disco,C minor,1,C minor,exact,0.252,3,0
-audio/disco/disco.00018.wav,disco,C# minor,1,G♯ minor,fifth,0.343,0,0
-audio/disco/disco.00019.wav,disco,A# major,1,B♭ major,exact,0.170,2,0
-audio/disco/disco.00020.wav,disco,B major,1,B minor,parallel,0.500,0,1
-audio/disco/disco.00021.wav,disco,C major,1,C major,exact,0.522,2,1
-audio/disco/disco.00022.wav,disco,B minor,1,B minor,exact,0.353,0,0
-audio/disco/disco.00023.wav,disco,C minor,1,C minor,exact,0.220,1,0
-audio/disco/disco.00024.wav,disco,F# major,1,F♯ major,exact,0.469,2,1
-audio/disco/disco.00025.wav,disco,F minor,1,F minor,exact,0.417,2,1
-audio/disco/disco.00026.wav,disco,F major,0,G minor,other,0.337,2,0
-audio/disco/disco.00027.wav,disco,A major,0,A major,exact,0.378,3,0
-audio/disco/disco.00028.wav,disco,G minor,1,G minor,exact,0.424,2,1
-audio/disco/disco.00029.wav,disco,E minor,0,E major,parallel,0.266,2,0
-audio/disco/disco.00030.wav,disco,G major,1,E minor,relative,0.324,0,0
-audio/disco/disco.00031.wav,disco,D major,1,B minor,relative,0.167,0,0
-audio/disco/disco.00032.wav,disco,D minor,1,D minor,exact,0.657,3,1
-audio/disco/disco.00033.wav,disco,F major,1,F major,exact,0.743,2,1
-audio/disco/disco.00034.wav,disco,D major,1,D major,exact,0.710,3,1
-audio/disco/disco.00035.wav,disco,D# minor,1,E♭ minor,exact,0.503,3,1
-audio/disco/disco.00036.wav,disco,F major,1,C major,fifth,0.424,3,1
-audio/disco/disco.00037.wav,disco,F# major,1,F♯ minor,parallel,0.377,0,0
-audio/disco/disco.00038.wav,disco,F major,1,G minor,other,0.274,1,0
-audio/disco/disco.00039.wav,disco,G major,1,G major,exact,0.693,2,1
-audio/disco/disco.00040.wav,disco,G minor,1,G minor,exact,0.505,1,1
-audio/disco/disco.00041.wav,disco,D major,1,D major,exact,0.778,2,1
-audio/disco/disco.00042.wav,disco,G major,1,G major,exact,0.763,3,1
-audio/disco/disco.00043.wav,disco,C major,1,A minor,relative,0.577,3,1
-audio/disco/disco.00044.wav,disco,G# major,1,A♭ major,exact,0.565,2,1
-audio/disco/disco.00045.wav,disco,A# major,1,G minor,relative,0.560,2,1
-audio/disco/disco.00046.wav,disco,G minor,1,G minor,exact,0.425,1,1
-audio/disco/disco.00047.wav,disco,A minor,1,C major,relative,0.504,3,1
-audio/disco/disco.00048.wav,disco,D major,1,D major,exact,0.334,2,0
-audio/disco/disco.00049.wav,disco,B major,1,B major,exact,0.488,3,1
-audio/disco/disco.00050.wav,disco,C minor,1,C minor,exact,0.549,3,1
-audio/disco/disco.00051.wav,disco,C minor,1,C minor,exact,0.514,3,1
-audio/disco/disco.00052.wav,disco,G minor,1,B♭ major,relative,0.279,2,0
-audio/disco/disco.00053.wav,disco,G# minor,1,A minor,other,0.403,1,1
-audio/disco/disco.00054.wav,disco,A minor,1,A minor,exact,0.762,3,1
-audio/disco/disco.00055.wav,disco,C major,0,F major,fifth,0.300,2,0
-audio/disco/disco.00056.wav,disco,E minor,1,E minor,exact,0.420,3,1
-audio/disco/disco.00057.wav,disco,G# major,1,A♭ major,exact,0.300,0,0
-audio/disco/disco.00058.wav,disco,D minor,1,D minor,exact,0.298,0,0
-audio/disco/disco.00059.wav,disco,B minor,1,B minor,exact,0.441,3,1
-audio/disco/disco.00060.wav,disco,F major,0,F major,exact,0.324,2,0
-audio/disco/disco.00061.wav,disco,C minor,1,C minor,exact,0.205,0,0
-audio/disco/disco.00062.wav,disco,C minor,1,C minor,exact,0.363,3,0
-audio/disco/disco.00063.wav,disco,D minor,0,F minor,other,0.418,0,1
-audio/disco/disco.00064.wav,disco,C major,1,C major,exact,0.670,3,1
-audio/disco/disco.00065.wav,disco,B minor,1,B minor,exact,0.572,2,1
-audio/disco/disco.00066.wav,disco,A minor,1,A minor,exact,0.356,1,0
-audio/disco/disco.00067.wav,disco,A major,1,A major,exact,0.544,3,1
-audio/disco/disco.00068.wav,disco,B major,1,F♯ minor,other,0.364,0,0
-audio/disco/disco.00069.wav,disco,B minor,0,A minor,other,0.146,2,0
-audio/disco/disco.00070.wav,disco,C minor,1,C minor,exact,0.469,3,1
-audio/disco/disco.00071.wav,disco,F minor,1,F minor,exact,0.493,0,1
-audio/disco/disco.00072.wav,disco,D major,1,D major,exact,0.467,3,1
-audio/disco/disco.00073.wav,disco,G minor,1,G minor,exact,0.594,2,1
-audio/disco/disco.00074.wav,disco,F minor,0,F minor,exact,0.454,0,1
-audio/disco/disco.00075.wav,disco,F major,0,C major,fifth,0.187,1,0
-audio/disco/disco.00076.wav,disco,(relative major only),,F minor,pair-miss,0.259,0,0
-audio/disco/disco.00077.wav,disco,C major,1,A minor,relative,0.443,3,1
-audio/disco/disco.00078.wav,disco,F major,1,F major,exact,0.447,3,1
-audio/disco/disco.00079.wav,disco,A# minor,1,F minor,fifth,0.284,1,0
-audio/disco/disco.00080.wav,disco,A# minor,1,D♭ major,relative,0.437,3,1
-audio/disco/disco.00081.wav,disco,A minor,1,A minor,exact,0.631,3,1
-audio/disco/disco.00082.wav,disco,F minor,0,C minor,fifth,0.339,3,0
-audio/disco/disco.00083.wav,disco,E minor,1,C♯ minor,other,0.289,0,0
-audio/disco/disco.00084.wav,disco,F minor,0,A minor,other,0.155,2,0
-audio/disco/disco.00085.wav,disco,E minor,1,A minor,fifth,0.207,2,0
-audio/disco/disco.00086.wav,disco,C major,1,C minor,parallel,0.228,3,0
-audio/disco/disco.00087.wav,disco,(relative major only),,C minor,pair-hit,0.269,0,0
-audio/disco/disco.00088.wav,disco,C major,1,C major,exact,0.416,2,1
-audio/disco/disco.00089.wav,disco,F major,0,C major,fifth,0.371,3,0
-audio/disco/disco.00090.wav,disco,G major,0,G minor,parallel,0.246,1,0
-audio/disco/disco.00091.wav,disco,C minor,1,C minor,exact,0.626,3,1
-audio/disco/disco.00092.wav,disco,E major,1,E major,exact,0.817,3,1
-audio/disco/disco.00093.wav,disco,F major,1,A minor,other,0.202,3,0
-audio/disco/disco.00094.wav,disco,C minor,1,C major,parallel,0.600,3,1
-audio/disco/disco.00095.wav,disco,D minor,1,D minor,exact,0.456,2,1
-audio/disco/disco.00096.wav,disco,G major,1,C major,fifth,0.353,0,0
-audio/disco/disco.00097.wav,disco,A# minor,1,B♭ minor,exact,0.802,1,1
-audio/disco/disco.00098.wav,disco,B minor,1,B minor,exact,0.513,3,1
-audio/disco/disco.00099.wav,disco,B minor,1,B minor,exact,0.513,3,1
-audio/hiphop/hiphop.00000.wav,hiphop,E minor,1,E minor,exact,0.471,1,1
-audio/hiphop/hiphop.00001.wav,hiphop,D minor,1,D minor,exact,0.400,0,1
-audio/hiphop/hiphop.00002.wav,hiphop,A# major,1,B♭ minor,parallel,0.229,0,0
-audio/hiphop/hiphop.00003.wav,hiphop,A minor,0,C minor,other,0.220,2,0
-audio/hiphop/hiphop.00004.wav,hiphop,A minor,1,D minor,fifth,0.355,1,0
-audio/hiphop/hiphop.00005.wav,hiphop,(relative major only),,G♯ minor,pair-miss,0.103,0,0
-audio/hiphop/hiphop.00006.wav,hiphop,G# minor,1,G♯ minor,exact,0.343,3,0
-audio/hiphop/hiphop.00007.wav,hiphop,A minor,1,A minor,exact,0.531,2,1
-audio/hiphop/hiphop.00008.wav,hiphop,B minor,1,E minor,fifth,0.187,1,0
-audio/hiphop/hiphop.00009.wav,hiphop,E minor,1,B minor,fifth,0.259,1,0
-audio/hiphop/hiphop.00010.wav,hiphop,C# minor,1,E minor,other,0.104,2,0
-audio/hiphop/hiphop.00011.wav,hiphop,G minor,1,D minor,fifth,0.510,3,1
-audio/hiphop/hiphop.00012.wav,hiphop,D# minor,1,D minor,other,0.166,2,0
-audio/hiphop/hiphop.00013.wav,hiphop,E minor,1,E minor,exact,0.470,1,1
-audio/hiphop/hiphop.00014.wav,hiphop,G# minor,1,A♭ major,parallel,0.677,3,1
-audio/hiphop/hiphop.00015.wav,hiphop,(relative major only),,C major,pair-miss,0.261,2,0
-audio/hiphop/hiphop.00016.wav,hiphop,D minor,1,D minor,exact,0.366,0,0
+audio/blues/blues.00000.wav,blues,G minor,1,G minor,exact,0.616,2,1
+audio/blues/blues.00001.wav,blues,E minor,0,G minor,other,0.420,0,1
+audio/blues/blues.00002.wav,blues,E minor,1,E minor,exact,0.789,2,1
+audio/blues/blues.00003.wav,blues,E minor,1,E minor,exact,0.518,1,1
+audio/blues/blues.00004.wav,blues,A# minor,1,B♭ minor,exact,0.570,1,1
+audio/blues/blues.00005.wav,blues,F# minor,0,G minor,other,0.875,2,1
+audio/blues/blues.00006.wav,blues,F minor,1,F minor,exact,0.715,0,1
+audio/blues/blues.00007.wav,blues,A# minor,1,B♭ minor,exact,0.429,0,1
+audio/blues/blues.00008.wav,blues,E minor,1,B minor,fifth,0.326,0,0
+audio/blues/blues.00009.wav,blues,G minor,1,G minor,exact,0.600,0,1
+audio/blues/blues.00010.wav,blues,F minor,1,C minor,fifth,0.534,3,1
+audio/blues/blues.00011.wav,blues,E minor,1,E minor,exact,0.668,1,1
+audio/blues/blues.00012.wav,blues,B minor,1,B minor,exact,0.752,3,1
+audio/blues/blues.00013.wav,blues,A# minor,1,B♭ minor,exact,0.302,0,0
+audio/blues/blues.00014.wav,blues,A# minor,1,B minor,other,0.296,0,0
+audio/blues/blues.00015.wav,blues,A# minor,1,B minor,other,0.453,3,1
+audio/blues/blues.00016.wav,blues,A minor,0,A minor,exact,0.739,3,1
+audio/blues/blues.00017.wav,blues,A minor,1,A minor,exact,0.683,3,1
+audio/blues/blues.00018.wav,blues,A# minor,0,E♭ minor,fifth,0.136,1,0
+audio/blues/blues.00019.wav,blues,A minor,1,A minor,exact,0.650,1,1
+audio/blues/blues.00020.wav,blues,E minor,1,E minor,exact,0.690,0,1
+audio/blues/blues.00021.wav,blues,F minor,1,F♯ minor,other,0.326,1,0
+audio/blues/blues.00022.wav,blues,F minor,1,F minor,exact,0.365,0,0
+audio/blues/blues.00023.wav,blues,A minor,1,A major,parallel,0.571,3,1
+audio/blues/blues.00024.wav,blues,A# minor,1,B♭ minor,exact,0.519,0,1
+audio/blues/blues.00025.wav,blues,A# minor,1,B♭ minor,exact,0.622,0,1
+audio/blues/blues.00026.wav,blues,A# minor,0,B minor,other,0.258,1,0
+audio/blues/blues.00027.wav,blues,A# minor,0,E minor,other,0.569,1,1
+audio/blues/blues.00028.wav,blues,A# minor,1,A minor,other,0.247,0,0
+audio/blues/blues.00029.wav,blues,D minor,1,D minor,exact,0.848,3,1
+audio/blues/blues.00030.wav,blues,C minor,1,C minor,exact,0.317,0,0
+audio/blues/blues.00031.wav,blues,D minor,0,D major,parallel,0.616,3,1
+audio/blues/blues.00032.wav,blues,C minor,1,C minor,exact,0.343,0,0
+audio/blues/blues.00033.wav,blues,F minor,0,F major,parallel,0.876,3,1
+audio/blues/blues.00034.wav,blues,D minor,1,D minor,exact,0.827,2,1
+audio/blues/blues.00035.wav,blues,A# major,1,F major,fifth,0.339,3,0
+audio/blues/blues.00036.wav,blues,F minor,1,F major,parallel,0.308,1,0
+audio/blues/blues.00037.wav,blues,F minor,0,F minor,exact,0.923,3,1
+audio/blues/blues.00038.wav,blues,D minor,0,E♭ minor,other,0.565,1,1
+audio/blues/blues.00039.wav,blues,F minor,0,F major,parallel,0.836,3,1
+audio/blues/blues.00040.wav,blues,G# major,0,A♭ major,exact,0.418,3,1
+audio/blues/blues.00041.wav,blues,E minor,0,E♭ minor,other,0.289,0,0
+audio/blues/blues.00042.wav,blues,G minor,0,F♯ major,other,0.226,3,0
+audio/blues/blues.00043.wav,blues,B minor,1,E major,other,0.394,2,0
+audio/blues/blues.00044.wav,blues,D# minor,1,E♭ minor,exact,0.542,0,1
+audio/blues/blues.00045.wav,blues,D# minor,0,G♯ minor,fifth,0.195,0,0
+audio/blues/blues.00046.wav,blues,D# minor,1,E♭ minor,exact,0.596,0,1
+audio/blues/blues.00047.wav,blues,C# minor,1,C♯ minor,exact,0.769,3,1
+audio/blues/blues.00048.wav,blues,D# minor,1,E♭ minor,exact,0.390,0,0
+audio/blues/blues.00049.wav,blues,D# minor,0,B♭ minor,fifth,0.680,3,1
+audio/blues/blues.00050.wav,blues,B minor,1,B minor,exact,0.549,0,1
+audio/blues/blues.00051.wav,blues,E minor,1,E major,parallel,0.611,3,1
+audio/blues/blues.00052.wav,blues,G minor,1,C major,other,0.611,3,1
+audio/blues/blues.00053.wav,blues,G# minor,1,G♯ minor,exact,0.748,1,1
+audio/blues/blues.00054.wav,blues,A minor,1,D major,other,0.334,2,0
+audio/blues/blues.00055.wav,blues,G minor,1,G minor,exact,0.314,2,0
+audio/blues/blues.00056.wav,blues,E minor,1,E minor,exact,0.689,2,1
+audio/blues/blues.00057.wav,blues,B minor,1,B minor,exact,0.603,0,1
+audio/blues/blues.00058.wav,blues,G minor,0,G♯ minor,other,0.481,0,1
+audio/blues/blues.00059.wav,blues,G minor,1,G minor,exact,0.368,0,0
+audio/blues/blues.00060.wav,blues,A minor,1,A minor,exact,0.426,0,1
+audio/blues/blues.00061.wav,blues,G minor,1,C minor,fifth,0.170,0,0
+audio/blues/blues.00062.wav,blues,G minor,0,F major,other,0.377,2,0
+audio/blues/blues.00063.wav,blues,F minor,1,F minor,exact,0.420,0,1
+audio/blues/blues.00064.wav,blues,F minor,1,F major,parallel,0.441,2,1
+audio/blues/blues.00065.wav,blues,C minor,1,C minor,exact,0.750,1,1
+audio/blues/blues.00066.wav,blues,G minor,1,D minor,fifth,0.304,3,0
+audio/blues/blues.00067.wav,blues,G minor,1,G major,parallel,0.366,1,0
+audio/blues/blues.00068.wav,blues,F major,1,F major,exact,0.763,3,1
+audio/blues/blues.00069.wav,blues,G minor,1,C major,other,0.458,3,1
+audio/blues/blues.00070.wav,blues,F minor,1,F minor,exact,0.150,0,0
+audio/blues/blues.00071.wav,blues,F minor,1,F major,parallel,0.759,2,1
+audio/blues/blues.00072.wav,blues,F minor,0,G major,other,0.723,3,1
+audio/blues/blues.00073.wav,blues,D# minor,1,E♭ major,parallel,0.493,3,1
+audio/blues/blues.00074.wav,blues,D# minor,1,E♭ minor,exact,0.225,0,0
+audio/blues/blues.00075.wav,blues,C minor,0,A minor,other,0.454,3,1
+audio/blues/blues.00076.wav,blues,A# minor,0,B♭ major,parallel,0.837,3,1
+audio/blues/blues.00077.wav,blues,F minor,0,C major,other,0.313,1,0
+audio/blues/blues.00078.wav,blues,D# minor,1,E♭ minor,exact,0.559,0,1
+audio/blues/blues.00079.wav,blues,D# minor,1,E♭ minor,exact,0.849,3,1
+audio/blues/blues.00080.wav,blues,C minor,0,C major,parallel,0.503,3,1
+audio/blues/blues.00081.wav,blues,G minor,1,C major,other,0.380,2,0
+audio/blues/blues.00082.wav,blues,A minor,0,A major,parallel,0.553,2,1
+audio/blues/blues.00083.wav,blues,A# minor,0,B♭ major,parallel,0.469,2,1
+audio/blues/blues.00084.wav,blues,D# minor,0,C minor,other,0.619,1,1
+audio/blues/blues.00085.wav,blues,G minor,1,G major,parallel,0.711,3,1
+audio/blues/blues.00086.wav,blues,G minor,1,D minor,fifth,0.228,2,0
+audio/blues/blues.00087.wav,blues,F# minor,0,D♭ major,other,0.369,0,0
+audio/blues/blues.00088.wav,blues,(relative major only),,G minor,pair-hit,0.620,2,1
+audio/blues/blues.00089.wav,blues,A minor,1,A minor,exact,0.739,3,1
+audio/blues/blues.00090.wav,blues,E minor,1,E major,parallel,0.459,3,1
+audio/blues/blues.00091.wav,blues,E minor,1,E minor,exact,0.216,0,0
+audio/blues/blues.00092.wav,blues,(relative major only),,F♯ minor,pair-miss,0.307,0,0
+audio/blues/blues.00093.wav,blues,E minor,0,B minor,fifth,0.342,0,0
+audio/blues/blues.00094.wav,blues,A minor,0,A major,parallel,0.553,1,1
+audio/blues/blues.00095.wav,blues,E minor,1,B minor,fifth,0.471,0,1
+audio/blues/blues.00096.wav,blues,E minor,0,E major,parallel,0.827,3,1
+audio/blues/blues.00097.wav,blues,A minor,0,A major,parallel,0.272,1,0
+audio/blues/blues.00098.wav,blues,C minor,1,C major,parallel,0.348,3,0
+audio/blues/blues.00099.wav,blues,C minor,1,C minor,exact,0.413,0,1
+audio/classical/classical.00000.wav,classical,(relative major only),,D major,pair-hit,0.359,2,0
+audio/classical/classical.00001.wav,classical,(relative major only),,B minor,pair-hit,0.798,3,1
+audio/classical/classical.00002.wav,classical,(relative major only),,A major,pair-hit,0.763,3,1
+audio/classical/classical.00003.wav,classical,(relative major only),,C major,pair-hit,0.764,3,1
+audio/classical/classical.00004.wav,classical,(relative major only),,A minor,pair-miss,0.441,1,1
+audio/classical/classical.00005.wav,classical,(relative major only),,F minor,pair-miss,0.545,2,1
+audio/classical/classical.00006.wav,classical,(relative major only),,F minor,pair-miss,0.750,1,1
+audio/classical/classical.00007.wav,classical,(relative major only),,E♭ major,pair-hit,0.765,3,1
+audio/classical/classical.00008.wav,classical,(relative major only),,F major,pair-hit,0.654,3,1
+audio/classical/classical.00009.wav,classical,(relative major only),,C minor,pair-miss,0.590,3,1
+audio/classical/classical.00010.wav,classical,(relative major only),,B♭ major,pair-miss,0.678,3,1
+audio/classical/classical.00011.wav,classical,(relative major only),,C major,pair-miss,0.488,1,1
+audio/classical/classical.00012.wav,classical,(relative major only),,F major,pair-hit,0.751,3,1
+audio/classical/classical.00013.wav,classical,(relative major only),,G major,pair-hit,0.420,3,1
+audio/classical/classical.00014.wav,classical,(relative major only),,G major,pair-hit,0.744,3,1
+audio/classical/classical.00015.wav,classical,(relative major only),,E minor,pair-hit,0.372,3,0
+audio/classical/classical.00016.wav,classical,(relative major only),,G major,pair-hit,0.516,2,1
+audio/classical/classical.00017.wav,classical,(relative major only),,A minor,pair-miss,0.743,2,1
+audio/classical/classical.00018.wav,classical,(relative major only),,A♭ major,pair-hit,0.438,0,1
+audio/classical/classical.00019.wav,classical,(relative major only),,A♭ major,pair-hit,0.508,1,1
+audio/classical/classical.00020.wav,classical,(relative major only),,E♭ major,pair-hit,0.485,0,1
+audio/classical/classical.00021.wav,classical,(relative major only),,B♭ major,pair-hit,0.516,2,1
+audio/classical/classical.00022.wav,classical,(relative major only),,F major,pair-miss,0.606,3,1
+audio/classical/classical.00023.wav,classical,(relative major only),,E♭ major,pair-hit,0.713,2,1
+audio/classical/classical.00024.wav,classical,(relative major only),,G minor,pair-hit,0.722,3,1
+audio/classical/classical.00025.wav,classical,(relative major only),,G minor,pair-hit,0.762,3,1
+audio/classical/classical.00026.wav,classical,(relative major only),,C major,pair-hit,0.609,2,1
+audio/classical/classical.00027.wav,classical,(relative major only),,F major,pair-hit,0.661,3,1
+audio/classical/classical.00028.wav,classical,(relative major only),,G major,pair-hit,0.775,3,1
+audio/classical/classical.00029.wav,classical,(relative major only),,C major,pair-hit,0.540,3,1
+audio/classical/classical.00030.wav,classical,(relative major only),,E♭ major,pair-hit,0.341,0,0
+audio/classical/classical.00031.wav,classical,(relative major only),,F minor,pair-hit,0.212,0,0
+audio/classical/classical.00032.wav,classical,(relative major only),,D♭ major,pair-miss,0.596,1,1
+audio/classical/classical.00033.wav,classical,(relative major only),,C♯ minor,pair-miss,0.784,1,1
+audio/classical/classical.00034.wav,classical,(relative major only),,F major,pair-hit,0.473,1,1
+audio/classical/classical.00035.wav,classical,(relative major only),,C♯ minor,pair-hit,0.546,3,1
+audio/classical/classical.00036.wav,classical,(relative major only),,C♯ minor,pair-miss,0.491,2,1
+audio/classical/classical.00037.wav,classical,(relative major only),,A minor,pair-hit,0.461,0,1
+audio/classical/classical.00038.wav,classical,(relative major only),,D major,pair-miss,0.307,1,0
+audio/classical/classical.00039.wav,classical,(relative major only),,B major,pair-miss,0.629,3,1
+audio/classical/classical.00040.wav,classical,(relative major only),,G♯ minor,pair-miss,0.581,0,1
+audio/classical/classical.00041.wav,classical,(relative major only),,D minor,pair-hit,0.406,0,1
+audio/classical/classical.00042.wav,classical,(relative major only),,A minor,pair-hit,0.470,1,1
+audio/classical/classical.00043.wav,classical,(relative major only),,E♭ major,pair-miss,0.783,3,1
+audio/classical/classical.00044.wav,classical,(relative major only),,A♭ major,pair-miss,0.481,2,1
+audio/classical/classical.00045.wav,classical,(relative major only),,C major,pair-hit,0.386,2,0
+audio/classical/classical.00046.wav,classical,(relative major only),,G minor,pair-hit,0.521,2,1
+audio/classical/classical.00047.wav,classical,(relative major only),,E minor,pair-miss,0.518,3,1
+audio/classical/classical.00048.wav,classical,(relative major only),,G♯ minor,pair-miss,0.571,1,1
+audio/classical/classical.00049.wav,classical,(relative major only),,C major,pair-hit,0.804,3,1
+audio/classical/classical.00050.wav,classical,(relative major only),,B♭ minor,pair-hit,0.514,1,1
+audio/classical/classical.00051.wav,classical,(relative major only),,D major,pair-hit,0.304,2,0
+audio/classical/classical.00052.wav,classical,(relative major only),,D minor,pair-hit,0.259,0,0
+audio/classical/classical.00053.wav,classical,(relative major only),,G minor,pair-miss,0.769,2,1
+audio/classical/classical.00054.wav,classical,(relative major only),,F minor,pair-hit,0.449,2,1
+audio/classical/classical.00055.wav,classical,(relative major only),,E major,pair-miss,0.452,1,1
+audio/classical/classical.00056.wav,classical,(relative major only),,G major,pair-hit,0.732,3,1
+audio/classical/classical.00057.wav,classical,(relative major only),,E♭ major,pair-miss,0.443,2,1
+audio/classical/classical.00058.wav,classical,(relative major only),,C major,pair-hit,0.367,1,0
+audio/classical/classical.00059.wav,classical,(relative major only),,A minor,pair-miss,0.371,2,0
+audio/classical/classical.00060.wav,classical,(relative major only),,C major,pair-hit,0.531,3,1
+audio/classical/classical.00061.wav,classical,(relative major only),,C major,pair-hit,0.641,2,1
+audio/classical/classical.00062.wav,classical,(relative major only),,B♭ major,pair-hit,0.615,2,1
+audio/classical/classical.00063.wav,classical,(relative major only),,B♭ major,pair-hit,0.738,2,1
+audio/classical/classical.00064.wav,classical,(relative major only),,C♯ minor,pair-hit,0.507,2,1
+audio/classical/classical.00065.wav,classical,(relative major only),,B minor,pair-miss,0.591,2,1
+audio/classical/classical.00066.wav,classical,(relative major only),,C minor,pair-miss,0.614,0,1
+audio/classical/classical.00067.wav,classical,(relative major only),,C major,pair-hit,0.888,3,1
+audio/classical/classical.00068.wav,classical,(relative major only),,F major,pair-hit,0.820,3,1
+audio/classical/classical.00069.wav,classical,(relative major only),,F major,pair-hit,0.820,3,1
+audio/classical/classical.00070.wav,classical,(relative major only),,F major,pair-hit,0.578,2,1
+audio/classical/classical.00071.wav,classical,(relative major only),,F major,pair-hit,0.765,3,1
+audio/classical/classical.00072.wav,classical,(relative major only),,B♭ major,pair-hit,0.687,2,1
+audio/classical/classical.00073.wav,classical,(relative major only),,F major,pair-hit,0.712,3,1
+audio/classical/classical.00074.wav,classical,(relative major only),,B♭ major,pair-hit,0.563,2,1
+audio/classical/classical.00075.wav,classical,(relative major only),,F minor,pair-miss,0.716,3,1
+audio/classical/classical.00076.wav,classical,(relative major only),,A♭ major,pair-hit,0.453,0,1
+audio/classical/classical.00077.wav,classical,(relative major only),,C minor,pair-hit,0.257,1,0
+audio/classical/classical.00078.wav,classical,(relative major only),,A♭ major,pair-hit,0.676,2,1
+audio/classical/classical.00079.wav,classical,(relative major only),,E♭ major,pair-hit,0.588,3,1
+audio/classical/classical.00080.wav,classical,(relative major only),,E♭ minor,pair-miss,0.293,0,0
+audio/classical/classical.00081.wav,classical,(relative major only),,D major,pair-hit,0.509,2,1
+audio/classical/classical.00082.wav,classical,(relative major only),,G minor,pair-miss,0.357,0,0
+audio/classical/classical.00083.wav,classical,(relative major only),,F major,pair-hit,0.706,3,1
+audio/classical/classical.00084.wav,classical,(relative major only),,E♭ major,pair-miss,0.436,2,1
+audio/classical/classical.00085.wav,classical,(relative major only),,B♭ major,pair-hit,0.491,2,1
+audio/classical/classical.00086.wav,classical,(relative major only),,E♭ major,pair-hit,0.731,3,1
+audio/classical/classical.00087.wav,classical,(relative major only),,G major,pair-hit,0.664,3,1
+audio/classical/classical.00088.wav,classical,(relative major only),,A♭ major,pair-hit,0.454,2,1
+audio/classical/classical.00089.wav,classical,(relative major only),,E major,pair-hit,0.567,2,1
+audio/classical/classical.00090.wav,classical,(relative major only),,C♯ minor,pair-hit,0.329,3,0
+audio/classical/classical.00091.wav,classical,(relative major only),,E major,pair-hit,0.845,2,1
+audio/classical/classical.00092.wav,classical,(relative major only),,B minor,pair-miss,0.311,0,0
+audio/classical/classical.00093.wav,classical,(relative major only),,C major,pair-hit,0.780,3,1
+audio/classical/classical.00094.wav,classical,(relative major only),,G minor,pair-hit,0.957,3,1
+audio/classical/classical.00095.wav,classical,(relative major only),,B♭ major,pair-hit,0.576,3,1
+audio/classical/classical.00096.wav,classical,(relative major only),,G minor,pair-hit,0.707,2,1
+audio/classical/classical.00097.wav,classical,(relative major only),,A minor,pair-hit,0.769,1,1
+audio/classical/classical.00098.wav,classical,(relative major only),,F major,pair-hit,0.866,3,1
+audio/classical/classical.00099.wav,classical,(relative major only),,G minor,pair-miss,0.154,1,0
+audio/country/country.00000.wav,country,A major,1,F♯ minor,relative,0.717,2,1
+audio/country/country.00001.wav,country,B major,1,B major,exact,0.500,2,1
+audio/country/country.00002.wav,country,A major,1,A major,exact,0.721,3,1
+audio/country/country.00003.wav,country,G major,1,G major,exact,0.421,2,1
+audio/country/country.00004.wav,country,E major,1,E major,exact,0.645,3,1
+audio/country/country.00005.wav,country,G major,1,G major,exact,0.505,2,1
+audio/country/country.00006.wav,country,A# major,1,B♭ major,exact,0.445,0,1
+audio/country/country.00007.wav,country,G# major,1,A♭ major,exact,0.399,3,0
+audio/country/country.00008.wav,country,E major,1,E major,exact,0.796,3,1
+audio/country/country.00009.wav,country,G minor,1,G minor,exact,0.419,0,1
+audio/country/country.00010.wav,country,C major,1,C major,exact,0.572,2,1
+audio/country/country.00011.wav,country,G major,1,G major,exact,0.587,2,1
+audio/country/country.00012.wav,country,C major,1,C major,exact,0.791,3,1
+audio/country/country.00013.wav,country,A major,1,A major,exact,0.801,3,1
+audio/country/country.00014.wav,country,A major,1,A major,exact,0.822,3,1
+audio/country/country.00015.wav,country,G# major,1,A♭ major,exact,0.371,2,0
+audio/country/country.00016.wav,country,F major,1,F major,exact,0.661,3,1
+audio/country/country.00017.wav,country,D major,1,G major,fifth,0.340,0,0
+audio/country/country.00018.wav,country,F major,1,F major,exact,0.696,2,1
+audio/country/country.00019.wav,country,C major,1,C major,exact,0.528,3,1
+audio/country/country.00020.wav,country,A# major,1,B♭ major,exact,0.799,3,1
+audio/country/country.00021.wav,country,F major,1,F major,exact,0.519,2,1
+audio/country/country.00022.wav,country,B major,1,G♯ minor,relative,0.758,2,1
+audio/country/country.00023.wav,country,F major,1,F major,exact,0.710,2,1
+audio/country/country.00024.wav,country,C major,1,C major,exact,0.634,2,1
+audio/country/country.00025.wav,country,(relative major only),,E minor,pair-hit,0.743,3,1
+audio/country/country.00026.wav,country,G major,1,D major,fifth,0.462,1,1
+audio/country/country.00027.wav,country,A major,1,A major,exact,0.723,3,1
+audio/country/country.00028.wav,country,D major,1,D major,exact,0.800,3,1
+audio/country/country.00029.wav,country,C# major,1,D♭ major,exact,0.811,3,1
+audio/country/country.00030.wav,country,D major,1,D major,exact,0.624,3,1
+audio/country/country.00031.wav,country,F major,1,C major,fifth,0.386,2,0
+audio/country/country.00032.wav,country,E major,1,E major,exact,0.482,2,1
+audio/country/country.00033.wav,country,E major,1,B major,fifth,0.618,3,1
+audio/country/country.00034.wav,country,D major,1,D major,exact,0.821,3,1
+audio/country/country.00035.wav,country,F major,1,F major,exact,0.598,2,1
+audio/country/country.00036.wav,country,C# major,1,D♭ major,exact,0.662,3,1
+audio/country/country.00037.wav,country,C# major,1,D♭ major,exact,0.311,0,0
+audio/country/country.00038.wav,country,C major,1,G major,fifth,0.430,3,1
+audio/country/country.00039.wav,country,A major,1,A major,exact,0.704,3,1
+audio/country/country.00040.wav,country,G major,1,G major,exact,0.708,2,1
+audio/country/country.00041.wav,country,A minor,1,A minor,exact,0.791,2,1
+audio/country/country.00042.wav,country,A minor,1,A minor,exact,0.797,3,1
+audio/country/country.00043.wav,country,D major,1,D major,exact,0.680,3,1
+audio/country/country.00044.wav,country,E major,1,E major,exact,0.666,2,1
+audio/country/country.00045.wav,country,G# major,1,A♭ major,exact,0.656,3,1
+audio/country/country.00046.wav,country,D major,1,D major,exact,0.584,2,1
+audio/country/country.00047.wav,country,C major,1,C major,exact,0.834,3,1
+audio/country/country.00048.wav,country,A# major,1,F major,fifth,0.437,2,1
+audio/country/country.00049.wav,country,G major,1,G major,exact,0.649,3,1
+audio/country/country.00050.wav,country,C major,1,A minor,relative,0.453,2,1
+audio/country/country.00051.wav,country,E major,1,E major,exact,0.829,3,1
+audio/country/country.00052.wav,country,F major,1,F major,exact,0.678,2,1
+audio/country/country.00053.wav,country,A minor,1,A minor,exact,0.710,2,1
+audio/country/country.00054.wav,country,D# major,1,E♭ major,exact,0.791,2,1
+audio/country/country.00055.wav,country,E major,1,E major,exact,0.705,3,1
+audio/country/country.00056.wav,country,F major,1,F major,exact,0.770,3,1
+audio/country/country.00057.wav,country,C# major,1,D♭ major,exact,0.408,1,1
+audio/country/country.00058.wav,country,D# major,1,E♭ major,exact,0.729,3,1
+audio/country/country.00059.wav,country,D# major,1,E♭ major,exact,0.461,2,1
+audio/country/country.00060.wav,country,F major,1,F major,exact,0.597,2,1
+audio/country/country.00061.wav,country,D major,1,D major,exact,0.613,2,1
+audio/country/country.00062.wav,country,D major,1,D minor,parallel,0.664,2,1
+audio/country/country.00063.wav,country,B minor,1,B minor,exact,0.633,3,1
+audio/country/country.00064.wav,country,F major,1,F major,exact,0.617,2,1
+audio/country/country.00065.wav,country,E major,1,E major,exact,0.543,3,1
+audio/country/country.00066.wav,country,D major,1,D major,exact,0.615,2,1
+audio/country/country.00067.wav,country,C# major,1,D♭ major,exact,0.336,2,0
+audio/country/country.00068.wav,country,D major,1,D major,exact,0.764,3,1
+audio/country/country.00069.wav,country,D major,1,D major,exact,0.848,3,1
+audio/country/country.00070.wav,country,E major,1,E major,exact,0.685,3,1
+audio/country/country.00071.wav,country,D major,1,E minor,other,0.494,0,1
+audio/country/country.00072.wav,country,D major,1,F♯ minor,other,0.544,1,1
+audio/country/country.00073.wav,country,E major,1,E major,exact,0.606,2,1
+audio/country/country.00074.wav,country,G major,1,G major,exact,0.777,3,1
+audio/country/country.00075.wav,country,A major,1,A minor,parallel,0.606,1,1
+audio/country/country.00076.wav,country,D major,1,D major,exact,0.633,3,1
+audio/country/country.00077.wav,country,F major,1,F major,exact,0.600,2,1
+audio/country/country.00078.wav,country,A major,1,F♯ minor,relative,0.293,0,0
+audio/country/country.00079.wav,country,C major,1,C major,exact,0.532,2,1
+audio/country/country.00080.wav,country,G major,1,G major,exact,0.459,1,1
+audio/country/country.00081.wav,country,A major,1,A major,exact,0.321,1,0
+audio/country/country.00082.wav,country,C major,1,C major,exact,0.475,2,1
+audio/country/country.00083.wav,country,E major,1,E major,exact,0.475,3,1
+audio/country/country.00084.wav,country,G major,1,G major,exact,0.483,2,1
+audio/country/country.00085.wav,country,A major,1,A major,exact,0.839,3,1
+audio/country/country.00086.wav,country,A# major,1,B♭ major,exact,0.521,3,1
+audio/country/country.00087.wav,country,G major,1,E minor,relative,0.361,3,0
+audio/country/country.00088.wav,country,E major,1,E major,exact,0.539,2,1
+audio/country/country.00089.wav,country,A major,1,A major,exact,0.781,3,1
+audio/country/country.00090.wav,country,E major,1,B major,fifth,0.429,1,1
+audio/country/country.00091.wav,country,D# major,1,E♭ major,exact,0.592,2,1
+audio/country/country.00092.wav,country,G major,1,E minor,relative,0.463,1,1
+audio/country/country.00093.wav,country,G major,1,D major,fifth,0.617,3,1
+audio/country/country.00094.wav,country,C major,1,C major,exact,0.734,3,1
+audio/country/country.00095.wav,country,A# major,1,B♭ major,exact,0.700,3,1
+audio/country/country.00096.wav,country,G major,1,G major,exact,0.813,3,1
+audio/country/country.00097.wav,country,F major,1,F major,exact,0.779,3,1
+audio/country/country.00098.wav,country,C major,1,C major,exact,0.755,3,1
+audio/country/country.00099.wav,country,B major,1,B major,exact,0.372,1,0
+audio/disco/disco.00000.wav,disco,A minor,0,D major,other,0.303,3,0
+audio/disco/disco.00001.wav,disco,A minor,1,A minor,exact,0.547,2,1
+audio/disco/disco.00002.wav,disco,F major,0,B minor,other,0.613,0,1
+audio/disco/disco.00003.wav,disco,C minor,1,F major,other,0.299,2,0
+audio/disco/disco.00004.wav,disco,E major,1,A major,fifth,0.245,0,0
+audio/disco/disco.00005.wav,disco,C minor,0,A minor,other,0.793,3,1
+audio/disco/disco.00006.wav,disco,C# minor,1,G♯ minor,fifth,0.591,0,1
+audio/disco/disco.00007.wav,disco,A major,1,A major,exact,0.736,3,1
+audio/disco/disco.00008.wav,disco,A minor,0,G♯ minor,other,0.473,0,1
+audio/disco/disco.00009.wav,disco,C minor,1,C minor,exact,0.351,0,0
+audio/disco/disco.00010.wav,disco,A# minor,1,B♭ minor,exact,0.499,2,1
+audio/disco/disco.00011.wav,disco,A minor,1,A minor,exact,0.888,3,1
+audio/disco/disco.00012.wav,disco,C major,1,C major,exact,0.502,2,1
+audio/disco/disco.00013.wav,disco,E minor,1,E major,parallel,0.301,2,0
+audio/disco/disco.00014.wav,disco,F minor,1,F minor,exact,0.561,1,1
+audio/disco/disco.00015.wav,disco,E minor,1,E minor,exact,0.530,2,1
+audio/disco/disco.00016.wav,disco,A major,1,A major,exact,0.268,2,0
+audio/disco/disco.00017.wav,disco,C minor,1,C minor,exact,0.609,3,1
+audio/disco/disco.00018.wav,disco,C# minor,1,B major,other,0.394,2,0
+audio/disco/disco.00019.wav,disco,A# major,1,B♭ major,exact,0.233,2,0
+audio/disco/disco.00020.wav,disco,B major,1,B major,exact,0.514,3,1
+audio/disco/disco.00021.wav,disco,C major,1,C minor,parallel,0.503,0,1
+audio/disco/disco.00022.wav,disco,B minor,1,B minor,exact,0.614,0,1
+audio/disco/disco.00023.wav,disco,C minor,1,C minor,exact,0.386,1,0
+audio/disco/disco.00024.wav,disco,F# major,1,F♯ major,exact,0.353,2,0
+audio/disco/disco.00025.wav,disco,F minor,1,F minor,exact,0.614,2,1
+audio/disco/disco.00026.wav,disco,F major,0,G minor,other,0.520,2,1
+audio/disco/disco.00027.wav,disco,A major,0,A major,exact,0.400,3,1
+audio/disco/disco.00028.wav,disco,G minor,1,G minor,exact,0.625,2,1
+audio/disco/disco.00029.wav,disco,E minor,0,E major,parallel,0.339,2,0
+audio/disco/disco.00030.wav,disco,G major,1,E minor,relative,0.548,0,1
+audio/disco/disco.00031.wav,disco,D major,1,B minor,relative,0.420,0,1
+audio/disco/disco.00032.wav,disco,D minor,1,D minor,exact,0.754,3,1
+audio/disco/disco.00033.wav,disco,F major,1,F major,exact,0.655,2,1
+audio/disco/disco.00034.wav,disco,D major,1,D major,exact,0.834,3,1
+audio/disco/disco.00035.wav,disco,D# minor,1,E♭ minor,exact,0.585,3,1
+audio/disco/disco.00036.wav,disco,F major,1,C major,fifth,0.392,3,0
+audio/disco/disco.00037.wav,disco,F# major,1,F♯ major,exact,0.349,3,0
+audio/disco/disco.00038.wav,disco,F major,1,G minor,other,0.241,1,0
+audio/disco/disco.00039.wav,disco,G major,1,G major,exact,0.585,2,1
+audio/disco/disco.00040.wav,disco,G minor,1,G minor,exact,0.687,1,1
+audio/disco/disco.00041.wav,disco,D major,1,D major,exact,0.686,2,1
+audio/disco/disco.00042.wav,disco,G major,1,G major,exact,0.664,3,1
+audio/disco/disco.00043.wav,disco,C major,1,A minor,relative,0.474,3,1
+audio/disco/disco.00044.wav,disco,G# major,1,A♭ major,exact,0.608,2,1
+audio/disco/disco.00045.wav,disco,A# major,1,G minor,relative,0.606,2,1
+audio/disco/disco.00046.wav,disco,G minor,1,G minor,exact,0.557,1,1
+audio/disco/disco.00047.wav,disco,A minor,1,C major,relative,0.478,3,1
+audio/disco/disco.00048.wav,disco,D major,1,E minor,other,0.396,0,0
+audio/disco/disco.00049.wav,disco,B major,1,B major,exact,0.747,3,1
+audio/disco/disco.00050.wav,disco,C minor,1,C minor,exact,0.636,3,1
+audio/disco/disco.00051.wav,disco,C minor,1,C minor,exact,0.671,3,1
+audio/disco/disco.00052.wav,disco,G minor,1,B♭ major,relative,0.410,2,1
+audio/disco/disco.00053.wav,disco,G# minor,1,A minor,other,0.488,1,1
+audio/disco/disco.00054.wav,disco,A minor,1,A minor,exact,0.943,3,1
+audio/disco/disco.00055.wav,disco,C major,0,F major,fifth,0.376,2,0
+audio/disco/disco.00056.wav,disco,E minor,1,E minor,exact,0.662,3,1
+audio/disco/disco.00057.wav,disco,G# major,1,A♭ major,exact,0.383,0,0
+audio/disco/disco.00058.wav,disco,D minor,1,D minor,exact,0.541,0,1
+audio/disco/disco.00059.wav,disco,B minor,1,B minor,exact,0.649,3,1
+audio/disco/disco.00060.wav,disco,F major,0,F major,exact,0.382,2,0
+audio/disco/disco.00061.wav,disco,C minor,1,C minor,exact,0.379,0,0
+audio/disco/disco.00062.wav,disco,C minor,1,C minor,exact,0.714,3,1
+audio/disco/disco.00063.wav,disco,D minor,0,F minor,other,0.625,0,1
+audio/disco/disco.00064.wav,disco,C major,1,C major,exact,0.773,3,1
+audio/disco/disco.00065.wav,disco,B minor,1,B minor,exact,0.793,2,1
+audio/disco/disco.00066.wav,disco,A minor,1,A minor,exact,0.443,1,1
+audio/disco/disco.00067.wav,disco,A major,1,A major,exact,0.667,3,1
+audio/disco/disco.00068.wav,disco,B major,1,F♯ major,fifth,0.400,2,1
+audio/disco/disco.00069.wav,disco,B minor,0,A minor,other,0.201,2,0
+audio/disco/disco.00070.wav,disco,C minor,1,C minor,exact,0.614,3,1
+audio/disco/disco.00071.wav,disco,F minor,1,F minor,exact,0.290,0,0
+audio/disco/disco.00072.wav,disco,D major,1,D major,exact,0.557,3,1
+audio/disco/disco.00073.wav,disco,G minor,1,G minor,exact,0.782,2,1
+audio/disco/disco.00074.wav,disco,F minor,0,F minor,exact,0.262,0,0
+audio/disco/disco.00075.wav,disco,F major,0,C minor,other,0.220,1,0
+audio/disco/disco.00076.wav,disco,(relative major only),,F major,pair-miss,0.326,1,0
+audio/disco/disco.00077.wav,disco,C major,1,A minor,relative,0.472,3,1
+audio/disco/disco.00078.wav,disco,F major,1,F minor,parallel,0.507,0,1
+audio/disco/disco.00079.wav,disco,A# minor,1,B♭ minor,exact,0.309,0,0
+audio/disco/disco.00080.wav,disco,A# minor,1,B♭ minor,exact,0.444,0,1
+audio/disco/disco.00081.wav,disco,A minor,1,A minor,exact,0.790,3,1
+audio/disco/disco.00082.wav,disco,F minor,0,C minor,fifth,0.399,3,0
+audio/disco/disco.00083.wav,disco,E minor,1,C♯ minor,other,0.265,0,0
+audio/disco/disco.00084.wav,disco,F minor,0,C minor,fifth,0.155,0,0
+audio/disco/disco.00085.wav,disco,E minor,1,E minor,exact,0.255,1,0
+audio/disco/disco.00086.wav,disco,C major,1,C minor,parallel,0.441,3,1
+audio/disco/disco.00087.wav,disco,(relative major only),,C minor,pair-hit,0.383,0,0
+audio/disco/disco.00088.wav,disco,C major,1,C major,exact,0.537,2,1
+audio/disco/disco.00089.wav,disco,F major,0,C major,fifth,0.394,3,0
+audio/disco/disco.00090.wav,disco,G major,0,D minor,other,0.289,1,0
+audio/disco/disco.00091.wav,disco,C minor,1,C minor,exact,0.824,3,1
+audio/disco/disco.00092.wav,disco,E major,1,E major,exact,0.725,3,1
+audio/disco/disco.00093.wav,disco,F major,1,F major,exact,0.234,0,0
+audio/disco/disco.00094.wav,disco,C minor,1,C major,parallel,0.591,3,1
+audio/disco/disco.00095.wav,disco,D minor,1,D minor,exact,0.761,2,1
+audio/disco/disco.00096.wav,disco,G major,1,A minor,other,0.305,0,0
+audio/disco/disco.00097.wav,disco,A# minor,1,B♭ minor,exact,0.846,1,1
+audio/disco/disco.00098.wav,disco,B minor,1,B minor,exact,0.745,3,1
+audio/disco/disco.00099.wav,disco,B minor,1,B minor,exact,0.745,3,1
+audio/hiphop/hiphop.00000.wav,hiphop,E minor,1,A minor,fifth,0.287,0,0
+audio/hiphop/hiphop.00001.wav,hiphop,D minor,1,D minor,exact,0.648,0,1
+audio/hiphop/hiphop.00002.wav,hiphop,A# major,1,B♭ major,exact,0.317,2,0
+audio/hiphop/hiphop.00003.wav,hiphop,A minor,0,C minor,other,0.197,2,0
+audio/hiphop/hiphop.00004.wav,hiphop,A minor,1,D minor,fifth,0.510,1,1
+audio/hiphop/hiphop.00005.wav,hiphop,(relative major only),,B minor,pair-miss,0.187,0,0
+audio/hiphop/hiphop.00006.wav,hiphop,G# minor,1,G♯ minor,exact,0.486,3,1
+audio/hiphop/hiphop.00007.wav,hiphop,A minor,1,A minor,exact,0.766,2,1
+audio/hiphop/hiphop.00008.wav,hiphop,B minor,1,A minor,other,0.213,0,0
+audio/hiphop/hiphop.00009.wav,hiphop,E minor,1,B minor,fifth,0.234,1,0
+audio/hiphop/hiphop.00010.wav,hiphop,C# minor,1,C minor,other,0.177,0,0
+audio/hiphop/hiphop.00011.wav,hiphop,G minor,1,D minor,fifth,0.709,3,1
+audio/hiphop/hiphop.00012.wav,hiphop,D# minor,1,D minor,other,0.122,2,0
+audio/hiphop/hiphop.00013.wav,hiphop,E minor,1,E minor,exact,0.281,1,0
+audio/hiphop/hiphop.00014.wav,hiphop,G# minor,1,A♭ major,parallel,0.562,3,1
+audio/hiphop/hiphop.00015.wav,hiphop,(relative major only),,C major,pair-miss,0.268,2,0
+audio/hiphop/hiphop.00016.wav,hiphop,D minor,1,D minor,exact,0.277,0,0
 audio/hiphop/hiphop.00017.wav,hiphop,D minor,1,D minor,exact,0.228,0,0
-audio/hiphop/hiphop.00018.wav,hiphop,(relative major only),,E minor,pair-hit,0.165,0,0
-audio/hiphop/hiphop.00019.wav,hiphop,E minor,1,G minor,other,0.150,2,0
-audio/hiphop/hiphop.00020.wav,hiphop,D# minor,1,F minor,other,0.252,1,0
-audio/hiphop/hiphop.00021.wav,hiphop,(relative major only),,D minor,pair-miss,0.139,0,0
-audio/hiphop/hiphop.00022.wav,hiphop,F minor,0,B♭ minor,fifth,0.188,0,0
-audio/hiphop/hiphop.00023.wav,hiphop,F# minor,0,G minor,other,0.240,0,0
-audio/hiphop/hiphop.00024.wav,hiphop,(relative major only),,F minor,pair-miss,0.153,1,0
-audio/hiphop/hiphop.00025.wav,hiphop,E minor,1,A minor,fifth,0.277,1,0
-audio/hiphop/hiphop.00026.wav,hiphop,B minor,1,G major,other,0.122,3,0
-audio/hiphop/hiphop.00027.wav,hiphop,B minor,1,G minor,other,0.272,0,0
-audio/hiphop/hiphop.00028.wav,hiphop,C minor,1,C minor,exact,0.668,2,1
-audio/hiphop/hiphop.00029.wav,hiphop,C# minor,1,C♯ minor,exact,0.368,3,0
-audio/hiphop/hiphop.00030.wav,hiphop,F minor,1,A minor,other,0.216,3,0
-audio/hiphop/hiphop.00031.wav,hiphop,D minor,1,D minor,exact,0.343,3,0
-audio/hiphop/hiphop.00032.wav,hiphop,F minor,1,A minor,other,0.146,3,0
-audio/hiphop/hiphop.00033.wav,hiphop,D# minor,1,E♭ minor,exact,0.307,1,0
-audio/hiphop/hiphop.00034.wav,hiphop,(relative major only),,D minor,pair-miss,0.145,1,0
-audio/hiphop/hiphop.00035.wav,hiphop,A# minor,1,F♯ minor,other,0.109,1,0
-audio/hiphop/hiphop.00036.wav,hiphop,D# minor,1,E♭ minor,exact,0.466,1,1
-audio/hiphop/hiphop.00037.wav,hiphop,C minor,0,E minor,other,0.231,1,0
-audio/hiphop/hiphop.00038.wav,hiphop,G minor,1,D minor,fifth,0.319,1,0
-audio/hiphop/hiphop.00039.wav,hiphop,C minor,1,C minor,exact,0.304,1,0
-audio/hiphop/hiphop.00040.wav,hiphop,F# major,1,F♯ major,exact,0.271,0,0
-audio/hiphop/hiphop.00041.wav,hiphop,C# minor,1,C♯ minor,exact,0.465,2,1
-audio/hiphop/hiphop.00042.wav,hiphop,D minor,1,D minor,exact,0.603,1,1
-audio/hiphop/hiphop.00043.wav,hiphop,A major,1,A major,exact,0.496,3,1
-audio/hiphop/hiphop.00044.wav,hiphop,G major,1,C major,fifth,0.269,2,0
-audio/hiphop/hiphop.00045.wav,hiphop,C minor,1,C minor,exact,0.304,1,0
-audio/hiphop/hiphop.00046.wav,hiphop,B minor,0,A minor,other,0.213,2,0
-audio/hiphop/hiphop.00047.wav,hiphop,D minor,0,A minor,fifth,0.183,2,0
-audio/hiphop/hiphop.00048.wav,hiphop,C major,1,A minor,relative,0.755,3,1
-audio/hiphop/hiphop.00049.wav,hiphop,A major,1,A minor,parallel,0.503,1,1
-audio/hiphop/hiphop.00050.wav,hiphop,D# major,1,B♭ minor,other,0.208,1,0
-audio/hiphop/hiphop.00051.wav,hiphop,A minor,1,A minor,exact,0.521,3,1
-audio/hiphop/hiphop.00052.wav,hiphop,A# major,1,D minor,other,0.189,1,0
-audio/hiphop/hiphop.00053.wav,hiphop,A# minor,1,F minor,fifth,0.140,0,0
-audio/hiphop/hiphop.00054.wav,hiphop,(relative major only),,C minor,pair-miss,0.219,0,0
-audio/hiphop/hiphop.00055.wav,hiphop,D# minor,1,E♭ minor,exact,0.558,0,1
-audio/hiphop/hiphop.00056.wav,hiphop,(relative major only),,A major,pair-miss,0.258,0,0
-audio/hiphop/hiphop.00057.wav,hiphop,(relative major only),,G♯ minor,pair-miss,0.325,1,0
-audio/hiphop/hiphop.00058.wav,hiphop,(relative major only),,A minor,pair-miss,0.438,3,1
-audio/hiphop/hiphop.00059.wav,hiphop,E major,1,A minor,other,0.306,3,0
-audio/hiphop/hiphop.00060.wav,hiphop,B major,1,G♯ minor,relative,0.775,1,1
-audio/hiphop/hiphop.00061.wav,hiphop,(relative major only),,A minor,pair-miss,0.267,3,0
-audio/hiphop/hiphop.00062.wav,hiphop,E minor,1,A minor,fifth,0.199,2,0
-audio/hiphop/hiphop.00063.wav,hiphop,(relative major only),,F♯ minor,pair-miss,0.201,0,0
-audio/hiphop/hiphop.00064.wav,hiphop,A# minor,0,F minor,fifth,0.161,0,0
-audio/hiphop/hiphop.00065.wav,hiphop,B minor,0,B minor,exact,0.237,1,0
-audio/hiphop/hiphop.00066.wav,hiphop,A# minor,0,B minor,other,0.483,1,1
-audio/hiphop/hiphop.00067.wav,hiphop,A minor,1,A minor,exact,0.263,2,0
-audio/hiphop/hiphop.00068.wav,hiphop,C major,1,A minor,relative,0.515,2,1
-audio/hiphop/hiphop.00069.wav,hiphop,A minor,0,A minor,exact,0.411,1,1
-audio/hiphop/hiphop.00070.wav,hiphop,A# major,1,F minor,other,0.134,0,0
-audio/hiphop/hiphop.00071.wav,hiphop,(relative major only),,A minor,pair-miss,0.221,2,0
-audio/hiphop/hiphop.00072.wav,hiphop,(relative major only),,E♭ minor,pair-miss,0.137,2,0
-audio/hiphop/hiphop.00073.wav,hiphop,B minor,0,B minor,exact,0.181,0,0
-audio/hiphop/hiphop.00074.wav,hiphop,D minor,1,D minor,exact,0.333,1,0
-audio/hiphop/hiphop.00075.wav,hiphop,(relative major only),,A minor,pair-miss,0.140,1,0
-audio/hiphop/hiphop.00076.wav,hiphop,B minor,1,B minor,exact,0.424,3,1
-audio/hiphop/hiphop.00077.wav,hiphop,D# major,1,A minor,other,0.134,0,0
-audio/hiphop/hiphop.00078.wav,hiphop,B minor,1,B minor,exact,0.424,3,1
-audio/hiphop/hiphop.00079.wav,hiphop,D# minor,1,A minor,other,0.166,1,0
-audio/hiphop/hiphop.00080.wav,hiphop,G# minor,0,G♯ minor,exact,0.159,1,0
-audio/hiphop/hiphop.00081.wav,hiphop,C minor,1,F minor,fifth,0.221,0,0
-audio/hiphop/hiphop.00082.wav,hiphop,A# minor,0,A minor,other,0.142,0,0
-audio/hiphop/hiphop.00083.wav,hiphop,B minor,1,D minor,other,0.196,0,0
-audio/hiphop/hiphop.00084.wav,hiphop,(relative major only),,F minor,pair-miss,0.112,1,0
-audio/hiphop/hiphop.00085.wav,hiphop,(relative major only),,A minor,pair-miss,0.207,1,0
-audio/hiphop/hiphop.00086.wav,hiphop,C minor,1,G♯ minor,other,0.599,1,1
-audio/hiphop/hiphop.00087.wav,hiphop,C minor,1,A minor,other,0.282,3,0
-audio/hiphop/hiphop.00088.wav,hiphop,(relative major only),,A minor,pair-miss,0.264,3,0
-audio/hiphop/hiphop.00089.wav,hiphop,C minor,1,A minor,other,0.200,1,0
-audio/hiphop/hiphop.00090.wav,hiphop,F minor,1,A minor,other,0.256,2,0
-audio/hiphop/hiphop.00091.wav,hiphop,A minor,0,A minor,exact,0.161,2,0
-audio/hiphop/hiphop.00092.wav,hiphop,A minor,1,A minor,exact,0.567,2,1
-audio/hiphop/hiphop.00093.wav,hiphop,E minor,0,A minor,fifth,0.301,2,0
-audio/hiphop/hiphop.00094.wav,hiphop,G minor,0,A minor,other,0.167,2,0
-audio/hiphop/hiphop.00095.wav,hiphop,(relative major only),,A minor,pair-miss,0.215,3,0
-audio/hiphop/hiphop.00096.wav,hiphop,E minor,0,E minor,exact,0.426,1,1
-audio/hiphop/hiphop.00097.wav,hiphop,D# minor,1,E♭ minor,exact,0.203,1,0
-audio/hiphop/hiphop.00098.wav,hiphop,D minor,1,D minor,exact,0.698,1,1
-audio/hiphop/hiphop.00099.wav,hiphop,G minor,1,D minor,fifth,0.637,3,1
-audio/jazz/jazz.00000.wav,jazz,(relative major only),,C major,pair-miss,0.387,3,0
-audio/jazz/jazz.00001.wav,jazz,F major,1,F major,exact,0.363,2,0
-audio/jazz/jazz.00002.wav,jazz,D# minor,1,B♭ minor,fifth,0.344,1,0
-audio/jazz/jazz.00003.wav,jazz,B minor,0,B minor,exact,0.902,3,1
-audio/jazz/jazz.00004.wav,jazz,D minor,0,B major,other,0.491,3,1
-audio/jazz/jazz.00005.wav,jazz,G# major,1,F minor,relative,0.311,1,0
-audio/jazz/jazz.00006.wav,jazz,B major,1,B minor,parallel,0.452,0,1
-audio/jazz/jazz.00007.wav,jazz,A# minor,1,B♭ minor,exact,0.887,3,1
-audio/jazz/jazz.00008.wav,jazz,D# major,1,B♭ major,fifth,0.464,2,1
-audio/jazz/jazz.00009.wav,jazz,(relative major only),,F♯ minor,pair-hit,0.538,0,1
-audio/jazz/jazz.00010.wav,jazz,G minor,1,G major,parallel,0.437,1,1
-audio/jazz/jazz.00011.wav,jazz,C minor,0,D minor,other,0.249,0,0
-audio/jazz/jazz.00012.wav,jazz,F minor,1,F minor,exact,0.312,1,0
-audio/jazz/jazz.00013.wav,jazz,F major,1,A minor,other,0.360,1,0
-audio/jazz/jazz.00014.wav,jazz,C major,0,C major,exact,0.690,1,1
-audio/jazz/jazz.00015.wav,jazz,F major,1,A minor,other,0.212,1,0
-audio/jazz/jazz.00016.wav,jazz,(relative major only),,G♯ minor,pair-miss,0.389,2,0
-audio/jazz/jazz.00017.wav,jazz,D# major,1,E♭ minor,parallel,0.326,0,0
-audio/jazz/jazz.00018.wav,jazz,G minor,0,C major,other,0.402,0,1
-audio/jazz/jazz.00019.wav,jazz,(relative major only),,A minor,pair-miss,0.317,2,0
-audio/jazz/jazz.00020.wav,jazz,A major,1,A minor,parallel,0.618,3,1
-audio/jazz/jazz.00021.wav,jazz,(relative major only),,D minor,pair-hit,0.288,3,0
-audio/jazz/jazz.00022.wav,jazz,D# major,1,G minor,other,0.534,2,1
-audio/jazz/jazz.00023.wav,jazz,C# minor,1,D♭ major,parallel,0.758,3,1
-audio/jazz/jazz.00024.wav,jazz,G minor,1,G♯ minor,other,0.396,0,0
-audio/jazz/jazz.00025.wav,jazz,F# minor,0,E♭ minor,other,0.591,2,1
-audio/jazz/jazz.00026.wav,jazz,D minor,1,A major,other,0.347,1,0
-audio/jazz/jazz.00027.wav,jazz,(relative major only),,G♯ minor,pair-miss,0.231,0,0
-audio/jazz/jazz.00028.wav,jazz,(relative major only),,E minor,pair-miss,0.176,0,0
-audio/jazz/jazz.00029.wav,jazz,(relative major only),,C♯ minor,pair-miss,0.211,3,0
-audio/jazz/jazz.00030.wav,jazz,D minor,1,A minor,fifth,0.632,2,1
-audio/jazz/jazz.00031.wav,jazz,(relative major only),,A minor,pair-miss,0.338,1,0
-audio/jazz/jazz.00032.wav,jazz,B minor,1,G major,other,0.366,0,0
-audio/jazz/jazz.00033.wav,jazz,C# major,1,E♭ minor,other,0.284,0,0
-audio/jazz/jazz.00034.wav,jazz,G# major,1,F minor,relative,0.484,3,1
-audio/jazz/jazz.00035.wav,jazz,F major,1,G major,other,0.529,3,1
-audio/jazz/jazz.00036.wav,jazz,A# major,1,B♭ major,exact,0.476,2,1
-audio/jazz/jazz.00037.wav,jazz,C# major,1,B♭ minor,relative,0.464,2,1
-audio/jazz/jazz.00038.wav,jazz,F minor,1,F minor,exact,0.447,3,1
-audio/jazz/jazz.00039.wav,jazz,G# major,1,F minor,relative,0.325,2,0
-audio/jazz/jazz.00040.wav,jazz,G# major,1,F minor,relative,0.378,3,0
-audio/jazz/jazz.00041.wav,jazz,D# major,1,B♭ major,fifth,0.358,1,0
-audio/jazz/jazz.00042.wav,jazz,A# major,1,F major,fifth,0.150,2,0
-audio/jazz/jazz.00043.wav,jazz,C major,1,C major,exact,0.518,1,1
-audio/jazz/jazz.00044.wav,jazz,(relative major only),,D minor,pair-miss,0.389,3,0
-audio/jazz/jazz.00045.wav,jazz,C major,1,A♭ major,other,0.396,2,0
-audio/jazz/jazz.00046.wav,jazz,D# major,1,E♭ major,exact,0.359,3,0
-audio/jazz/jazz.00047.wav,jazz,(relative major only),,F minor,pair-miss,0.256,1,0
-audio/jazz/jazz.00048.wav,jazz,(relative major only),,C major,pair-miss,0.564,0,1
-audio/jazz/jazz.00049.wav,jazz,F major,1,A minor,other,0.346,1,0
-audio/jazz/jazz.00050.wav,jazz,G minor,1,G minor,exact,0.608,2,1
-audio/jazz/jazz.00051.wav,jazz,(relative major only),,E♭ minor,pair-miss,0.284,0,0
-audio/jazz/jazz.00052.wav,jazz,C major,1,C major,exact,0.356,1,0
-audio/jazz/jazz.00053.wav,jazz,G# major,1,F minor,relative,0.484,3,1
-audio/jazz/jazz.00054.wav,jazz,(relative major only),,D♭ major,pair-miss,0.654,1,1
-audio/jazz/jazz.00055.wav,jazz,F major,1,G major,other,0.529,3,1
-audio/jazz/jazz.00056.wav,jazz,(relative major only),,D minor,pair-miss,0.237,0,0
-audio/jazz/jazz.00057.wav,jazz,G# major,1,A♭ major,exact,0.221,3,0
-audio/jazz/jazz.00058.wav,jazz,A# major,1,B♭ major,exact,0.476,2,1
-audio/jazz/jazz.00059.wav,jazz,D# major,1,E♭ major,exact,0.644,3,1
-audio/jazz/jazz.00060.wav,jazz,C# major,1,B♭ minor,relative,0.464,2,1
-audio/jazz/jazz.00061.wav,jazz,A# minor,0,C minor,other,0.289,3,0
-audio/jazz/jazz.00062.wav,jazz,F minor,1,F minor,exact,0.447,3,1
-audio/jazz/jazz.00063.wav,jazz,F major,1,D minor,relative,0.210,3,0
-audio/jazz/jazz.00064.wav,jazz,C major,0,C major,exact,0.419,3,1
-audio/jazz/jazz.00065.wav,jazz,G# major,1,F minor,relative,0.325,2,0
-audio/jazz/jazz.00066.wav,jazz,(relative major only),,G minor,pair-hit,0.314,2,0
-audio/jazz/jazz.00067.wav,jazz,G# major,1,F minor,relative,0.378,3,0
-audio/jazz/jazz.00068.wav,jazz,F major,0,F major,exact,0.150,2,0
-audio/jazz/jazz.00069.wav,jazz,C major,1,C major,exact,0.518,1,1
-audio/jazz/jazz.00070.wav,jazz,F major,1,D minor,relative,0.389,3,0
-audio/jazz/jazz.00071.wav,jazz,C major,1,A♭ major,other,0.396,2,0
-audio/jazz/jazz.00072.wav,jazz,D# major,1,E♭ major,exact,0.359,3,0
-audio/jazz/jazz.00073.wav,jazz,F major,1,F major,exact,0.628,2,1
-audio/jazz/jazz.00074.wav,jazz,G major,1,G major,exact,0.314,0,0
-audio/jazz/jazz.00075.wav,jazz,A# major,1,F minor,other,0.326,1,0
-audio/jazz/jazz.00076.wav,jazz,C major,1,C major,exact,0.721,2,1
-audio/jazz/jazz.00077.wav,jazz,F major,1,D minor,relative,0.675,2,1
-audio/jazz/jazz.00078.wav,jazz,F major,1,D minor,relative,0.575,3,1
-audio/jazz/jazz.00079.wav,jazz,E major,1,E major,exact,0.381,1,0
-audio/jazz/jazz.00080.wav,jazz,D minor,1,D minor,exact,0.259,2,0
-audio/jazz/jazz.00081.wav,jazz,D minor,0,G major,other,0.215,2,0
-audio/jazz/jazz.00082.wav,jazz,G major,1,G major,exact,0.390,3,0
-audio/jazz/jazz.00083.wav,jazz,(relative major only),,E minor,pair-miss,0.224,0,0
-audio/jazz/jazz.00084.wav,jazz,G minor,1,A minor,other,0.378,1,0
-audio/jazz/jazz.00085.wav,jazz,D# minor,0,F minor,other,0.426,1,1
-audio/jazz/jazz.00086.wav,jazz,G major,1,G major,exact,0.568,2,1
-audio/jazz/jazz.00087.wav,jazz,D minor,0,D major,parallel,0.495,1,1
-audio/jazz/jazz.00088.wav,jazz,A# major,1,F minor,other,0.287,2,0
-audio/jazz/jazz.00089.wav,jazz,D minor,1,D minor,exact,0.595,0,1
-audio/jazz/jazz.00090.wav,jazz,D minor,1,D minor,exact,0.704,3,1
-audio/jazz/jazz.00091.wav,jazz,(relative major only),,D♭ major,pair-miss,0.755,3,1
-audio/jazz/jazz.00092.wav,jazz,C major,1,C major,exact,0.528,2,1
-audio/jazz/jazz.00093.wav,jazz,(relative major only),,A♭ major,pair-miss,0.332,2,0
-audio/jazz/jazz.00094.wav,jazz,C major,1,C major,exact,0.690,2,1
-audio/jazz/jazz.00095.wav,jazz,C major,1,D minor,other,0.450,0,1
-audio/jazz/jazz.00096.wav,jazz,B minor,0,B♭ minor,other,0.574,0,1
-audio/jazz/jazz.00097.wav,jazz,(relative major only),,A♭ major,pair-miss,0.351,2,0
-audio/jazz/jazz.00098.wav,jazz,(relative major only),,D minor,pair-miss,0.290,0,0
-audio/jazz/jazz.00099.wav,jazz,F minor,1,A♭ major,relative,0.435,0,1
-audio/metal/metal.00000.wav,metal,G minor,1,G minor,exact,0.315,2,0
-audio/metal/metal.00001.wav,metal,D# minor,1,F♯ minor,other,0.170,1,0
-audio/metal/metal.00002.wav,metal,F# minor,1,B minor,fifth,0.283,2,0
-audio/metal/metal.00003.wav,metal,A minor,0,A minor,exact,0.639,3,1
-audio/metal/metal.00004.wav,metal,G minor,1,D minor,fifth,0.216,0,0
-audio/metal/metal.00005.wav,metal,E minor,1,G major,relative,0.563,2,1
-audio/metal/metal.00006.wav,metal,A# minor,1,B♭ minor,exact,0.505,2,1
-audio/metal/metal.00007.wav,metal,F# minor,0,G♯ minor,other,0.219,0,0
-audio/metal/metal.00008.wav,metal,E minor,0,E minor,exact,0.588,2,1
-audio/metal/metal.00009.wav,metal,D minor,0,D minor,exact,0.329,0,0
-audio/metal/metal.00010.wav,metal,(relative major only),,B minor,pair-hit,0.192,1,0
-audio/metal/metal.00011.wav,metal,(relative major only),,E♭ minor,pair-miss,0.197,1,0
-audio/metal/metal.00012.wav,metal,A minor,1,A minor,exact,0.337,3,0
-audio/metal/metal.00013.wav,metal,A minor,0,D minor,fifth,0.219,1,0
-audio/metal/metal.00014.wav,metal,B minor,0,E minor,fifth,0.559,3,1
-audio/metal/metal.00015.wav,metal,(relative major only),,E minor,pair-hit,0.294,3,0
-audio/metal/metal.00016.wav,metal,C# minor,1,A minor,other,0.133,2,0
-audio/metal/metal.00017.wav,metal,D# minor,1,E♭ minor,exact,0.150,1,0
-audio/metal/metal.00018.wav,metal,C# minor,1,C♯ minor,exact,0.389,2,0
-audio/metal/metal.00019.wav,metal,D# minor,1,E♭ minor,exact,0.226,3,0
-audio/metal/metal.00020.wav,metal,G# minor,1,F♯ minor,other,0.165,3,0
-audio/metal/metal.00021.wav,metal,E minor,1,G major,relative,0.340,3,0
-audio/metal/metal.00022.wav,metal,A major,1,A major,exact,0.720,3,1
-audio/metal/metal.00023.wav,metal,C minor,1,C major,parallel,0.427,2,1
-audio/metal/metal.00024.wav,metal,B minor,1,B minor,exact,0.515,2,1
-audio/metal/metal.00025.wav,metal,E minor,0,E minor,exact,0.712,0,1
-audio/metal/metal.00026.wav,metal,E minor,1,E minor,exact,0.374,0,0
-audio/metal/metal.00027.wav,metal,A# minor,1,A minor,other,0.132,1,0
-audio/metal/metal.00028.wav,metal,D# minor,1,E♭ minor,exact,0.446,3,1
-audio/metal/metal.00029.wav,metal,A# major,1,F major,fifth,0.242,3,0
-audio/metal/metal.00030.wav,metal,E minor,1,A minor,fifth,0.583,3,1
-audio/metal/metal.00031.wav,metal,G# minor,0,G♯ minor,exact,0.386,1,0
-audio/metal/metal.00032.wav,metal,E minor,1,E minor,exact,0.328,1,0
-audio/metal/metal.00033.wav,metal,E minor,1,E minor,exact,0.700,1,1
-audio/metal/metal.00034.wav,metal,E minor,1,E minor,exact,0.391,2,0
-audio/metal/metal.00035.wav,metal,C# minor,1,C♯ minor,exact,0.596,2,1
-audio/metal/metal.00036.wav,metal,(relative major only),,B♭ minor,pair-miss,0.149,0,0
-audio/metal/metal.00037.wav,metal,D# minor,1,B major,other,0.306,2,0
-audio/metal/metal.00038.wav,metal,(relative major only),,E minor,pair-hit,0.420,1,1
-audio/metal/metal.00039.wav,metal,G# minor,1,G♯ minor,exact,0.877,3,1
-audio/metal/metal.00040.wav,metal,A minor,1,A minor,exact,0.602,3,1
-audio/metal/metal.00041.wav,metal,A minor,1,A minor,exact,0.433,2,1
-audio/metal/metal.00042.wav,metal,A minor,0,A minor,exact,0.403,0,1
-audio/metal/metal.00043.wav,metal,F# minor,1,F♯ minor,exact,0.531,2,1
-audio/metal/metal.00044.wav,metal,A minor,1,A minor,exact,0.372,3,0
-audio/metal/metal.00045.wav,metal,A minor,1,A minor,exact,0.479,0,1
-audio/metal/metal.00046.wav,metal,A# minor,1,B♭ minor,exact,0.269,0,0
-audio/metal/metal.00047.wav,metal,D minor,1,D minor,exact,0.808,3,1
-audio/metal/metal.00048.wav,metal,C# major,0,C♯ minor,parallel,0.504,1,1
-audio/metal/metal.00049.wav,metal,A minor,1,A minor,exact,0.533,1,1
-audio/metal/metal.00050.wav,metal,A minor,1,A minor,exact,0.400,2,0
-audio/metal/metal.00051.wav,metal,(relative major only),,D major,pair-miss,0.173,2,0
-audio/metal/metal.00052.wav,metal,A minor,1,A minor,exact,0.451,2,1
-audio/metal/metal.00053.wav,metal,A minor,1,A minor,exact,0.507,0,1
-audio/metal/metal.00054.wav,metal,G# minor,1,G♯ minor,exact,0.492,1,1
-audio/metal/metal.00055.wav,metal,B minor,1,B minor,exact,0.559,1,1
-audio/metal/metal.00056.wav,metal,B major,0,E minor,other,0.159,0,0
-audio/metal/metal.00057.wav,metal,B minor,1,B minor,exact,0.594,1,1
-audio/metal/metal.00058.wav,metal,A minor,1,A minor,exact,0.193,0,0
-audio/metal/metal.00059.wav,metal,A minor,1,A minor,exact,0.507,0,1
-audio/metal/metal.00060.wav,metal,E minor,1,E minor,exact,0.356,3,0
-audio/metal/metal.00061.wav,metal,A minor,1,A minor,exact,0.602,3,1
-audio/metal/metal.00062.wav,metal,A minor,1,A minor,exact,0.433,2,1
-audio/metal/metal.00063.wav,metal,A minor,0,A minor,exact,0.403,0,1
-audio/metal/metal.00064.wav,metal,F# minor,1,F♯ minor,exact,0.531,2,1
-audio/metal/metal.00065.wav,metal,A minor,1,A minor,exact,0.372,3,0
-audio/metal/metal.00066.wav,metal,A minor,1,A minor,exact,0.479,0,1
-audio/metal/metal.00067.wav,metal,E minor,0,E minor,exact,0.339,0,0
-audio/metal/metal.00068.wav,metal,A minor,1,A minor,exact,0.611,3,1
-audio/metal/metal.00069.wav,metal,E minor,1,E minor,exact,0.444,1,1
-audio/metal/metal.00070.wav,metal,G# minor,0,F♯ minor,other,0.301,1,0
-audio/metal/metal.00071.wav,metal,C# minor,0,C♯ minor,exact,0.233,1,0
-audio/metal/metal.00072.wav,metal,G minor,0,D minor,fifth,0.216,0,0
-audio/metal/metal.00073.wav,metal,D# minor,1,E♭ minor,exact,0.789,3,1
-audio/metal/metal.00074.wav,metal,C# minor,1,C♯ minor,exact,0.681,1,1
-audio/metal/metal.00075.wav,metal,G# minor,1,G♯ minor,exact,0.859,3,1
-audio/metal/metal.00076.wav,metal,E minor,1,E minor,exact,0.728,1,1
-audio/metal/metal.00077.wav,metal,B minor,1,D major,relative,0.291,2,0
-audio/metal/metal.00078.wav,metal,D# minor,1,E♭ minor,exact,0.310,0,0
-audio/metal/metal.00079.wav,metal,(relative major only),,E minor,pair-miss,0.326,0,0
-audio/metal/metal.00080.wav,metal,F# minor,1,B minor,fifth,0.264,2,0
-audio/metal/metal.00081.wav,metal,F# minor,1,F♯ minor,exact,0.709,2,1
-audio/metal/metal.00082.wav,metal,D# minor,1,E♭ minor,exact,0.246,1,0
-audio/metal/metal.00083.wav,metal,E minor,1,E minor,exact,0.283,1,0
-audio/metal/metal.00084.wav,metal,C minor,1,D minor,other,0.288,2,0
-audio/metal/metal.00085.wav,metal,F# minor,0,E major,other,0.425,2,1
-audio/metal/metal.00086.wav,metal,C minor,1,C minor,exact,0.393,2,0
-audio/metal/metal.00087.wav,metal,A minor,1,A minor,exact,0.355,1,0
-audio/metal/metal.00088.wav,metal,A minor,1,A minor,exact,0.804,3,1
-audio/metal/metal.00089.wav,metal,D# minor,1,A♭ major,other,0.516,2,1
-audio/metal/metal.00090.wav,metal,E minor,1,E minor,exact,0.374,0,0
-audio/metal/metal.00091.wav,metal,C# minor,1,E major,relative,0.302,3,0
-audio/metal/metal.00092.wav,metal,A minor,1,D major,other,0.390,2,0
-audio/metal/metal.00093.wav,metal,E minor,1,E minor,exact,0.638,3,1
-audio/metal/metal.00094.wav,metal,E minor,1,E minor,exact,0.391,2,0
-audio/metal/metal.00095.wav,metal,F# minor,1,F♯ minor,exact,0.281,1,0
-audio/metal/metal.00096.wav,metal,D minor,1,D minor,exact,0.310,0,0
-audio/metal/metal.00097.wav,metal,D minor,1,A minor,fifth,0.509,3,1
-audio/metal/metal.00098.wav,metal,F# minor,1,D major,other,0.155,3,0
-audio/metal/metal.00099.wav,metal,D minor,1,D minor,exact,0.527,1,1
-audio/pop/pop.00000.wav,pop,D minor,1,C major,other,0.486,2,1
-audio/pop/pop.00001.wav,pop,F minor,0,C minor,fifth,0.271,3,0
-audio/pop/pop.00002.wav,pop,G minor,1,D minor,fifth,0.349,0,0
-audio/pop/pop.00003.wav,pop,G major,1,G minor,parallel,0.502,1,1
-audio/pop/pop.00004.wav,pop,(relative major only),,D major,pair-hit,0.237,3,0
-audio/pop/pop.00005.wav,pop,B major,1,B major,exact,0.579,1,1
-audio/pop/pop.00006.wav,pop,C major,1,C major,exact,0.806,3,1
-audio/pop/pop.00007.wav,pop,D minor,0,G major,other,0.349,2,0
-audio/pop/pop.00008.wav,pop,G# major,1,D♭ major,fifth,0.264,2,0
-audio/pop/pop.00009.wav,pop,F# minor,1,F♯ minor,exact,0.363,1,0
-audio/pop/pop.00010.wav,pop,A major,1,A major,exact,0.848,3,1
-audio/pop/pop.00011.wav,pop,F major,1,F major,exact,0.760,3,1
-audio/pop/pop.00012.wav,pop,(relative major only),,F major,pair-miss,0.186,1,0
-audio/pop/pop.00013.wav,pop,F major,1,B♭ major,fifth,0.487,0,1
-audio/pop/pop.00014.wav,pop,G# major,1,C minor,other,0.275,1,0
-audio/pop/pop.00015.wav,pop,C minor,1,C minor,exact,0.458,3,1
-audio/pop/pop.00016.wav,pop,D# minor,1,B major,other,0.615,3,1
-audio/pop/pop.00017.wav,pop,F# major,1,F♯ major,exact,0.360,2,0
-audio/pop/pop.00018.wav,pop,G# major,1,A♭ major,exact,0.476,3,1
-audio/pop/pop.00019.wav,pop,C minor,1,C minor,exact,0.597,3,1
-audio/pop/pop.00020.wav,pop,C minor,1,C minor,exact,0.300,3,0
-audio/pop/pop.00021.wav,pop,C minor,1,F minor,fifth,0.335,1,0
-audio/pop/pop.00022.wav,pop,C minor,1,C minor,exact,0.463,3,1
-audio/pop/pop.00023.wav,pop,C major,1,C major,exact,0.313,2,0
-audio/pop/pop.00024.wav,pop,(relative major only),,F♯ minor,pair-miss,0.201,0,0
-audio/pop/pop.00025.wav,pop,G major,1,G major,exact,0.684,1,1
-audio/pop/pop.00026.wav,pop,C major,1,C major,exact,0.882,3,1
-audio/pop/pop.00027.wav,pop,B minor,1,G major,other,0.366,0,0
-audio/pop/pop.00028.wav,pop,D# major,1,E♭ major,exact,0.398,3,0
-audio/pop/pop.00029.wav,pop,C# major,1,D♭ major,exact,0.456,2,1
-audio/pop/pop.00030.wav,pop,C# major,1,D♭ major,exact,0.647,3,1
+audio/hiphop/hiphop.00018.wav,hiphop,(relative major only),,D minor,pair-miss,0.176,2,0
+audio/hiphop/hiphop.00019.wav,hiphop,E minor,1,G minor,other,0.157,2,0
+audio/hiphop/hiphop.00020.wav,hiphop,D# minor,1,F major,other,0.178,0,0
+audio/hiphop/hiphop.00021.wav,hiphop,(relative major only),,C minor,pair-miss,0.148,1,0
+audio/hiphop/hiphop.00022.wav,hiphop,F minor,0,D minor,other,0.278,0,0
+audio/hiphop/hiphop.00023.wav,hiphop,F# minor,0,C major,other,0.327,2,0
+audio/hiphop/hiphop.00024.wav,hiphop,(relative major only),,C minor,pair-miss,0.092,0,0
+audio/hiphop/hiphop.00025.wav,hiphop,E minor,1,A minor,fifth,0.351,1,0
+audio/hiphop/hiphop.00026.wav,hiphop,B minor,1,C minor,other,0.235,0,0
+audio/hiphop/hiphop.00027.wav,hiphop,B minor,1,G minor,other,0.303,0,0
+audio/hiphop/hiphop.00028.wav,hiphop,C minor,1,C minor,exact,0.655,2,1
+audio/hiphop/hiphop.00029.wav,hiphop,C# minor,1,C♯ minor,exact,0.348,3,0
+audio/hiphop/hiphop.00030.wav,hiphop,F minor,1,A minor,other,0.295,3,0
+audio/hiphop/hiphop.00031.wav,hiphop,D minor,1,D minor,exact,0.532,3,1
+audio/hiphop/hiphop.00032.wav,hiphop,F minor,1,A minor,other,0.122,3,0
+audio/hiphop/hiphop.00033.wav,hiphop,D# minor,1,E♭ minor,exact,0.418,1,1
+audio/hiphop/hiphop.00034.wav,hiphop,(relative major only),,C♯ minor,pair-miss,0.094,0,0
+audio/hiphop/hiphop.00035.wav,hiphop,A# minor,1,E♭ minor,fifth,0.145,0,0
+audio/hiphop/hiphop.00036.wav,hiphop,D# minor,1,E♭ minor,exact,0.295,1,0
+audio/hiphop/hiphop.00037.wav,hiphop,C minor,0,G minor,fifth,0.259,0,0
+audio/hiphop/hiphop.00038.wav,hiphop,G minor,1,D minor,fifth,0.480,1,1
+audio/hiphop/hiphop.00039.wav,hiphop,C minor,1,G minor,fifth,0.383,2,0
+audio/hiphop/hiphop.00040.wav,hiphop,F# major,1,F♯ major,exact,0.287,0,0
+audio/hiphop/hiphop.00041.wav,hiphop,C# minor,1,C♯ minor,exact,0.582,2,1
+audio/hiphop/hiphop.00042.wav,hiphop,D minor,1,D minor,exact,0.689,1,1
+audio/hiphop/hiphop.00043.wav,hiphop,A major,1,A minor,parallel,0.547,0,1
+audio/hiphop/hiphop.00044.wav,hiphop,G major,1,A minor,other,0.290,0,0
+audio/hiphop/hiphop.00045.wav,hiphop,C minor,1,G minor,fifth,0.383,2,0
+audio/hiphop/hiphop.00046.wav,hiphop,B minor,0,A minor,other,0.250,2,0
+audio/hiphop/hiphop.00047.wav,hiphop,D minor,0,A minor,fifth,0.305,2,0
+audio/hiphop/hiphop.00048.wav,hiphop,C major,1,A minor,relative,0.750,3,1
+audio/hiphop/hiphop.00049.wav,hiphop,A major,1,A minor,parallel,0.452,1,1
+audio/hiphop/hiphop.00050.wav,hiphop,D# major,1,B♭ minor,other,0.301,1,0
+audio/hiphop/hiphop.00051.wav,hiphop,A minor,1,A minor,exact,0.763,3,1
+audio/hiphop/hiphop.00052.wav,hiphop,A# major,1,D minor,other,0.255,1,0
+audio/hiphop/hiphop.00053.wav,hiphop,A# minor,1,F minor,fifth,0.211,0,0
+audio/hiphop/hiphop.00054.wav,hiphop,(relative major only),,C minor,pair-miss,0.130,0,0
+audio/hiphop/hiphop.00055.wav,hiphop,D# minor,1,E♭ minor,exact,0.826,0,1
+audio/hiphop/hiphop.00056.wav,hiphop,(relative major only),,A minor,pair-miss,0.313,3,0
+audio/hiphop/hiphop.00057.wav,hiphop,(relative major only),,A minor,pair-miss,0.224,0,0
+audio/hiphop/hiphop.00058.wav,hiphop,(relative major only),,A minor,pair-miss,0.500,3,1
+audio/hiphop/hiphop.00059.wav,hiphop,E major,1,A minor,other,0.475,3,1
+audio/hiphop/hiphop.00060.wav,hiphop,B major,1,G♯ minor,relative,0.423,1,1
+audio/hiphop/hiphop.00061.wav,hiphop,(relative major only),,C major,pair-miss,0.118,0,0
+audio/hiphop/hiphop.00062.wav,hiphop,E minor,1,A minor,fifth,0.344,2,0
+audio/hiphop/hiphop.00063.wav,hiphop,(relative major only),,F♯ major,pair-hit,0.239,3,0
+audio/hiphop/hiphop.00064.wav,hiphop,A# minor,0,A♭ major,other,0.135,2,0
+audio/hiphop/hiphop.00065.wav,hiphop,B minor,0,A minor,other,0.142,2,0
+audio/hiphop/hiphop.00066.wav,hiphop,A# minor,0,B minor,other,0.282,1,0
+audio/hiphop/hiphop.00067.wav,hiphop,A minor,1,D minor,fifth,0.186,0,0
+audio/hiphop/hiphop.00068.wav,hiphop,C major,1,A minor,relative,0.463,2,1
+audio/hiphop/hiphop.00069.wav,hiphop,A minor,0,A minor,exact,0.192,1,0
+audio/hiphop/hiphop.00070.wav,hiphop,A# major,1,B♭ minor,parallel,0.281,0,0
+audio/hiphop/hiphop.00071.wav,hiphop,(relative major only),,C minor,pair-miss,0.208,1,0
+audio/hiphop/hiphop.00072.wav,hiphop,(relative major only),,E♭ minor,pair-miss,0.191,2,0
+audio/hiphop/hiphop.00073.wav,hiphop,B minor,0,E♭ minor,other,0.187,0,0
+audio/hiphop/hiphop.00074.wav,hiphop,D minor,1,D minor,exact,0.384,1,0
+audio/hiphop/hiphop.00075.wav,hiphop,(relative major only),,A minor,pair-miss,0.136,1,0
+audio/hiphop/hiphop.00076.wav,hiphop,B minor,1,B minor,exact,0.670,3,1
+audio/hiphop/hiphop.00077.wav,hiphop,D# major,1,C minor,relative,0.209,0,0
+audio/hiphop/hiphop.00078.wav,hiphop,B minor,1,B minor,exact,0.670,3,1
+audio/hiphop/hiphop.00079.wav,hiphop,D# minor,1,B♭ minor,fifth,0.130,0,0
+audio/hiphop/hiphop.00080.wav,hiphop,G# minor,0,G minor,other,0.159,0,0
+audio/hiphop/hiphop.00081.wav,hiphop,C minor,1,F minor,fifth,0.286,0,0
+audio/hiphop/hiphop.00082.wav,hiphop,A# minor,0,B♭ minor,exact,0.128,0,0
+audio/hiphop/hiphop.00083.wav,hiphop,B minor,1,D minor,other,0.137,0,0
+audio/hiphop/hiphop.00084.wav,hiphop,(relative major only),,C minor,pair-miss,0.132,0,0
+audio/hiphop/hiphop.00085.wav,hiphop,(relative major only),,A minor,pair-miss,0.153,1,0
+audio/hiphop/hiphop.00086.wav,hiphop,C minor,1,G♯ minor,other,0.335,1,0
+audio/hiphop/hiphop.00087.wav,hiphop,C minor,1,F minor,fifth,0.164,0,0
+audio/hiphop/hiphop.00088.wav,hiphop,(relative major only),,A minor,pair-miss,0.293,3,0
+audio/hiphop/hiphop.00089.wav,hiphop,C minor,1,C major,parallel,0.217,2,0
+audio/hiphop/hiphop.00090.wav,hiphop,F minor,1,A minor,other,0.240,2,0
+audio/hiphop/hiphop.00091.wav,hiphop,A minor,0,D minor,fifth,0.136,1,0
+audio/hiphop/hiphop.00092.wav,hiphop,A minor,1,A minor,exact,0.679,2,1
+audio/hiphop/hiphop.00093.wav,hiphop,E minor,0,A minor,fifth,0.473,2,1
+audio/hiphop/hiphop.00094.wav,hiphop,G minor,0,A minor,other,0.226,2,0
+audio/hiphop/hiphop.00095.wav,hiphop,(relative major only),,A minor,pair-miss,0.223,3,0
+audio/hiphop/hiphop.00096.wav,hiphop,E minor,0,E minor,exact,0.393,1,0
+audio/hiphop/hiphop.00097.wav,hiphop,D# minor,1,G♯ minor,fifth,0.166,1,0
+audio/hiphop/hiphop.00098.wav,hiphop,D minor,1,D minor,exact,0.674,1,1
+audio/hiphop/hiphop.00099.wav,hiphop,G minor,1,D minor,fifth,0.576,3,1
+audio/jazz/jazz.00000.wav,jazz,(relative major only),,C major,pair-miss,0.374,3,0
+audio/jazz/jazz.00001.wav,jazz,F major,1,F major,exact,0.451,2,1
+audio/jazz/jazz.00002.wav,jazz,D# minor,1,B♭ minor,fifth,0.364,1,0
+audio/jazz/jazz.00003.wav,jazz,B minor,0,B minor,exact,0.880,3,1
+audio/jazz/jazz.00004.wav,jazz,D minor,0,B minor,other,0.884,0,1
+audio/jazz/jazz.00005.wav,jazz,G# major,1,B♭ minor,other,0.297,0,0
+audio/jazz/jazz.00006.wav,jazz,B major,1,B major,exact,0.320,1,0
+audio/jazz/jazz.00007.wav,jazz,A# minor,1,B♭ minor,exact,0.915,3,1
+audio/jazz/jazz.00008.wav,jazz,D# major,1,B♭ major,fifth,0.568,2,1
+audio/jazz/jazz.00009.wav,jazz,(relative major only),,F♯ minor,pair-hit,0.577,0,1
+audio/jazz/jazz.00010.wav,jazz,G minor,1,G minor,exact,0.379,2,0
+audio/jazz/jazz.00011.wav,jazz,C minor,0,G minor,fifth,0.300,0,0
+audio/jazz/jazz.00012.wav,jazz,F minor,1,F minor,exact,0.460,1,1
+audio/jazz/jazz.00013.wav,jazz,F major,1,F major,exact,0.165,2,0
+audio/jazz/jazz.00014.wav,jazz,C major,0,C major,exact,0.516,1,1
+audio/jazz/jazz.00015.wav,jazz,F major,1,A minor,other,0.188,1,0
+audio/jazz/jazz.00016.wav,jazz,(relative major only),,G♯ minor,pair-miss,0.226,2,0
+audio/jazz/jazz.00017.wav,jazz,D# major,1,E♭ minor,parallel,0.219,0,0
+audio/jazz/jazz.00018.wav,jazz,G minor,0,C major,other,0.410,0,1
+audio/jazz/jazz.00019.wav,jazz,(relative major only),,B minor,pair-miss,0.172,0,0
+audio/jazz/jazz.00020.wav,jazz,A major,1,A minor,parallel,0.599,3,1
+audio/jazz/jazz.00021.wav,jazz,(relative major only),,D minor,pair-hit,0.469,3,1
+audio/jazz/jazz.00022.wav,jazz,D# major,1,G minor,other,0.612,2,1
+audio/jazz/jazz.00023.wav,jazz,C# minor,1,D♭ major,parallel,0.623,3,1
+audio/jazz/jazz.00024.wav,jazz,G minor,1,G♯ minor,other,0.327,0,0
+audio/jazz/jazz.00025.wav,jazz,F# minor,0,E♭ minor,other,0.445,2,1
+audio/jazz/jazz.00026.wav,jazz,D minor,1,D minor,exact,0.517,1,1
+audio/jazz/jazz.00027.wav,jazz,(relative major only),,C minor,pair-miss,0.209,0,0
+audio/jazz/jazz.00028.wav,jazz,(relative major only),,B♭ minor,pair-hit,0.118,0,0
+audio/jazz/jazz.00029.wav,jazz,(relative major only),,C♯ minor,pair-miss,0.264,3,0
+audio/jazz/jazz.00030.wav,jazz,D minor,1,D minor,exact,0.568,0,1
+audio/jazz/jazz.00031.wav,jazz,(relative major only),,D minor,pair-miss,0.138,1,0
+audio/jazz/jazz.00032.wav,jazz,B minor,1,D major,relative,0.503,3,1
+audio/jazz/jazz.00033.wav,jazz,C# major,1,B♭ minor,relative,0.438,2,1
+audio/jazz/jazz.00034.wav,jazz,G# major,1,F minor,relative,0.349,3,0
+audio/jazz/jazz.00035.wav,jazz,F major,1,G major,other,0.245,3,0
+audio/jazz/jazz.00036.wav,jazz,A# major,1,B♭ major,exact,0.529,2,1
+audio/jazz/jazz.00037.wav,jazz,C# major,1,B♭ minor,relative,0.475,2,1
+audio/jazz/jazz.00038.wav,jazz,F minor,1,F minor,exact,0.677,3,1
+audio/jazz/jazz.00039.wav,jazz,G# major,1,F minor,relative,0.278,2,0
+audio/jazz/jazz.00040.wav,jazz,G# major,1,F minor,relative,0.401,3,1
+audio/jazz/jazz.00041.wav,jazz,D# major,1,C minor,relative,0.372,0,0
+audio/jazz/jazz.00042.wav,jazz,A# major,1,F major,fifth,0.178,2,0
+audio/jazz/jazz.00043.wav,jazz,C major,1,C major,exact,0.467,1,1
+audio/jazz/jazz.00044.wav,jazz,(relative major only),,D minor,pair-miss,0.674,3,1
+audio/jazz/jazz.00045.wav,jazz,C major,1,F minor,other,0.314,0,0
+audio/jazz/jazz.00046.wav,jazz,D# major,1,E♭ major,exact,0.362,3,0
+audio/jazz/jazz.00047.wav,jazz,(relative major only),,F minor,pair-miss,0.176,1,0
+audio/jazz/jazz.00048.wav,jazz,(relative major only),,G major,pair-hit,0.355,3,0
+audio/jazz/jazz.00049.wav,jazz,F major,1,D minor,relative,0.546,2,1
+audio/jazz/jazz.00050.wav,jazz,G minor,1,G minor,exact,0.832,2,1
+audio/jazz/jazz.00051.wav,jazz,(relative major only),,B♭ minor,pair-hit,0.437,2,1
+audio/jazz/jazz.00052.wav,jazz,C major,1,A minor,relative,0.424,2,1
+audio/jazz/jazz.00053.wav,jazz,G# major,1,F minor,relative,0.349,3,0
+audio/jazz/jazz.00054.wav,jazz,(relative major only),,D♭ major,pair-miss,0.521,1,1
+audio/jazz/jazz.00055.wav,jazz,F major,1,G major,other,0.245,3,0
+audio/jazz/jazz.00056.wav,jazz,(relative major only),,A minor,pair-miss,0.303,1,0
+audio/jazz/jazz.00057.wav,jazz,G# major,1,A♭ major,exact,0.377,3,0
+audio/jazz/jazz.00058.wav,jazz,A# major,1,B♭ major,exact,0.530,2,1
+audio/jazz/jazz.00059.wav,jazz,D# major,1,E♭ major,exact,0.673,3,1
+audio/jazz/jazz.00060.wav,jazz,C# major,1,B♭ minor,relative,0.475,2,1
+audio/jazz/jazz.00061.wav,jazz,A# minor,0,C minor,other,0.512,3,1
+audio/jazz/jazz.00062.wav,jazz,F minor,1,F minor,exact,0.677,3,1
+audio/jazz/jazz.00063.wav,jazz,F major,1,B♭ minor,other,0.210,0,0
+audio/jazz/jazz.00064.wav,jazz,C major,0,C major,exact,0.441,3,1
+audio/jazz/jazz.00065.wav,jazz,G# major,1,F minor,relative,0.277,2,0
+audio/jazz/jazz.00066.wav,jazz,(relative major only),,B♭ major,pair-hit,0.320,0,0
+audio/jazz/jazz.00067.wav,jazz,G# major,1,F minor,relative,0.401,3,1
+audio/jazz/jazz.00068.wav,jazz,F major,0,F major,exact,0.177,2,0
+audio/jazz/jazz.00069.wav,jazz,C major,1,C major,exact,0.467,1,1
+audio/jazz/jazz.00070.wav,jazz,F major,1,D minor,relative,0.673,3,1
+audio/jazz/jazz.00071.wav,jazz,C major,1,F minor,other,0.314,0,0
+audio/jazz/jazz.00072.wav,jazz,D# major,1,E♭ major,exact,0.362,3,0
+audio/jazz/jazz.00073.wav,jazz,F major,1,F major,exact,0.532,2,1
+audio/jazz/jazz.00074.wav,jazz,G major,1,G minor,parallel,0.277,0,0
+audio/jazz/jazz.00075.wav,jazz,A# major,1,F minor,other,0.494,1,1
+audio/jazz/jazz.00076.wav,jazz,C major,1,C major,exact,0.478,2,1
+audio/jazz/jazz.00077.wav,jazz,F major,1,D minor,relative,0.782,2,1
+audio/jazz/jazz.00078.wav,jazz,F major,1,D minor,relative,0.705,3,1
+audio/jazz/jazz.00079.wav,jazz,E major,1,E major,exact,0.289,1,0
+audio/jazz/jazz.00080.wav,jazz,D minor,1,D minor,exact,0.432,2,1
+audio/jazz/jazz.00081.wav,jazz,D minor,0,G major,other,0.247,2,0
+audio/jazz/jazz.00082.wav,jazz,G major,1,G major,exact,0.411,3,1
+audio/jazz/jazz.00083.wav,jazz,(relative major only),,E minor,pair-miss,0.385,0,0
+audio/jazz/jazz.00084.wav,jazz,G minor,1,D minor,fifth,0.312,0,0
+audio/jazz/jazz.00085.wav,jazz,D# minor,0,E♭ minor,exact,0.238,0,0
+audio/jazz/jazz.00086.wav,jazz,G major,1,G major,exact,0.504,2,1
+audio/jazz/jazz.00087.wav,jazz,D minor,0,A minor,fifth,0.629,0,1
+audio/jazz/jazz.00088.wav,jazz,A# major,1,F major,fifth,0.296,0,0
+audio/jazz/jazz.00089.wav,jazz,D minor,1,D minor,exact,0.464,0,1
+audio/jazz/jazz.00090.wav,jazz,D minor,1,D minor,exact,0.548,3,1
+audio/jazz/jazz.00091.wav,jazz,(relative major only),,D♭ major,pair-miss,0.508,3,1
+audio/jazz/jazz.00092.wav,jazz,C major,1,C major,exact,0.571,2,1
+audio/jazz/jazz.00093.wav,jazz,(relative major only),,A♭ major,pair-miss,0.352,2,0
+audio/jazz/jazz.00094.wav,jazz,C major,1,C major,exact,0.577,2,1
+audio/jazz/jazz.00095.wav,jazz,C major,1,D minor,other,0.322,0,0
+audio/jazz/jazz.00096.wav,jazz,B minor,0,B♭ minor,other,0.323,0,0
+audio/jazz/jazz.00097.wav,jazz,(relative major only),,F minor,pair-miss,0.166,0,0
+audio/jazz/jazz.00098.wav,jazz,(relative major only),,D minor,pair-miss,0.379,0,0
+audio/jazz/jazz.00099.wav,jazz,F minor,1,C minor,fifth,0.637,1,1
+audio/metal/metal.00000.wav,metal,G minor,1,G minor,exact,0.467,2,1
+audio/metal/metal.00001.wav,metal,D# minor,1,F♯ major,relative,0.273,2,0
+audio/metal/metal.00002.wav,metal,F# minor,1,B minor,fifth,0.393,2,0
+audio/metal/metal.00003.wav,metal,A minor,0,A minor,exact,0.392,3,0
+audio/metal/metal.00004.wav,metal,G minor,1,D minor,fifth,0.437,0,1
+audio/metal/metal.00005.wav,metal,E minor,1,G major,relative,0.424,2,1
+audio/metal/metal.00006.wav,metal,A# minor,1,B♭ minor,exact,0.590,2,1
+audio/metal/metal.00007.wav,metal,F# minor,0,D major,other,0.160,1,0
+audio/metal/metal.00008.wav,metal,E minor,0,E minor,exact,0.657,2,1
+audio/metal/metal.00009.wav,metal,D minor,0,D minor,exact,0.414,0,1
+audio/metal/metal.00010.wav,metal,(relative major only),,B minor,pair-hit,0.309,1,0
+audio/metal/metal.00011.wav,metal,(relative major only),,E♭ minor,pair-miss,0.264,1,0
+audio/metal/metal.00012.wav,metal,A minor,1,E minor,fifth,0.316,0,0
+audio/metal/metal.00013.wav,metal,A minor,0,D minor,fifth,0.443,1,1
+audio/metal/metal.00014.wav,metal,B minor,0,E minor,fifth,0.845,3,1
+audio/metal/metal.00015.wav,metal,(relative major only),,E minor,pair-hit,0.256,3,0
+audio/metal/metal.00016.wav,metal,C# minor,1,C♯ minor,exact,0.150,0,0
+audio/metal/metal.00017.wav,metal,D# minor,1,E♭ minor,exact,0.184,1,0
+audio/metal/metal.00018.wav,metal,C# minor,1,C♯ minor,exact,0.531,2,1
+audio/metal/metal.00019.wav,metal,D# minor,1,E♭ minor,exact,0.272,3,0
+audio/metal/metal.00020.wav,metal,G# minor,1,F♯ minor,other,0.229,3,0
+audio/metal/metal.00021.wav,metal,E minor,1,E minor,exact,0.585,0,1
+audio/metal/metal.00022.wav,metal,A major,1,A major,exact,0.719,3,1
+audio/metal/metal.00023.wav,metal,C minor,1,C major,parallel,0.488,2,1
+audio/metal/metal.00024.wav,metal,B minor,1,B minor,exact,0.600,2,1
+audio/metal/metal.00025.wav,metal,E minor,0,E minor,exact,0.784,0,1
+audio/metal/metal.00026.wav,metal,E minor,1,E minor,exact,0.554,0,1
+audio/metal/metal.00027.wav,metal,A# minor,1,F minor,fifth,0.100,0,0
+audio/metal/metal.00028.wav,metal,D# minor,1,E♭ minor,exact,0.403,3,1
+audio/metal/metal.00029.wav,metal,A# major,1,F major,fifth,0.382,3,0
+audio/metal/metal.00030.wav,metal,E minor,1,A minor,fifth,0.799,3,1
+audio/metal/metal.00031.wav,metal,G# minor,0,G♯ minor,exact,0.299,1,0
+audio/metal/metal.00032.wav,metal,E minor,1,A minor,fifth,0.333,0,0
+audio/metal/metal.00033.wav,metal,E minor,1,E minor,exact,0.579,1,1
+audio/metal/metal.00034.wav,metal,E minor,1,E minor,exact,0.558,2,1
+audio/metal/metal.00035.wav,metal,C# minor,1,C♯ minor,exact,0.636,2,1
+audio/metal/metal.00036.wav,metal,(relative major only),,B♭ minor,pair-miss,0.182,0,0
+audio/metal/metal.00037.wav,metal,D# minor,1,B major,other,0.416,2,1
+audio/metal/metal.00038.wav,metal,(relative major only),,E minor,pair-hit,0.457,1,1
+audio/metal/metal.00039.wav,metal,G# minor,1,G♯ minor,exact,0.836,3,1
+audio/metal/metal.00040.wav,metal,A minor,1,A minor,exact,0.750,3,1
+audio/metal/metal.00041.wav,metal,A minor,1,A minor,exact,0.622,2,1
+audio/metal/metal.00042.wav,metal,A minor,0,E major,other,0.408,2,1
+audio/metal/metal.00043.wav,metal,F# minor,1,F♯ minor,exact,0.570,2,1
+audio/metal/metal.00044.wav,metal,A minor,1,A minor,exact,0.625,3,1
+audio/metal/metal.00045.wav,metal,A minor,1,A minor,exact,0.652,0,1
+audio/metal/metal.00046.wav,metal,A# minor,1,B♭ minor,exact,0.456,0,1
+audio/metal/metal.00047.wav,metal,D minor,1,D minor,exact,0.820,3,1
+audio/metal/metal.00048.wav,metal,C# major,0,C♯ minor,parallel,0.556,1,1
+audio/metal/metal.00049.wav,metal,A minor,1,A minor,exact,0.492,1,1
+audio/metal/metal.00050.wav,metal,A minor,1,A minor,exact,0.481,2,1
+audio/metal/metal.00051.wav,metal,(relative major only),,D major,pair-miss,0.209,2,0
+audio/metal/metal.00052.wav,metal,A minor,1,A minor,exact,0.515,2,1
+audio/metal/metal.00053.wav,metal,A minor,1,A minor,exact,0.489,0,1
+audio/metal/metal.00054.wav,metal,G# minor,1,G♯ minor,exact,0.417,1,1
+audio/metal/metal.00055.wav,metal,B minor,1,B minor,exact,0.856,1,1
+audio/metal/metal.00056.wav,metal,B major,0,B minor,parallel,0.180,0,0
+audio/metal/metal.00057.wav,metal,B minor,1,B minor,exact,0.820,1,1
+audio/metal/metal.00058.wav,metal,A minor,1,A minor,exact,0.362,0,0
+audio/metal/metal.00059.wav,metal,A minor,1,A minor,exact,0.348,0,0
+audio/metal/metal.00060.wav,metal,E minor,1,E minor,exact,0.588,3,1
+audio/metal/metal.00061.wav,metal,A minor,1,A minor,exact,0.750,3,1
+audio/metal/metal.00062.wav,metal,A minor,1,A minor,exact,0.622,2,1
+audio/metal/metal.00063.wav,metal,A minor,0,E major,other,0.408,2,1
+audio/metal/metal.00064.wav,metal,F# minor,1,F♯ minor,exact,0.570,2,1
+audio/metal/metal.00065.wav,metal,A minor,1,A minor,exact,0.625,3,1
+audio/metal/metal.00066.wav,metal,A minor,1,A minor,exact,0.652,0,1
+audio/metal/metal.00067.wav,metal,E minor,0,E minor,exact,0.316,0,0
+audio/metal/metal.00068.wav,metal,A minor,1,A minor,exact,0.869,3,1
+audio/metal/metal.00069.wav,metal,E minor,1,E minor,exact,0.680,1,1
+audio/metal/metal.00070.wav,metal,G# minor,0,B minor,other,0.312,0,0
+audio/metal/metal.00071.wav,metal,C# minor,0,C♯ minor,exact,0.207,1,0
+audio/metal/metal.00072.wav,metal,G minor,0,G minor,exact,0.145,0,0
+audio/metal/metal.00073.wav,metal,D# minor,1,E♭ minor,exact,0.878,3,1
+audio/metal/metal.00074.wav,metal,C# minor,1,C♯ minor,exact,0.800,1,1
+audio/metal/metal.00075.wav,metal,G# minor,1,G♯ minor,exact,0.891,3,1
+audio/metal/metal.00076.wav,metal,E minor,1,E minor,exact,0.797,1,1
+audio/metal/metal.00077.wav,metal,B minor,1,D major,relative,0.210,2,0
+audio/metal/metal.00078.wav,metal,D# minor,1,E♭ minor,exact,0.502,0,1
+audio/metal/metal.00079.wav,metal,(relative major only),,E major,pair-hit,0.274,3,0
+audio/metal/metal.00080.wav,metal,F# minor,1,B minor,fifth,0.456,2,1
+audio/metal/metal.00081.wav,metal,F# minor,1,F♯ minor,exact,0.691,2,1
+audio/metal/metal.00082.wav,metal,D# minor,1,E♭ minor,exact,0.276,1,0
+audio/metal/metal.00083.wav,metal,E minor,1,E minor,exact,0.196,1,0
+audio/metal/metal.00084.wav,metal,C minor,1,D minor,other,0.321,2,0
+audio/metal/metal.00085.wav,metal,F# minor,0,E major,other,0.580,2,1
+audio/metal/metal.00086.wav,metal,C minor,1,C minor,exact,0.699,2,1
+audio/metal/metal.00087.wav,metal,A minor,1,A minor,exact,0.499,1,1
+audio/metal/metal.00088.wav,metal,A minor,1,A minor,exact,0.879,3,1
+audio/metal/metal.00089.wav,metal,D# minor,1,G♯ minor,fifth,0.454,1,1
+audio/metal/metal.00090.wav,metal,E minor,1,E minor,exact,0.192,0,0
+audio/metal/metal.00091.wav,metal,C# minor,1,C♯ minor,exact,0.512,0,1
+audio/metal/metal.00092.wav,metal,A minor,1,A minor,exact,0.307,0,0
+audio/metal/metal.00093.wav,metal,E minor,1,E minor,exact,0.731,3,1
+audio/metal/metal.00094.wav,metal,E minor,1,E minor,exact,0.558,2,1
+audio/metal/metal.00095.wav,metal,F# minor,1,F♯ minor,exact,0.353,1,0
+audio/metal/metal.00096.wav,metal,D minor,1,D minor,exact,0.275,0,0
+audio/metal/metal.00097.wav,metal,D minor,1,A minor,fifth,0.489,3,1
+audio/metal/metal.00098.wav,metal,F# minor,1,B minor,fifth,0.314,0,0
+audio/metal/metal.00099.wav,metal,D minor,1,D minor,exact,0.679,1,1
+audio/pop/pop.00000.wav,pop,D minor,1,C major,other,0.542,2,1
+audio/pop/pop.00001.wav,pop,F minor,0,C minor,fifth,0.612,3,1
+audio/pop/pop.00002.wav,pop,G minor,1,G minor,exact,0.701,3,1
+audio/pop/pop.00003.wav,pop,G major,1,G minor,parallel,0.447,1,1
+audio/pop/pop.00004.wav,pop,(relative major only),,D major,pair-hit,0.273,3,0
+audio/pop/pop.00005.wav,pop,B major,1,B major,exact,0.463,1,1
+audio/pop/pop.00006.wav,pop,C major,1,C major,exact,0.742,3,1
+audio/pop/pop.00007.wav,pop,D minor,0,G minor,fifth,0.340,0,0
+audio/pop/pop.00008.wav,pop,G# major,1,D♭ major,fifth,0.382,2,0
+audio/pop/pop.00009.wav,pop,F# minor,1,F♯ minor,exact,0.539,1,1
+audio/pop/pop.00010.wav,pop,A major,1,A major,exact,0.661,3,1
+audio/pop/pop.00011.wav,pop,F major,1,F major,exact,0.500,3,1
+audio/pop/pop.00012.wav,pop,(relative major only),,F major,pair-miss,0.225,1,0
+audio/pop/pop.00013.wav,pop,F major,1,F major,exact,0.611,3,1
+audio/pop/pop.00014.wav,pop,G# major,1,A♭ major,exact,0.376,2,0
+audio/pop/pop.00015.wav,pop,C minor,1,C minor,exact,0.719,3,1
+audio/pop/pop.00016.wav,pop,D# minor,1,B major,other,0.392,3,0
+audio/pop/pop.00017.wav,pop,F# major,1,F♯ major,exact,0.403,2,1
+audio/pop/pop.00018.wav,pop,G# major,1,A♭ major,exact,0.615,3,1
+audio/pop/pop.00019.wav,pop,C minor,1,C minor,exact,0.822,3,1
+audio/pop/pop.00020.wav,pop,C minor,1,C minor,exact,0.599,3,1
+audio/pop/pop.00021.wav,pop,C minor,1,C minor,exact,0.395,2,0
+audio/pop/pop.00022.wav,pop,C minor,1,C minor,exact,0.746,3,1
+audio/pop/pop.00023.wav,pop,C major,1,C major,exact,0.475,2,1
+audio/pop/pop.00024.wav,pop,(relative major only),,F♯ minor,pair-miss,0.410,0,1
+audio/pop/pop.00025.wav,pop,G major,1,G major,exact,0.631,1,1
+audio/pop/pop.00026.wav,pop,C major,1,C major,exact,0.787,3,1
+audio/pop/pop.00027.wav,pop,B minor,1,B minor,exact,0.322,3,0
+audio/pop/pop.00028.wav,pop,D# major,1,E♭ major,exact,0.436,3,1
+audio/pop/pop.00029.wav,pop,C# major,1,D♭ major,exact,0.478,2,1
+audio/pop/pop.00030.wav,pop,C# major,1,D♭ major,exact,0.643,3,1
 audio/pop/pop.00031.wav,pop,C# major,1,D♭ major,exact,0.617,3,1
-audio/pop/pop.00032.wav,pop,C# minor,1,C♯ minor,exact,0.321,3,0
-audio/pop/pop.00033.wav,pop,C major,1,C major,exact,0.579,3,1
-audio/pop/pop.00034.wav,pop,A# major,1,F major,fifth,0.381,2,0
-audio/pop/pop.00035.wav,pop,(relative major only),,B major,pair-hit,0.194,3,0
-audio/pop/pop.00036.wav,pop,C major,1,C major,exact,0.407,2,1
-audio/pop/pop.00037.wav,pop,C minor,1,C minor,exact,0.353,3,0
-audio/pop/pop.00038.wav,pop,C# minor,1,A major,other,0.553,3,1
-audio/pop/pop.00039.wav,pop,E major,1,E major,exact,0.655,3,1
-audio/pop/pop.00040.wav,pop,A# major,1,B♭ major,exact,0.735,3,1
-audio/pop/pop.00041.wav,pop,A# major,1,B♭ major,exact,0.895,3,1
-audio/pop/pop.00042.wav,pop,C# minor,1,E major,relative,0.347,2,0
-audio/pop/pop.00043.wav,pop,F# major,1,F♯ major,exact,0.289,2,0
-audio/pop/pop.00044.wav,pop,D# major,1,G♯ minor,other,0.275,1,0
-audio/pop/pop.00045.wav,pop,F minor,1,F minor,exact,0.317,3,0
-audio/pop/pop.00046.wav,pop,F minor,1,F minor,exact,0.336,3,0
-audio/pop/pop.00047.wav,pop,G minor,1,G minor,exact,0.500,3,1
-audio/pop/pop.00048.wav,pop,G minor,1,G minor,exact,0.244,0,0
-audio/pop/pop.00049.wav,pop,F# major,1,F♯ major,exact,0.823,2,1
-audio/pop/pop.00050.wav,pop,A major,1,A major,exact,0.365,2,0
-audio/pop/pop.00051.wav,pop,G minor,1,G minor,exact,0.336,1,0
-audio/pop/pop.00052.wav,pop,D# minor,1,G♯ minor,fifth,0.422,3,1
-audio/pop/pop.00053.wav,pop,B major,1,C minor,other,0.223,0,0
-audio/pop/pop.00054.wav,pop,C minor,1,C minor,exact,0.782,3,1
-audio/pop/pop.00055.wav,pop,G# minor,1,G♯ minor,exact,0.319,3,0
-audio/pop/pop.00056.wav,pop,C# minor,1,G♯ minor,fifth,0.577,0,1
-audio/pop/pop.00057.wav,pop,D# minor,1,G♯ minor,fifth,0.426,3,1
-audio/pop/pop.00058.wav,pop,F# minor,1,F♯ minor,exact,0.467,3,1
-audio/pop/pop.00059.wav,pop,C# minor,1,G♯ minor,fifth,0.578,0,1
-audio/pop/pop.00060.wav,pop,C minor,1,C minor,exact,0.782,3,1
-audio/pop/pop.00061.wav,pop,A minor,1,A minor,exact,0.309,3,0
-audio/pop/pop.00062.wav,pop,G# minor,1,G♯ minor,exact,0.392,1,0
-audio/pop/pop.00063.wav,pop,C minor,1,F minor,fifth,0.340,3,0
-audio/pop/pop.00064.wav,pop,(relative major only),,G minor,pair-miss,0.357,1,0
-audio/pop/pop.00065.wav,pop,F major,1,F major,exact,0.218,2,0
-audio/pop/pop.00066.wav,pop,(relative major only),,D minor,pair-miss,0.396,0,0
-audio/pop/pop.00067.wav,pop,E minor,1,G major,relative,0.600,3,1
-audio/pop/pop.00068.wav,pop,D major,1,B minor,relative,0.369,0,0
-audio/pop/pop.00069.wav,pop,E minor,1,A minor,fifth,0.296,2,0
-audio/pop/pop.00070.wav,pop,D minor,1,D minor,exact,0.330,0,0
-audio/pop/pop.00071.wav,pop,E minor,1,G major,relative,0.600,3,1
-audio/pop/pop.00072.wav,pop,F minor,1,F minor,exact,0.282,1,0
-audio/pop/pop.00073.wav,pop,B minor,1,D major,relative,0.654,3,1
-audio/pop/pop.00074.wav,pop,B minor,1,B minor,exact,0.657,2,1
-audio/pop/pop.00075.wav,pop,B minor,1,B minor,exact,0.518,3,1
-audio/pop/pop.00076.wav,pop,F# minor,1,F♯ minor,exact,0.315,3,0
-audio/pop/pop.00077.wav,pop,F major,1,D minor,relative,0.556,3,1
-audio/pop/pop.00078.wav,pop,G# minor,1,G♯ minor,exact,0.571,0,1
-audio/pop/pop.00079.wav,pop,B major,0,B minor,parallel,0.297,1,0
-audio/pop/pop.00080.wav,pop,G minor,1,G minor,exact,0.497,3,1
-audio/pop/pop.00081.wav,pop,F major,1,F major,exact,0.440,0,1
-audio/pop/pop.00082.wav,pop,B minor,1,B minor,exact,0.402,1,1
-audio/pop/pop.00083.wav,pop,G# major,1,E♭ major,fifth,0.328,3,0
-audio/pop/pop.00084.wav,pop,D major,1,D minor,parallel,0.412,0,1
-audio/pop/pop.00085.wav,pop,G minor,1,G minor,exact,0.419,0,1
-audio/pop/pop.00086.wav,pop,D major,1,D major,exact,0.380,3,0
-audio/pop/pop.00087.wav,pop,G major,1,G major,exact,0.881,3,1
-audio/pop/pop.00088.wav,pop,D major,1,D minor,parallel,0.431,1,1
-audio/pop/pop.00089.wav,pop,D major,1,D minor,parallel,0.394,0,0
-audio/pop/pop.00090.wav,pop,G major,1,G major,exact,0.882,3,1
-audio/pop/pop.00091.wav,pop,B minor,0,B major,parallel,0.248,2,0
-audio/pop/pop.00092.wav,pop,C minor,1,F minor,fifth,0.222,0,0
-audio/pop/pop.00093.wav,pop,C minor,1,C minor,exact,0.453,3,1
-audio/pop/pop.00094.wav,pop,D# major,1,A♭ major,fifth,0.414,1,1
-audio/pop/pop.00095.wav,pop,C major,1,C major,exact,0.275,2,0
-audio/pop/pop.00096.wav,pop,A# major,1,B♭ major,exact,0.260,3,0
-audio/pop/pop.00097.wav,pop,D minor,1,D minor,exact,0.430,2,1
-audio/pop/pop.00098.wav,pop,A minor,1,C major,relative,0.468,2,1
-audio/pop/pop.00099.wav,pop,E major,1,E major,exact,0.701,3,1
-audio/reggae/reggae.00000.wav,reggae,F# minor,1,A major,relative,0.818,3,1
-audio/reggae/reggae.00001.wav,reggae,C# major,1,D♭ major,exact,0.590,3,1
-audio/reggae/reggae.00002.wav,reggae,B minor,1,E minor,fifth,0.220,0,0
-audio/reggae/reggae.00003.wav,reggae,A major,1,A major,exact,0.787,3,1
-audio/reggae/reggae.00004.wav,reggae,A major,1,A major,exact,0.712,2,1
-audio/reggae/reggae.00005.wav,reggae,C minor,1,C minor,exact,0.798,3,1
-audio/reggae/reggae.00006.wav,reggae,A major,1,A major,exact,0.738,3,1
-audio/reggae/reggae.00007.wav,reggae,A# major,1,B♭ major,exact,0.511,3,1
-audio/reggae/reggae.00008.wav,reggae,G minor,1,G minor,exact,0.340,2,0
-audio/reggae/reggae.00009.wav,reggae,G# major,1,A♭ major,exact,0.779,3,1
-audio/reggae/reggae.00010.wav,reggae,G major,1,C major,fifth,0.485,0,1
-audio/reggae/reggae.00011.wav,reggae,G major,1,G major,exact,0.272,2,0
-audio/reggae/reggae.00012.wav,reggae,A minor,1,A minor,exact,0.755,3,1
-audio/reggae/reggae.00013.wav,reggae,B minor,1,B minor,exact,0.386,1,0
-audio/reggae/reggae.00014.wav,reggae,A minor,1,A minor,exact,0.674,3,1
-audio/reggae/reggae.00015.wav,reggae,A# major,1,B♭ major,exact,0.437,3,1
-audio/reggae/reggae.00016.wav,reggae,B minor,1,B minor,exact,0.632,3,1
-audio/reggae/reggae.00017.wav,reggae,F# minor,0,A major,relative,0.411,3,1
-audio/reggae/reggae.00018.wav,reggae,A minor,1,A minor,exact,0.488,3,1
-audio/reggae/reggae.00019.wav,reggae,A# minor,1,B♭ minor,exact,0.546,3,1
-audio/reggae/reggae.00020.wav,reggae,G major,1,G major,exact,0.437,2,1
-audio/reggae/reggae.00021.wav,reggae,C major,1,G major,fifth,0.341,2,0
-audio/reggae/reggae.00022.wav,reggae,A major,1,A major,exact,0.400,3,0
-audio/reggae/reggae.00023.wav,reggae,D# minor,1,E♭ minor,exact,0.458,3,1
-audio/reggae/reggae.00024.wav,reggae,A# major,1,B♭ major,exact,0.552,3,1
-audio/reggae/reggae.00025.wav,reggae,C major,1,A minor,relative,0.398,2,0
-audio/reggae/reggae.00026.wav,reggae,B minor,1,E minor,fifth,0.354,1,0
-audio/reggae/reggae.00027.wav,reggae,A minor,1,A minor,exact,0.511,3,1
-audio/reggae/reggae.00028.wav,reggae,C# major,1,G♯ minor,other,0.567,1,1
-audio/reggae/reggae.00029.wav,reggae,B minor,1,E minor,fifth,0.367,2,0
-audio/reggae/reggae.00030.wav,reggae,C# major,1,G♯ minor,other,0.274,0,0
-audio/reggae/reggae.00031.wav,reggae,C major,1,C major,exact,0.408,0,1
-audio/reggae/reggae.00032.wav,reggae,G minor,1,D minor,fifth,0.816,3,1
-audio/reggae/reggae.00033.wav,reggae,D# major,0,D minor,other,0.309,0,0
-audio/reggae/reggae.00034.wav,reggae,C minor,1,F minor,fifth,0.190,0,0
-audio/reggae/reggae.00035.wav,reggae,G minor,1,D minor,fifth,0.494,0,1
-audio/reggae/reggae.00036.wav,reggae,F# minor,1,F♯ minor,exact,0.341,3,0
-audio/reggae/reggae.00037.wav,reggae,D major,1,A minor,other,0.570,3,1
-audio/reggae/reggae.00038.wav,reggae,E major,1,E major,exact,0.267,3,0
-audio/reggae/reggae.00039.wav,reggae,F# minor,1,A major,relative,0.327,0,0
-audio/reggae/reggae.00040.wav,reggae,D major,1,G major,fifth,0.420,2,1
-audio/reggae/reggae.00041.wav,reggae,A# major,1,B♭ minor,parallel,0.632,1,1
-audio/reggae/reggae.00042.wav,reggae,D major,1,D major,exact,0.197,3,0
-audio/reggae/reggae.00043.wav,reggae,C major,1,C major,exact,0.896,3,1
-audio/reggae/reggae.00044.wav,reggae,D# major,0,D minor,other,0.206,0,0
-audio/reggae/reggae.00045.wav,reggae,(relative major only),,B♭ major,pair-hit,0.338,2,0
-audio/reggae/reggae.00046.wav,reggae,B major,1,B major,exact,0.527,3,1
-audio/reggae/reggae.00047.wav,reggae,F major,1,C major,fifth,0.609,3,1
-audio/reggae/reggae.00048.wav,reggae,G minor,1,G minor,exact,0.554,2,1
-audio/reggae/reggae.00049.wav,reggae,G# major,1,A♭ major,exact,0.405,2,1
-audio/reggae/reggae.00050.wav,reggae,B major,1,B major,exact,0.804,3,1
-audio/reggae/reggae.00051.wav,reggae,(relative major only),,A minor,pair-hit,0.144,2,0
-audio/reggae/reggae.00052.wav,reggae,F# minor,1,F♯ minor,exact,0.388,2,0
-audio/reggae/reggae.00053.wav,reggae,D minor,1,E minor,other,0.230,0,0
-audio/reggae/reggae.00054.wav,reggae,A major,1,A major,exact,0.777,3,1
-audio/reggae/reggae.00055.wav,reggae,E minor,1,G major,relative,0.503,3,1
-audio/reggae/reggae.00056.wav,reggae,C minor,1,C minor,exact,0.789,3,1
-audio/reggae/reggae.00057.wav,reggae,G minor,1,D minor,fifth,0.318,0,0
-audio/reggae/reggae.00058.wav,reggae,B minor,1,B minor,exact,0.511,3,1
-audio/reggae/reggae.00059.wav,reggae,A# major,1,B♭ major,exact,0.365,3,0
-audio/reggae/reggae.00060.wav,reggae,G major,1,G major,exact,0.470,3,1
-audio/reggae/reggae.00061.wav,reggae,C# major,1,C♯ minor,parallel,0.411,3,1
-audio/reggae/reggae.00062.wav,reggae,B minor,1,B minor,exact,0.446,0,1
-audio/reggae/reggae.00063.wav,reggae,D minor,1,D minor,exact,0.654,3,1
-audio/reggae/reggae.00064.wav,reggae,A major,1,A major,exact,0.722,3,1
-audio/reggae/reggae.00065.wav,reggae,A# minor,1,B♭ minor,exact,0.450,3,1
-audio/reggae/reggae.00066.wav,reggae,A minor,1,A minor,exact,0.365,1,0
-audio/reggae/reggae.00067.wav,reggae,D minor,1,D minor,exact,0.535,2,1
-audio/reggae/reggae.00068.wav,reggae,G major,1,G major,exact,0.747,3,1
-audio/reggae/reggae.00069.wav,reggae,A# major,1,B♭ minor,parallel,0.632,0,1
-audio/reggae/reggae.00070.wav,reggae,G minor,1,G minor,exact,0.656,3,1
-audio/reggae/reggae.00071.wav,reggae,F major,0,A minor,other,0.280,2,0
-audio/reggae/reggae.00072.wav,reggae,D major,1,D major,exact,0.282,2,0
-audio/reggae/reggae.00073.wav,reggae,F# minor,0,E minor,other,0.222,0,0
-audio/reggae/reggae.00074.wav,reggae,F# minor,0,E minor,other,0.227,0,0
-audio/reggae/reggae.00075.wav,reggae,G major,1,C major,fifth,0.166,0,0
-audio/reggae/reggae.00076.wav,reggae,A minor,1,A minor,exact,0.733,3,1
-audio/reggae/reggae.00077.wav,reggae,A minor,1,A minor,exact,0.422,3,1
-audio/reggae/reggae.00078.wav,reggae,G minor,1,G minor,exact,0.504,3,1
-audio/reggae/reggae.00079.wav,reggae,(relative major only),,A minor,pair-hit,0.233,0,0
-audio/reggae/reggae.00080.wav,reggae,B minor,1,B minor,exact,0.417,2,1
-audio/reggae/reggae.00081.wav,reggae,B minor,1,B minor,exact,0.421,2,1
-audio/reggae/reggae.00082.wav,reggae,D minor,0,B minor,other,0.421,2,1
-audio/reggae/reggae.00083.wav,reggae,F major,1,F major,exact,0.759,3,1
-audio/reggae/reggae.00084.wav,reggae,C# major,1,D♭ major,exact,0.671,2,1
-audio/reggae/reggae.00085.wav,reggae,C major,1,C major,exact,0.542,2,1
-audio/reggae/reggae.00086.wav,reggae,A minor,1,D minor,fifth,0.246,3,0
-audio/reggae/reggae.00087.wav,reggae,A minor,1,C major,relative,0.289,0,0
-audio/reggae/reggae.00088.wav,reggae,C# major,1,F minor,other,0.197,1,0
-audio/reggae/reggae.00089.wav,reggae,G# major,1,A♭ major,exact,0.475,3,1
-audio/reggae/reggae.00090.wav,reggae,G major,1,G major,exact,0.645,2,1
-audio/reggae/reggae.00091.wav,reggae,G major,1,C major,fifth,0.152,0,0
-audio/reggae/reggae.00092.wav,reggae,G major,1,C major,fifth,0.163,0,0
-audio/reggae/reggae.00093.wav,reggae,G major,1,G major,exact,0.576,3,1
-audio/reggae/reggae.00094.wav,reggae,D# major,1,G♯ minor,other,0.275,2,0
-audio/reggae/reggae.00095.wav,reggae,C major,1,C major,exact,0.634,2,1
-audio/reggae/reggae.00096.wav,reggae,C major,1,C major,exact,0.278,1,0
-audio/reggae/reggae.00097.wav,reggae,F major,1,F major,exact,0.901,2,1
-audio/reggae/reggae.00098.wav,reggae,C minor,1,C minor,exact,0.356,3,0
-audio/reggae/reggae.00099.wav,reggae,F major,1,F major,exact,0.417,2,1
-audio/rock/rock.00000.wav,rock,D minor,0,D minor,exact,0.318,0,0
-audio/rock/rock.00001.wav,rock,A minor,1,A minor,exact,0.591,1,1
-audio/rock/rock.00002.wav,rock,D minor,1,D minor,exact,0.629,0,1
-audio/rock/rock.00003.wav,rock,A minor,1,A minor,exact,0.728,3,1
-audio/rock/rock.00004.wav,rock,A minor,1,A minor,exact,0.475,1,1
-audio/rock/rock.00005.wav,rock,A minor,1,C major,relative,0.547,0,1
-audio/rock/rock.00006.wav,rock,D# minor,1,E♭ minor,exact,0.483,1,1
-audio/rock/rock.00007.wav,rock,D minor,1,F major,relative,0.533,1,1
-audio/rock/rock.00008.wav,rock,A minor,1,D major,other,0.320,3,0
-audio/rock/rock.00009.wav,rock,C minor,0,F major,other,0.459,0,1
-audio/rock/rock.00010.wav,rock,D major,1,D major,exact,0.344,3,0
-audio/rock/rock.00011.wav,rock,G# major,1,A♭ major,exact,0.841,2,1
-audio/rock/rock.00012.wav,rock,F# minor,1,A major,relative,0.225,1,0
-audio/rock/rock.00013.wav,rock,A# major,1,B♭ major,exact,0.397,3,0
-audio/rock/rock.00014.wav,rock,E minor,1,B minor,fifth,0.371,1,0
-audio/rock/rock.00015.wav,rock,G minor,1,D minor,fifth,0.579,1,1
-audio/rock/rock.00016.wav,rock,A minor,1,A minor,exact,0.193,0,0
-audio/rock/rock.00017.wav,rock,D major,1,D major,exact,0.794,3,1
-audio/rock/rock.00018.wav,rock,E minor,1,E minor,exact,0.317,1,0
-audio/rock/rock.00019.wav,rock,E major,1,E major,exact,0.637,3,1
-audio/rock/rock.00020.wav,rock,D# major,1,E♭ major,exact,0.631,3,1
-audio/rock/rock.00021.wav,rock,C# major,1,D♭ major,exact,0.310,3,0
-audio/rock/rock.00022.wav,rock,D# major,0,E♭ minor,parallel,0.467,2,1
-audio/rock/rock.00023.wav,rock,D# major,1,E♭ major,exact,0.784,3,1
-audio/rock/rock.00024.wav,rock,D major,1,D major,exact,0.636,3,1
-audio/rock/rock.00025.wav,rock,A minor,1,C major,relative,0.223,3,0
-audio/rock/rock.00026.wav,rock,F major,1,F major,exact,0.310,0,0
-audio/rock/rock.00027.wav,rock,D# minor,1,E♭ minor,exact,0.313,2,0
-audio/rock/rock.00028.wav,rock,A# minor,1,B♭ minor,exact,0.228,1,0
-audio/rock/rock.00029.wav,rock,(relative major only),,G major,pair-miss,0.294,3,0
-audio/rock/rock.00030.wav,rock,E major,0,D minor,other,0.193,0,0
-audio/rock/rock.00031.wav,rock,G major,1,G minor,parallel,0.389,1,0
-audio/rock/rock.00032.wav,rock,A minor,1,G major,other,0.262,2,0
-audio/rock/rock.00033.wav,rock,C# minor,1,A major,other,0.538,1,1
-audio/rock/rock.00034.wav,rock,C major,1,C major,exact,0.271,2,0
-audio/rock/rock.00035.wav,rock,E major,1,E minor,parallel,0.306,0,0
-audio/rock/rock.00036.wav,rock,F major,1,D minor,relative,0.378,2,0
-audio/rock/rock.00037.wav,rock,C major,1,C major,exact,0.421,3,1
-audio/rock/rock.00038.wav,rock,F# major,1,B minor,other,0.391,0,0
-audio/rock/rock.00039.wav,rock,A major,0,A minor,parallel,0.580,3,1
-audio/rock/rock.00040.wav,rock,C major,1,D minor,other,0.258,0,0
-audio/rock/rock.00041.wav,rock,C major,1,A minor,relative,0.347,1,0
-audio/rock/rock.00042.wav,rock,C major,1,A minor,relative,0.366,3,0
-audio/rock/rock.00043.wav,rock,A minor,0,G major,other,0.357,3,0
-audio/rock/rock.00044.wav,rock,C major,1,C major,exact,0.826,3,1
-audio/rock/rock.00045.wav,rock,A major,0,A minor,parallel,0.673,2,1
-audio/rock/rock.00046.wav,rock,(relative major only),,A minor,pair-hit,0.350,0,0
-audio/rock/rock.00047.wav,rock,G minor,1,G minor,exact,0.298,2,0
-audio/rock/rock.00048.wav,rock,A major,1,A minor,parallel,0.486,2,1
-audio/rock/rock.00049.wav,rock,F# minor,1,F♯ minor,exact,0.709,1,1
-audio/rock/rock.00050.wav,rock,C# major,1,D♭ major,exact,0.588,3,1
-audio/rock/rock.00051.wav,rock,C# major,1,G♯ minor,other,0.390,0,0
-audio/rock/rock.00052.wav,rock,G# minor,1,G♯ minor,exact,0.885,3,1
-audio/rock/rock.00053.wav,rock,C major,1,C minor,parallel,0.501,0,1
-audio/rock/rock.00054.wav,rock,C minor,1,C minor,exact,0.593,0,1
-audio/rock/rock.00055.wav,rock,A minor,1,C major,relative,0.500,3,1
-audio/rock/rock.00056.wav,rock,A major,1,E minor,other,0.530,1,1
-audio/rock/rock.00057.wav,rock,D minor,0,D minor,exact,0.552,3,1
-audio/rock/rock.00058.wav,rock,C minor,1,C minor,exact,0.683,3,1
-audio/rock/rock.00059.wav,rock,B minor,1,G major,other,0.796,2,1
-audio/rock/rock.00060.wav,rock,A minor,1,A minor,exact,0.382,2,0
-audio/rock/rock.00061.wav,rock,A minor,0,A minor,exact,0.565,2,1
-audio/rock/rock.00062.wav,rock,C# minor,1,C♯ minor,exact,0.615,3,1
-audio/rock/rock.00063.wav,rock,C minor,0,C minor,exact,0.415,3,1
-audio/rock/rock.00064.wav,rock,C major,1,G minor,other,0.266,1,0
-audio/rock/rock.00065.wav,rock,F major,1,B♭ minor,other,0.188,0,0
-audio/rock/rock.00066.wav,rock,G major,1,G major,exact,0.458,3,1
-audio/rock/rock.00067.wav,rock,B minor,1,F♯ minor,fifth,0.268,2,0
-audio/rock/rock.00068.wav,rock,A minor,1,A minor,exact,0.505,3,1
-audio/rock/rock.00069.wav,rock,A minor,1,A minor,exact,0.674,0,1
-audio/rock/rock.00070.wav,rock,A major,1,A minor,parallel,0.458,0,1
-audio/rock/rock.00071.wav,rock,D minor,1,D minor,exact,0.680,3,1
-audio/rock/rock.00072.wav,rock,G major,1,D major,fifth,0.507,3,1
-audio/rock/rock.00073.wav,rock,G minor,0,G minor,exact,0.386,0,0
-audio/rock/rock.00074.wav,rock,G major,1,A minor,other,0.749,3,1
-audio/rock/rock.00075.wav,rock,E minor,1,A minor,fifth,0.542,2,1
-audio/rock/rock.00076.wav,rock,A major,1,A major,exact,0.571,1,1
-audio/rock/rock.00077.wav,rock,G# minor,1,G♯ minor,exact,0.178,1,0
-audio/rock/rock.00078.wav,rock,C major,1,C major,exact,0.392,0,0
-audio/rock/rock.00079.wav,rock,G major,1,G major,exact,0.729,3,1
-audio/rock/rock.00080.wav,rock,D# major,1,E♭ major,exact,0.623,3,1
-audio/rock/rock.00081.wav,rock,C minor,1,A♭ major,other,0.367,1,0
-audio/rock/rock.00082.wav,rock,C major,1,C major,exact,0.622,3,1
-audio/rock/rock.00083.wav,rock,B minor,1,D major,relative,0.427,1,1
-audio/rock/rock.00084.wav,rock,G major,1,G major,exact,0.624,3,1
-audio/rock/rock.00085.wav,rock,F major,1,F major,exact,0.577,0,1
-audio/rock/rock.00086.wav,rock,D major,1,D major,exact,0.453,2,1
-audio/rock/rock.00087.wav,rock,G major,1,G major,exact,0.614,2,1
-audio/rock/rock.00088.wav,rock,D minor,1,D minor,exact,0.451,2,1
-audio/rock/rock.00089.wav,rock,G major,1,G major,exact,0.396,2,0
-audio/rock/rock.00090.wav,rock,F major,1,C major,fifth,0.606,3,1
-audio/rock/rock.00091.wav,rock,A major,0,A major,exact,0.327,2,0
-audio/rock/rock.00092.wav,rock,G# major,1,A♭ major,exact,0.394,2,0
-audio/rock/rock.00093.wav,rock,F# major,1,F♯ major,exact,0.641,3,1
-audio/rock/rock.00094.wav,rock,F# major,1,F♯ minor,parallel,0.707,0,1
-audio/rock/rock.00095.wav,rock,D major,0,D major,exact,0.769,2,1
-audio/rock/rock.00096.wav,rock,A major,1,A major,exact,0.906,3,1
-audio/rock/rock.00097.wav,rock,G major,1,G major,exact,0.350,1,0
-audio/rock/rock.00098.wav,rock,C major,1,C major,exact,0.804,3,1
-audio/rock/rock.00099.wav,rock,E major,1,E major,exact,0.817,3,1
+audio/pop/pop.00032.wav,pop,C# minor,1,C♯ minor,exact,0.699,3,1
+audio/pop/pop.00033.wav,pop,C major,1,C major,exact,0.656,3,1
+audio/pop/pop.00034.wav,pop,A# major,1,B♭ major,exact,0.331,0,0
+audio/pop/pop.00035.wav,pop,(relative major only),,G♯ minor,pair-hit,0.298,0,0
+audio/pop/pop.00036.wav,pop,C major,1,C major,exact,0.546,2,1
+audio/pop/pop.00037.wav,pop,C minor,1,C minor,exact,0.540,3,1
+audio/pop/pop.00038.wav,pop,C# minor,1,A major,other,0.524,3,1
+audio/pop/pop.00039.wav,pop,E major,1,E major,exact,0.800,3,1
+audio/pop/pop.00040.wav,pop,A# major,1,B♭ major,exact,0.643,3,1
+audio/pop/pop.00041.wav,pop,A# major,1,B♭ major,exact,0.714,3,1
+audio/pop/pop.00042.wav,pop,C# minor,1,E major,relative,0.450,2,1
+audio/pop/pop.00043.wav,pop,F# major,1,D♭ major,fifth,0.440,1,1
+audio/pop/pop.00044.wav,pop,D# major,1,C minor,relative,0.377,1,0
+audio/pop/pop.00045.wav,pop,F minor,1,F minor,exact,0.579,3,1
+audio/pop/pop.00046.wav,pop,F minor,1,F minor,exact,0.602,3,1
+audio/pop/pop.00047.wav,pop,G minor,1,G minor,exact,0.740,3,1
+audio/pop/pop.00048.wav,pop,G minor,1,G minor,exact,0.375,0,0
+audio/pop/pop.00049.wav,pop,F# major,1,F♯ major,exact,0.560,2,1
+audio/pop/pop.00050.wav,pop,A major,1,F♯ minor,relative,0.418,1,1
+audio/pop/pop.00051.wav,pop,G minor,1,G minor,exact,0.553,1,1
+audio/pop/pop.00052.wav,pop,D# minor,1,G♯ minor,fifth,0.440,3,1
+audio/pop/pop.00053.wav,pop,B major,1,F minor,other,0.127,0,0
+audio/pop/pop.00054.wav,pop,C minor,1,C minor,exact,0.870,3,1
+audio/pop/pop.00055.wav,pop,G# minor,1,G♯ minor,exact,0.725,3,1
+audio/pop/pop.00056.wav,pop,C# minor,1,G♯ minor,fifth,0.623,0,1
+audio/pop/pop.00057.wav,pop,D# minor,1,G♯ minor,fifth,0.534,3,1
+audio/pop/pop.00058.wav,pop,F# minor,1,F♯ minor,exact,0.770,3,1
+audio/pop/pop.00059.wav,pop,C# minor,1,G♯ minor,fifth,0.626,0,1
+audio/pop/pop.00060.wav,pop,C minor,1,C minor,exact,0.870,3,1
+audio/pop/pop.00061.wav,pop,A minor,1,A minor,exact,0.219,3,0
+audio/pop/pop.00062.wav,pop,G# minor,1,G♯ minor,exact,0.389,1,0
+audio/pop/pop.00063.wav,pop,C minor,1,F minor,fifth,0.327,3,0
+audio/pop/pop.00064.wav,pop,(relative major only),,F minor,pair-miss,0.266,0,0
+audio/pop/pop.00065.wav,pop,F major,1,F major,exact,0.277,2,0
+audio/pop/pop.00066.wav,pop,(relative major only),,A minor,pair-hit,0.628,3,1
+audio/pop/pop.00067.wav,pop,E minor,1,G major,relative,0.529,3,1
+audio/pop/pop.00068.wav,pop,D major,1,B minor,relative,0.467,0,1
+audio/pop/pop.00069.wav,pop,E minor,1,E minor,exact,0.381,0,0
+audio/pop/pop.00070.wav,pop,D minor,1,D minor,exact,0.547,0,1
+audio/pop/pop.00071.wav,pop,E minor,1,G major,relative,0.529,3,1
+audio/pop/pop.00072.wav,pop,F minor,1,F minor,exact,0.420,1,1
+audio/pop/pop.00073.wav,pop,B minor,1,D major,relative,0.691,3,1
+audio/pop/pop.00074.wav,pop,B minor,1,B minor,exact,0.521,2,1
+audio/pop/pop.00075.wav,pop,B minor,1,B minor,exact,0.729,3,1
+audio/pop/pop.00076.wav,pop,F# minor,1,F♯ minor,exact,0.497,3,1
+audio/pop/pop.00077.wav,pop,F major,1,D minor,relative,0.784,3,1
+audio/pop/pop.00078.wav,pop,G# minor,1,G♯ minor,exact,0.726,0,1
+audio/pop/pop.00079.wav,pop,B major,0,E major,fifth,0.199,0,0
+audio/pop/pop.00080.wav,pop,G minor,1,G minor,exact,0.727,3,1
+audio/pop/pop.00081.wav,pop,F major,1,C major,fifth,0.379,3,0
+audio/pop/pop.00082.wav,pop,B minor,1,E minor,fifth,0.306,2,0
+audio/pop/pop.00083.wav,pop,G# major,1,A♭ major,exact,0.354,0,0
+audio/pop/pop.00084.wav,pop,D major,1,A minor,other,0.300,0,0
+audio/pop/pop.00085.wav,pop,G minor,1,G minor,exact,0.475,0,1
+audio/pop/pop.00086.wav,pop,D major,1,D major,exact,0.601,3,1
+audio/pop/pop.00087.wav,pop,G major,1,G major,exact,0.797,3,1
+audio/pop/pop.00088.wav,pop,D major,1,D minor,parallel,0.511,1,1
+audio/pop/pop.00089.wav,pop,D major,1,D major,exact,0.466,3,1
+audio/pop/pop.00090.wav,pop,G major,1,G major,exact,0.797,3,1
+audio/pop/pop.00091.wav,pop,B minor,0,G♯ minor,other,0.298,0,0
+audio/pop/pop.00092.wav,pop,C minor,1,C minor,exact,0.299,0,0
+audio/pop/pop.00093.wav,pop,C minor,1,C minor,exact,0.812,3,1
+audio/pop/pop.00094.wav,pop,D# major,1,A♭ major,fifth,0.394,1,0
+audio/pop/pop.00095.wav,pop,C major,1,C major,exact,0.373,2,0
+audio/pop/pop.00096.wav,pop,A# major,1,B♭ major,exact,0.430,3,1
+audio/pop/pop.00097.wav,pop,D minor,1,D minor,exact,0.534,2,1
+audio/pop/pop.00098.wav,pop,A minor,1,A minor,exact,0.411,1,1
+audio/pop/pop.00099.wav,pop,E major,1,E major,exact,0.756,3,1
+audio/reggae/reggae.00000.wav,reggae,F# minor,1,A major,relative,0.661,3,1
+audio/reggae/reggae.00001.wav,reggae,C# major,1,D♭ major,exact,0.679,3,1
+audio/reggae/reggae.00002.wav,reggae,B minor,1,E minor,fifth,0.475,0,1
+audio/reggae/reggae.00003.wav,reggae,A major,1,A major,exact,0.798,3,1
+audio/reggae/reggae.00004.wav,reggae,A major,1,A major,exact,0.678,2,1
+audio/reggae/reggae.00005.wav,reggae,C minor,1,C minor,exact,0.917,3,1
+audio/reggae/reggae.00006.wav,reggae,A major,1,A major,exact,0.523,3,1
+audio/reggae/reggae.00007.wav,reggae,A# major,1,B♭ major,exact,0.712,3,1
+audio/reggae/reggae.00008.wav,reggae,G minor,1,G minor,exact,0.575,2,1
+audio/reggae/reggae.00009.wav,reggae,G# major,1,A♭ major,exact,0.764,3,1
+audio/reggae/reggae.00010.wav,reggae,G major,1,G major,exact,0.506,3,1
+audio/reggae/reggae.00011.wav,reggae,G major,1,E minor,relative,0.516,0,1
+audio/reggae/reggae.00012.wav,reggae,A minor,1,A minor,exact,0.857,3,1
+audio/reggae/reggae.00013.wav,reggae,B minor,1,B minor,exact,0.638,1,1
+audio/reggae/reggae.00014.wav,reggae,A minor,1,A minor,exact,0.847,3,1
+audio/reggae/reggae.00015.wav,reggae,A# major,1,B♭ major,exact,0.592,3,1
+audio/reggae/reggae.00016.wav,reggae,B minor,1,B minor,exact,0.760,3,1
+audio/reggae/reggae.00017.wav,reggae,F# minor,0,F♯ minor,exact,0.397,0,0
+audio/reggae/reggae.00018.wav,reggae,A minor,1,A minor,exact,0.727,3,1
+audio/reggae/reggae.00019.wav,reggae,A# minor,1,B♭ minor,exact,0.799,3,1
+audio/reggae/reggae.00020.wav,reggae,G major,1,G major,exact,0.478,2,1
+audio/reggae/reggae.00021.wav,reggae,C major,1,G major,fifth,0.425,2,1
+audio/reggae/reggae.00022.wav,reggae,A major,1,A major,exact,0.686,3,1
+audio/reggae/reggae.00023.wav,reggae,D# minor,1,E♭ minor,exact,0.685,3,1
+audio/reggae/reggae.00024.wav,reggae,A# major,1,B♭ major,exact,0.639,3,1
+audio/reggae/reggae.00025.wav,reggae,C major,1,A minor,relative,0.594,2,1
+audio/reggae/reggae.00026.wav,reggae,B minor,1,E minor,fifth,0.492,1,1
+audio/reggae/reggae.00027.wav,reggae,A minor,1,A minor,exact,0.577,3,1
+audio/reggae/reggae.00028.wav,reggae,C# major,1,G♯ minor,other,0.621,1,1
+audio/reggae/reggae.00029.wav,reggae,B minor,1,B minor,exact,0.496,0,1
+audio/reggae/reggae.00030.wav,reggae,C# major,1,G♯ minor,other,0.320,0,0
+audio/reggae/reggae.00031.wav,reggae,C major,1,C major,exact,0.201,0,0
+audio/reggae/reggae.00032.wav,reggae,G minor,1,D minor,fifth,0.928,3,1
+audio/reggae/reggae.00033.wav,reggae,D# major,0,D minor,other,0.191,0,0
+audio/reggae/reggae.00034.wav,reggae,C minor,1,C minor,exact,0.449,3,1
+audio/reggae/reggae.00035.wav,reggae,G minor,1,D minor,fifth,0.595,0,1
+audio/reggae/reggae.00036.wav,reggae,F# minor,1,F♯ minor,exact,0.444,3,1
+audio/reggae/reggae.00037.wav,reggae,D major,1,A minor,other,0.675,3,1
+audio/reggae/reggae.00038.wav,reggae,E major,1,C♯ minor,relative,0.309,0,0
+audio/reggae/reggae.00039.wav,reggae,F# minor,1,C♯ minor,fifth,0.446,1,1
+audio/reggae/reggae.00040.wav,reggae,D major,1,G major,fifth,0.315,2,0
+audio/reggae/reggae.00041.wav,reggae,A# major,1,B♭ minor,parallel,0.699,1,1
+audio/reggae/reggae.00042.wav,reggae,D major,1,D major,exact,0.376,3,0
+audio/reggae/reggae.00043.wav,reggae,C major,1,C major,exact,0.711,3,1
+audio/reggae/reggae.00044.wav,reggae,D# major,0,G minor,other,0.252,2,0
+audio/reggae/reggae.00045.wav,reggae,(relative major only),,B♭ major,pair-hit,0.455,2,1
+audio/reggae/reggae.00046.wav,reggae,B major,1,B major,exact,0.750,3,1
+audio/reggae/reggae.00047.wav,reggae,F major,1,C major,fifth,0.617,3,1
+audio/reggae/reggae.00048.wav,reggae,G minor,1,G minor,exact,0.228,2,0
+audio/reggae/reggae.00049.wav,reggae,G# major,1,A♭ major,exact,0.662,2,1
+audio/reggae/reggae.00050.wav,reggae,B major,1,B major,exact,0.881,3,1
+audio/reggae/reggae.00051.wav,reggae,(relative major only),,C minor,pair-miss,0.154,0,0
+audio/reggae/reggae.00052.wav,reggae,F# minor,1,F♯ minor,exact,0.567,2,1
+audio/reggae/reggae.00053.wav,reggae,D minor,1,E minor,other,0.264,0,0
+audio/reggae/reggae.00054.wav,reggae,A major,1,A major,exact,0.794,3,1
+audio/reggae/reggae.00055.wav,reggae,E minor,1,E minor,exact,0.461,0,1
+audio/reggae/reggae.00056.wav,reggae,C minor,1,C minor,exact,0.914,3,1
+audio/reggae/reggae.00057.wav,reggae,G minor,1,G minor,exact,0.553,2,1
+audio/reggae/reggae.00058.wav,reggae,B minor,1,B minor,exact,0.747,3,1
+audio/reggae/reggae.00059.wav,reggae,A# major,1,B♭ major,exact,0.588,3,1
+audio/reggae/reggae.00060.wav,reggae,G major,1,G major,exact,0.570,3,1
+audio/reggae/reggae.00061.wav,reggae,C# major,1,C♯ minor,parallel,0.605,3,1
+audio/reggae/reggae.00062.wav,reggae,B minor,1,B minor,exact,0.725,0,1
+audio/reggae/reggae.00063.wav,reggae,D minor,1,D minor,exact,0.713,3,1
+audio/reggae/reggae.00064.wav,reggae,A major,1,A major,exact,0.488,3,1
+audio/reggae/reggae.00065.wav,reggae,A# minor,1,B♭ minor,exact,0.769,3,1
+audio/reggae/reggae.00066.wav,reggae,A minor,1,A minor,exact,0.419,1,1
+audio/reggae/reggae.00067.wav,reggae,D minor,1,D minor,exact,0.748,2,1
+audio/reggae/reggae.00068.wav,reggae,G major,1,G major,exact,0.776,3,1
+audio/reggae/reggae.00069.wav,reggae,A# major,1,B♭ minor,parallel,0.724,0,1
+audio/reggae/reggae.00070.wav,reggae,G minor,1,G minor,exact,0.733,3,1
+audio/reggae/reggae.00071.wav,reggae,F major,0,A minor,other,0.282,2,0
+audio/reggae/reggae.00072.wav,reggae,D major,1,D major,exact,0.467,2,1
+audio/reggae/reggae.00073.wav,reggae,F# minor,0,A minor,other,0.296,1,0
+audio/reggae/reggae.00074.wav,reggae,F# minor,0,A minor,other,0.292,1,0
+audio/reggae/reggae.00075.wav,reggae,G major,1,G major,exact,0.301,3,0
+audio/reggae/reggae.00076.wav,reggae,A minor,1,A minor,exact,0.857,3,1
+audio/reggae/reggae.00077.wav,reggae,A minor,1,A minor,exact,0.738,3,1
+audio/reggae/reggae.00078.wav,reggae,G minor,1,G minor,exact,0.585,3,1
+audio/reggae/reggae.00079.wav,reggae,(relative major only),,A minor,pair-hit,0.415,0,1
+audio/reggae/reggae.00080.wav,reggae,B minor,1,B minor,exact,0.604,2,1
+audio/reggae/reggae.00081.wav,reggae,B minor,1,B minor,exact,0.609,2,1
+audio/reggae/reggae.00082.wav,reggae,D minor,0,B minor,other,0.609,2,1
+audio/reggae/reggae.00083.wav,reggae,F major,1,F major,exact,0.532,3,1
+audio/reggae/reggae.00084.wav,reggae,C# major,1,D♭ major,exact,0.402,2,1
+audio/reggae/reggae.00085.wav,reggae,C major,1,C major,exact,0.511,2,1
+audio/reggae/reggae.00086.wav,reggae,A minor,1,D minor,fifth,0.397,3,0
+audio/reggae/reggae.00087.wav,reggae,A minor,1,E minor,fifth,0.417,1,1
+audio/reggae/reggae.00088.wav,reggae,C# major,1,B♭ minor,relative,0.335,0,0
+audio/reggae/reggae.00089.wav,reggae,G# major,1,A♭ major,exact,0.289,3,0
+audio/reggae/reggae.00090.wav,reggae,G major,1,G major,exact,0.641,2,1
+audio/reggae/reggae.00091.wav,reggae,G major,1,G major,exact,0.241,3,0
+audio/reggae/reggae.00092.wav,reggae,G major,1,G major,exact,0.275,3,0
+audio/reggae/reggae.00093.wav,reggae,G major,1,G major,exact,0.731,3,1
+audio/reggae/reggae.00094.wav,reggae,D# major,1,G♯ minor,other,0.360,2,0
+audio/reggae/reggae.00095.wav,reggae,C major,1,C major,exact,0.642,2,1
+audio/reggae/reggae.00096.wav,reggae,C major,1,C major,exact,0.404,1,1
+audio/reggae/reggae.00097.wav,reggae,F major,1,F major,exact,0.682,2,1
+audio/reggae/reggae.00098.wav,reggae,C minor,1,C minor,exact,0.739,3,1
+audio/reggae/reggae.00099.wav,reggae,F major,1,F major,exact,0.472,2,1
+audio/rock/rock.00000.wav,rock,D minor,0,D minor,exact,0.531,0,1
+audio/rock/rock.00001.wav,rock,A minor,1,A minor,exact,0.558,1,1
+audio/rock/rock.00002.wav,rock,D minor,1,D minor,exact,0.715,0,1
+audio/rock/rock.00003.wav,rock,A minor,1,A minor,exact,0.696,3,1
+audio/rock/rock.00004.wav,rock,A minor,1,A minor,exact,0.641,1,1
+audio/rock/rock.00005.wav,rock,A minor,1,A minor,exact,0.381,3,0
+audio/rock/rock.00006.wav,rock,D# minor,1,E♭ minor,exact,0.591,1,1
+audio/rock/rock.00007.wav,rock,D minor,1,D minor,exact,0.701,2,1
+audio/rock/rock.00008.wav,rock,A minor,1,A minor,exact,0.370,0,0
+audio/rock/rock.00009.wav,rock,C minor,0,F major,other,0.264,0,0
+audio/rock/rock.00010.wav,rock,D major,1,D major,exact,0.487,3,1
+audio/rock/rock.00011.wav,rock,G# major,1,A♭ major,exact,0.705,2,1
+audio/rock/rock.00012.wav,rock,F# minor,1,F♯ minor,exact,0.720,2,1
+audio/rock/rock.00013.wav,rock,A# major,1,B♭ major,exact,0.587,3,1
+audio/rock/rock.00014.wav,rock,E minor,1,B minor,fifth,0.260,1,0
+audio/rock/rock.00015.wav,rock,G minor,1,G minor,exact,0.466,1,1
+audio/rock/rock.00016.wav,rock,A minor,1,A minor,exact,0.362,0,0
+audio/rock/rock.00017.wav,rock,D major,1,D major,exact,0.840,3,1
+audio/rock/rock.00018.wav,rock,E minor,1,E minor,exact,0.482,1,1
+audio/rock/rock.00019.wav,rock,E major,1,E major,exact,0.674,3,1
+audio/rock/rock.00020.wav,rock,D# major,1,E♭ major,exact,0.666,3,1
+audio/rock/rock.00021.wav,rock,C# major,1,D♭ major,exact,0.498,3,1
+audio/rock/rock.00022.wav,rock,D# major,0,E♭ minor,parallel,0.330,2,0
+audio/rock/rock.00023.wav,rock,D# major,1,E♭ major,exact,0.755,3,1
+audio/rock/rock.00024.wav,rock,D major,1,D major,exact,0.721,3,1
+audio/rock/rock.00025.wav,rock,A minor,1,A minor,exact,0.325,0,0
+audio/rock/rock.00026.wav,rock,F major,1,G minor,other,0.553,0,1
+audio/rock/rock.00027.wav,rock,D# minor,1,E♭ minor,exact,0.423,2,1
+audio/rock/rock.00028.wav,rock,A# minor,1,B♭ minor,exact,0.411,1,1
+audio/rock/rock.00029.wav,rock,(relative major only),,G major,pair-miss,0.401,3,1
+audio/rock/rock.00030.wav,rock,E major,0,G♯ minor,other,0.359,1,0
+audio/rock/rock.00031.wav,rock,G major,1,C minor,other,0.340,2,0
+audio/rock/rock.00032.wav,rock,A minor,1,C major,relative,0.302,1,0
+audio/rock/rock.00033.wav,rock,C# minor,1,F♯ minor,fifth,0.444,1,1
+audio/rock/rock.00034.wav,rock,C major,1,C major,exact,0.354,2,0
+audio/rock/rock.00035.wav,rock,E major,1,E major,exact,0.293,3,0
+audio/rock/rock.00036.wav,rock,F major,1,D minor,relative,0.605,2,1
+audio/rock/rock.00037.wav,rock,C major,1,C major,exact,0.642,3,1
+audio/rock/rock.00038.wav,rock,F# major,1,F♯ minor,parallel,0.294,2,0
+audio/rock/rock.00039.wav,rock,A major,0,A minor,parallel,0.686,3,1
+audio/rock/rock.00040.wav,rock,C major,1,G major,fifth,0.136,2,0
+audio/rock/rock.00041.wav,rock,C major,1,A minor,relative,0.566,1,1
+audio/rock/rock.00042.wav,rock,C major,1,A minor,relative,0.642,3,1
+audio/rock/rock.00043.wav,rock,A minor,0,D minor,fifth,0.303,0,0
+audio/rock/rock.00044.wav,rock,C major,1,C major,exact,0.691,3,1
+audio/rock/rock.00045.wav,rock,A major,0,A minor,parallel,0.695,2,1
+audio/rock/rock.00046.wav,rock,(relative major only),,A minor,pair-hit,0.395,0,0
+audio/rock/rock.00047.wav,rock,G minor,1,G minor,exact,0.481,2,1
+audio/rock/rock.00048.wav,rock,A major,1,A minor,parallel,0.674,2,1
+audio/rock/rock.00049.wav,rock,F# minor,1,F♯ minor,exact,0.535,1,1
+audio/rock/rock.00050.wav,rock,C# major,1,D♭ major,exact,0.657,3,1
+audio/rock/rock.00051.wav,rock,C# major,1,G♯ minor,other,0.265,0,0
+audio/rock/rock.00052.wav,rock,G# minor,1,G♯ minor,exact,0.903,3,1
+audio/rock/rock.00053.wav,rock,C major,1,C minor,parallel,0.449,0,1
+audio/rock/rock.00054.wav,rock,C minor,1,C minor,exact,0.753,0,1
+audio/rock/rock.00055.wav,rock,A minor,1,A minor,exact,0.427,0,1
+audio/rock/rock.00056.wav,rock,A major,1,E minor,other,0.550,1,1
+audio/rock/rock.00057.wav,rock,D minor,0,D minor,exact,0.471,3,1
+audio/rock/rock.00058.wav,rock,C minor,1,C minor,exact,0.864,3,1
+audio/rock/rock.00059.wav,rock,B minor,1,G major,other,0.614,2,1
+audio/rock/rock.00060.wav,rock,A minor,1,A minor,exact,0.523,2,1
+audio/rock/rock.00061.wav,rock,A minor,0,A minor,exact,0.534,2,1
+audio/rock/rock.00062.wav,rock,C# minor,1,C♯ minor,exact,0.868,3,1
+audio/rock/rock.00063.wav,rock,C minor,0,C minor,exact,0.654,3,1
+audio/rock/rock.00064.wav,rock,C major,1,D minor,other,0.389,0,0
+audio/rock/rock.00065.wav,rock,F major,1,B♭ minor,other,0.321,0,0
+audio/rock/rock.00066.wav,rock,G major,1,G major,exact,0.509,3,1
+audio/rock/rock.00067.wav,rock,B minor,1,B minor,exact,0.352,0,0
+audio/rock/rock.00068.wav,rock,A minor,1,A minor,exact,0.835,3,1
+audio/rock/rock.00069.wav,rock,A minor,1,A minor,exact,0.516,0,1
+audio/rock/rock.00070.wav,rock,A major,1,A major,exact,0.449,2,1
+audio/rock/rock.00071.wav,rock,D minor,1,D minor,exact,0.854,3,1
+audio/rock/rock.00072.wav,rock,G major,1,D major,fifth,0.554,3,1
+audio/rock/rock.00073.wav,rock,G minor,0,G minor,exact,0.404,0,1
+audio/rock/rock.00074.wav,rock,G major,1,A minor,other,0.859,3,1
+audio/rock/rock.00075.wav,rock,E minor,1,A minor,fifth,0.692,2,1
+audio/rock/rock.00076.wav,rock,A major,1,A major,exact,0.481,1,1
+audio/rock/rock.00077.wav,rock,G# minor,1,G♯ minor,exact,0.315,1,0
+audio/rock/rock.00078.wav,rock,C major,1,C major,exact,0.285,0,0
+audio/rock/rock.00079.wav,rock,G major,1,G major,exact,0.621,3,1
+audio/rock/rock.00080.wav,rock,D# major,1,E♭ major,exact,0.656,3,1
+audio/rock/rock.00081.wav,rock,C minor,1,E♭ major,relative,0.303,2,0
+audio/rock/rock.00082.wav,rock,C major,1,C major,exact,0.637,3,1
+audio/rock/rock.00083.wav,rock,B minor,1,B minor,exact,0.357,0,0
+audio/rock/rock.00084.wav,rock,G major,1,G major,exact,0.686,3,1
+audio/rock/rock.00085.wav,rock,F major,1,F major,exact,0.514,0,1
+audio/rock/rock.00086.wav,rock,D major,1,D major,exact,0.366,2,0
+audio/rock/rock.00087.wav,rock,G major,1,G major,exact,0.414,2,1
+audio/rock/rock.00088.wav,rock,D minor,1,D minor,exact,0.562,2,1
+audio/rock/rock.00089.wav,rock,G major,1,G major,exact,0.383,2,0
+audio/rock/rock.00090.wav,rock,F major,1,C major,fifth,0.481,3,1
+audio/rock/rock.00091.wav,rock,A major,0,A major,exact,0.319,2,0
+audio/rock/rock.00092.wav,rock,G# major,1,A♭ major,exact,0.435,2,1
+audio/rock/rock.00093.wav,rock,F# major,1,F♯ major,exact,0.603,3,1
+audio/rock/rock.00094.wav,rock,F# major,1,F♯ minor,parallel,0.398,0,0
+audio/rock/rock.00095.wav,rock,D major,0,D major,exact,0.797,2,1
+audio/rock/rock.00096.wav,rock,A major,1,A major,exact,0.893,3,1
+audio/rock/rock.00097.wav,rock,G major,1,E minor,relative,0.520,1,1
+audio/rock/rock.00098.wav,rock,C major,1,C major,exact,0.771,3,1
+audio/rock/rock.00099.wav,rock,E major,1,E major,exact,0.669,3,1

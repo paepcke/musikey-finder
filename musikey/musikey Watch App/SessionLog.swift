@@ -4,7 +4,7 @@ import Foundation
 ///
 /// - Prints one line per estimate to the Xcode console.
 /// - Writes the same data to a tab-separated file in the app's Documents folder
-///   (time, top-3 keys, how the profile sets voted, and the 12-bin histogram) for offline analysis.
+///   (time, top-3 keys, how the profile sets voted, and the three 12-bin histograms: app h_, harmonic hh_, peak hp_) for offline analysis.
 /// - Tracks how long each key stayed on top and how often the estimate was confident,
 ///   so wavering can be summarized at the end.
 ///
@@ -37,6 +37,8 @@ final class SessionLog {
         let columns = ["t_sec", "best", "r_best", "second", "r_second", "third", "r_third", "agree", "confident"]
             + KeyDetector.profileSets.map { "vote_" + $0.name }
             + Self.pitchClassLabels.map { "h_" + $0 }
+            + Self.pitchClassLabels.map { "hh_" + $0 }
+            + Self.pitchClassLabels.map { "hp_" + $0 }
         if FileManager.default.createFile(atPath: url.path, contents: Data((columns.joined(separator: "\t") + "\n").utf8)),
            let handle = try? FileHandle(forWritingTo: url) {
             _ = try? handle.seekToEnd()
@@ -59,6 +61,10 @@ final class SessionLog {
         cols.append(estimate.isConfident ? "yes" : "no")
         cols.append(contentsOf: estimate.votes.map { $0.best.name })
         cols.append(contentsOf: hist.map { String(format: "%.4f", $0) })
+        for extra in [estimate.features.harmonic, estimate.features.peak] {
+            let sum = extra.reduce(0, +)
+            cols.append(contentsOf: extra.map { String(format: "%.4f", sum > 0 ? $0 / sum : 0) })
+        }
         write(cols.joined(separator: "\t") + "\n")
 
         let t = String(format: "%5.1f", seconds)

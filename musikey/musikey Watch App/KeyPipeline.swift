@@ -62,7 +62,7 @@ nonisolated final class KeyPipeline: @unchecked Sendable {
         samplesAtLastReport = samplesSeen
 
         let estimate = analyzer.frameCount >= 3
-            ? KeyDetector.estimate(histogram: analyzer.histogram)
+            ? KeyDetector.estimate(features: analyzer.features)
             : nil
         onUpdate(estimate, Double(samplesSeen) / analyzer.sampleRate)
     }

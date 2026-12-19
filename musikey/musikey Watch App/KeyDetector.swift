@@ -40,8 +40,10 @@ nonisolated struct KeyEstimate: Sendable {
     let ranked: [KeyCandidate]
     /// Each symbolic profile set's own winner (by Pearson correlation); informational.
     let votes: [ProfileVote]
-    /// The 12-bin pitch-class histogram this estimate was computed from (not normalized).
+    /// The 12-bin app histogram this estimate's votes were computed from (not normalized).
     let histogram: [Double]
+    /// All three histograms the learned model read.
+    let features: ChromaFeatures
 
     var best: KeyCandidate { ranked[0] }
     var runnerUp: KeyCandidate { ranked[1] }
@@ -53,34 +55,43 @@ nonisolated struct KeyEstimate: Sendable {
     var isConfident: Bool { best.score >= KeyDetector.minProbability }
 }
 
-/// Matches a 12-bin pitch-class histogram against several published key-profile sets and takes
-/// the consensus (highest mean correlation). One profile set alone can be misled: the
+/// Finds the key from pitch-class histograms with a learned model, and also lists what several published
+/// key-profile sets would say (their "votes", shown for information). One profile set alone can be misled: the
 /// Krumhansl-Kessler profile weights the fifth heavily and reads some pieces a fifth too high.
 nonisolated enum KeyDetector {
-    /// Probability above which the winning key counts as confident (cross-validated on GTZAN dev: about 73% of
-    /// such reports name the exact key, versus about 40% below it).
+    /// Probability above which the winning key counts as confident. Out-of-fold on 5149 GTZAN and FMAK tracks: 76% of
+    /// answers reach it, and 62% of those name the exact key (31% of the rest do).
     static let minProbability = 0.4
 
-    /// Learned key model: softmax regression on pitch-class histograms of GTZAN recordings (tools/learn_profiles.py,
-    /// trained on the dev and validation splits, 2026-12-16). One weight vector per mode, tonic-aligned:
-    ///   logit(key) = w[mode] . (12 * rotate(h / sum(h), by tonic) - 1) + bias[mode],  probability = softmax over 24 keys.
-    static let learnedMajor: [Double] = [2.445838, -1.436349, 0.414951, -0.835345, 1.278593, -0.109106, -1.544688, 2.049036, -0.812698, 0.467317, -2.049305, 0.131755]
-    static let learnedMinor: [Double] = [2.259801, -0.814771, -0.593309, 1.218888, -0.572937, -0.060725, -0.556533, 1.816734, -0.938750, -1.151452, -0.056077, -0.550868]
-    static let learnedBiasMajor = -0.608394
-    static let learnedBiasMinor = 0.608394
-
-    /// Probability of each of the 24 keys (ids 0...11 major, 12...23 minor); nil for an empty histogram.
-    static func probabilities(histogram: [Double]) -> [Double]? {
-        let total = histogram.reduce(0, +)
-        guard histogram.count == 12, total > 0 else { return nil }
-        let x = histogram.map { $0 / total * 12 - 1 }
+    /// The learned key model (tools/final_mlp.py, weights in LearnedModel.swift): a tonic-tied softmax over the 24 keys whose
+    /// score is a linear term plus 16 tanh hidden units, reading the app, harmonic and peak histograms (36 numbers per key).
+    ///
+    /// Probability of each of the 24 keys (ids 0...11 major, 12...23 minor); nil unless all three histograms have energy.
+    static func probabilities(features: ChromaFeatures) -> [Double]? {
+        var x: [[Double]] = []
+        for histogram in [features.app, features.harmonic, features.peak] {
+            let total = histogram.reduce(0, +)
+            guard histogram.count == 12, total > 0 else { return nil }
+            x.append(histogram.map { $0 / total * 12 - 1 })
+        }
+        let inputs = LearnedModel.inputs, hidden = LearnedModel.hidden
+        var a = [Double](repeating: 0, count: inputs)
         var logits = [Double](repeating: 0, count: 24)
         for id in 0..<24 {
             let tonic = id % 12
-            let w = id < 12 ? learnedMajor : learnedMinor
-            var sum = id < 12 ? learnedBiasMajor : learnedBiasMinor
-            for f in 0..<12 { sum += w[f] * x[(f + tonic) % 12] }
-            logits[id] = sum
+            let mode = id < 12 ? 0 : 1
+            for channel in 0..<3 {
+                for f in 0..<12 { a[channel * 12 + f] = x[channel][(f + tonic) % 12] }
+            }
+            var logit = LearnedModel.b[mode]
+            for i in 0..<inputs { logit += LearnedModel.w[mode * inputs + i] * a[i] }
+            for j in 0..<hidden {
+                let row = (mode * hidden + j) * inputs
+                var z = LearnedModel.c[mode * hidden + j]
+                for i in 0..<inputs { z += LearnedModel.u[row + i] * a[i] }
+                logit += LearnedModel.v[mode * hidden + j] * tanh(z)
+            }
+            logits[id] = logit
         }
         let top = logits.max()!
         let exps = logits.map { exp($0 - top) }
@@ -121,8 +132,10 @@ nonisolated enum KeyDetector {
     static let majorNames = ["C", "D♭", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"]
     static let minorNames = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "G♯", "A", "B♭", "B"]
 
-    static func estimate(histogram: [Double],
+    /// The estimate the app reports: the learned model's probabilities decide; the profile sets only vote (informational).
+    static func estimate(features: ChromaFeatures,
                          profileSets: [ProfileSet] = KeyDetector.profileSets) -> KeyEstimate? {
+        let histogram = features.app
         guard histogram.count == 12, !profileSets.isEmpty else { return nil }
 
         var votes: [ProfileVote] = []
@@ -141,11 +154,17 @@ nonisolated enum KeyDetector {
                                      best: candidate(id: bestId, score: scores[bestId])))
         }
 
-        guard let probs = probabilities(histogram: histogram) else { return nil }
+        guard let probs = probabilities(features: features) else { return nil }
         let ranked = (0..<24)
             .map { candidate(id: $0, score: probs[$0]) }
             .sorted { $0.score > $1.score }
-        return KeyEstimate(ranked: ranked, votes: votes, histogram: histogram)
+        return KeyEstimate(ranked: ranked, votes: votes, histogram: histogram, features: features)
+    }
+
+    /// For recorded sessions that only logged the app histogram (and tests): that one histogram stands in for all three.
+    static func estimate(histogram: [Double],
+                         profileSets: [ProfileSet] = KeyDetector.profileSets) -> KeyEstimate? {
+        estimate(features: ChromaFeatures(app: histogram, harmonic: histogram, peak: histogram), profileSets: profileSets)
     }
 
     private static func candidate(id: Int, score: Double) -> KeyCandidate {

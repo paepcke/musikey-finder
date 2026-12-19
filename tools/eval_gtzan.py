@@ -69,10 +69,10 @@ def run_one(args):
     x, sr = load_wav(GTZAN / row["wav"], offset, seconds)
     m.SR = float(sr)
     m.FRAME = 16384 if sr >= 32000 else 8192     # same rule as ChromaAnalyzer
-    hist, frames = m.histogram(x)
+    sums, frames = m.histogram3(x)
     if frames < 3:
         return row, None
-    e = m.estimate_app(hist)
+    e = m.estimate_app(sums[0], tuple(sums))
     r, tonic, mode, name = e["ranked"][0]
     return row, {"found": (tonic, mode), "name": name, "r": r, "agree": e["agreement"],
                  "confident": e["confident"], "frames": frames,

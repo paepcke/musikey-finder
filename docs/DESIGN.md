@@ -235,3 +235,23 @@ At the same threshold p >= 0.4 the new model is both more confident and more acc
 coverage and 62.3% exact, against 69.3% and 57.3% for the shipped model), so the threshold stays 0.4. The gain on test is
 larger than the cross-validation estimate (+0.022); the earlier linear retrain on FMAK had gained only +0.006 on the same FMAK
 test split, so the improvement comes from the front ends plus the hidden layer, not from more data.
+
+### Port of the hidden-layer model to the watch app (2026-12-19)
+
+What changed in the app: `ChromaAnalyzer` now accumulates three histograms per frame (app, harmonic credit, peak picking;
+`ChromaFeatures`); `KeyDetector.probabilities(features:)` evaluates the 16-unit hidden-layer model (weights in the generated
+`LearnedModel.swift`, written by `tools/export_swift_model.py` from `tools/data/model_mlp.npz`); `minProbability` stays 0.4. The
+symbolic profile sets still only vote. Session logs gain columns `hh_*` (harmonic) and `hp_*` (peak) after the `h_*` columns, so
+logged sessions can be re-scored with the real model; old logs (app histogram only) are scored with that histogram standing in for
+all three (`tools/evaluate_logs.py`, `KeyDetector.estimate(histogram:)`).
+
+Python side: `tools/musikey_ref.py` has `histogram3` and `mlp_probabilities`; `eval_gtzan.py`, `eval_fmak.py`,
+`check_key_pipeline.py`, `evaluate_logs.py` and `gtzan_live.py` use them. `histogram3` reproduces the cached features of
+`tools/extract_features.py` to 2e-14 and `mlp_probabilities` reproduces the cross-validation code to 2e-16.
+The old logged sessions score as before: Faure D-flat major (exact), Wayfaring Stranger A minor (exact), Sixteen Tons B minor
+(exact, but unsure, p 0.16-0.20).
+
+Parity check Swift == Python (needs a Mac): `swift run -c release --package-path tools/swift_eval gtzan-eval -- --out tools/data/gtzan_swift.csv`
+then `tools/compare_eval.py tools/data/gtzan_eval.csv tools/data/gtzan_swift.csv`; for FMAK add `--root test_music/fmak --stride 10`
+and compare with `tools/data/fmak_eval_mlp.csv`. The unit test `learnedModelMatchesPythonReference` pins the Swift hidden layer to
+the Python probabilities on a fixed input.

@@ -1,11 +1,11 @@
 import Foundation
 
 // Runs the watch app's real ChromaAnalyzer and KeyDetector over the GTZAN clips (no speaker, no microphone).
-// ChromaAnalyzer.swift and KeyDetector.swift in this folder are symlinks to the watch app's own files.
+// ChromaAnalyzer.swift, KeyDetector.swift and LearnedModel.swift in this folder are symlinks to the watch app's own files.
 //
 // From the project root:
 //   swift run -c release --package-path tools/swift_eval gtzan-eval -- --out tools/data/gtzan_swift.csv
-// Options: --root test_music/gtzan  --genre country  --offset 0  --seconds 20  --limit 50  --out FILE
+// Options: --root test_music/gtzan  --genre country  --offset 0  --seconds 20  --limit 50  --stride 10 (every 10th row)  --out FILE
 // Then compare with the Python port:
 //   tools/eval_gtzan.py --out tools/data/gtzan_eval.csv
 //   tools/compare_eval.py tools/data/gtzan_eval.csv tools/data/gtzan_swift.csv
@@ -62,6 +62,7 @@ var genreFilter: String?
 var offset = 0.0
 var seconds = 20.0
 var limit = 0
+var stride = 1
 var outPath: String?
 
 var args = Array(CommandLine.arguments.dropFirst())
@@ -77,6 +78,7 @@ while !args.isEmpty {
     case "--offset": offset = Double(value()) ?? 0
     case "--seconds": seconds = Double(value()) ?? 20
     case "--limit": limit = Int(value()) ?? 0
+    case "--stride": stride = max(1, Int(value()) ?? 1)
     case "--out": outPath = value()
     case "--": continue
     default: fatalError("unknown option \(flag)")
@@ -94,6 +96,7 @@ guard let iWav = header.firstIndex(of: "wav"), let iGenre = header.firstIndex(of
 }
 var rows = manifestLines.map { $0.split(separator: ",", omittingEmptySubsequences: false).map(String.init) }
 if let genreFilter { rows = rows.filter { $0[iGenre] == genreFilter } }
+if stride > 1 { rows = rows.enumerated().filter { $0.offset % stride == 0 }.map { $0.element } }
 if limit > 0 { rows = Array(rows.prefix(limit)) }
 
 var output = ["wav,genre,found,r,votes,confident,frames"]
@@ -109,7 +112,7 @@ for (n, row) in rows.enumerated() {
         analyzer.process(Array(all[i..<j]))
         i = j
     }
-    guard analyzer.frameCount >= 3, let est = KeyDetector.estimate(histogram: analyzer.histogram) else {
+    guard analyzer.frameCount >= 3, let est = KeyDetector.estimate(features: analyzer.features) else {
         skipped += 1
         continue
     }

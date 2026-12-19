@@ -60,6 +60,20 @@ def read_log(path):
     return [(float(r["t_sec"]), np.array([float(r["h_" + c]) for c in PC_LABELS])) for r in rows]
 
 
+def read_log3(path):
+    """Per report: (app, harmonic, peak) histograms; logs from before 2026-12-19 only have the app histogram, which then stands in."""
+    with open(path, newline="", encoding="utf-8") as f:
+        rows = [r for r in csv.DictReader(f, delimiter="\t") if not r["t_sec"].startswith("#")]
+    out = []
+    for r in rows:
+        app = np.array([float(r["h_" + c]) for c in PC_LABELS])
+        if "hh_C" in r:
+            out.append((app, np.array([float(r["hh_" + c]) for c in PC_LABELS]), np.array([float(r["hp_" + c]) for c in PC_LABELS])))
+        else:
+            out.append((app, app, app))
+    return out
+
+
 def describe(e):
     top = e["ranked"][0]
     votes = " ".join(f"{n[:2]}={v[1]}" for n, v in e["per_set"].items())
@@ -83,7 +97,8 @@ def main():
             print(f"-- no log yet: {s['title']} (reference {s['reference_key']}, {status})")
             continue
         series = read_log(DATA / s["log_file"])
-        e = m.estimate_app(series[-1][1])
+        series3 = read_log3(DATA / s["log_file"])
+        e = m.estimate_app(series[-1][1], series3[-1])
         top = e["ranked"][0]
         found = (top[1], top[2])
         rel = relation(found, ref) if ref else "n/a"
@@ -93,7 +108,7 @@ def main():
         print(f"  match:     {rel}")
         if ref:
             ranks = [(r[1], r[2]) for r in e["ranked"]]
-            hits = [(t, m.estimate_app(h)) for t, h in series]
+            hits = [(t, m.estimate_app(h, h3)) for (t, h), h3 in zip(series, series3)]
             right = [x for _, x in hits if (x["ranked"][0][1], x["ranked"][0][2]) == ref]
             sure = [x for _, x in hits if x["confident"]]
             sure_right = [x for x in sure if (x["ranked"][0][1], x["ranked"][0][2]) == ref]
@@ -101,9 +116,9 @@ def main():
                   f"consensus equalled the reference in {len(right)}/{len(hits)} estimates; "
                   f"confident and right in {len(sure_right)}/{len(sure)} confident estimates")
         if args.timeline:
-            for t, h in series:
+            for (t, h), h3 in zip(series, series3):
                 if t % 2 == 0:
-                    print(f"    t={t:4.0f}  {describe(m.estimate_app(h))}")
+                    print(f"    t={t:4.0f}  {describe(m.estimate_app(h, h3))}")
         if status == "user-stated" and ref:
             scored += 1
             total += WEIGHTS[rel]

@@ -12,7 +12,10 @@ import sys
 
 def load(path):
     with open(path, newline="", encoding="utf-8") as f:
-        return {r["wav"]: r for r in csv.DictReader(f)}
+        rows = {r["wav"]: r for r in csv.DictReader(f)}
+    for r in rows.values():                     # eval_fmak.py writes p where the others write r
+        r.setdefault("r", r.get("p", "0"))
+    return rows
 
 
 def main():

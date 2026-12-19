@@ -77,6 +77,56 @@ def histogram(x, tuning_cents=0.0):
     return hist, frames
 
 
+HARMONIC_MAX_HZ = 2400.0
+HARMONIC_WEIGHTS = (1.0, 0.5, 1.0 / 3.0)       # energy at f also votes for the pitch class of f/2 and f/3
+
+
+def histogram3(x, tuning_cents=0.0):
+    """The three front ends of the production model, accumulated like ChromaAnalyzer.process:
+    (app, harmonic, peak) sums of per-frame sum-to-1 chroma vectors, and the frame count.
+
+      app       FFT bins 100-800 Hz, |X|^1.5, nearest semitone (the histogram() front end)
+      harmonic  bins up to 2400 Hz; a bin at f credits the pitch class of f/k (k = 1, 2, 3) with weight 1, .5, 1/3,
+                where f/k must lie in 100-800 Hz
+      peak      the app front end restricted to local spectral maxima
+    """
+    hop = FRAME // 2
+    window = 0.5 - 0.5 * np.cos(2 * np.pi * np.arange(FRAME) / FRAME)
+    k = np.arange(1, FRAME // 2)
+    freq = k * SR / FRAME
+
+    def pcs(f):
+        return np.mod(np.rint(69 + 12 * np.log2(f / 440) - tuning_cents / 100).astype(int), 12)
+
+    band = (freq >= MIN_HZ) & (freq <= MAX_HZ)
+    bins, pc = k[band], pcs(freq[band])
+    hb, hp, hw = [], [], []
+    for kh, w in enumerate(HARMONIC_WEIGHTS, start=1):
+        f0 = freq / kh
+        sel = (f0 >= MIN_HZ) & (f0 <= MAX_HZ) & (freq <= HARMONIC_MAX_HZ)
+        hb.append(k[sel]); hp.append(pcs(f0[sel])); hw.append(np.full(sel.sum(), w))
+    hb, hp, hw = np.concatenate(hb), np.concatenate(hp), np.concatenate(hw)
+
+    sums, frames = np.zeros((3, 12)), 0
+    for start in range(0, len(x) - FRAME + 1, hop):
+        frame = x[start:start + FRAME]
+        if np.sqrt(np.mean(frame ** 2)) < MIN_RMS:
+            continue
+        mag = np.abs(np.fft.rfft(frame * window))[1:FRAME // 2]          # mag[i] is bin k = i + 1
+        p = mag ** EXPONENT
+        app = np.bincount(pc, weights=p[bins - 1], minlength=12)
+        har = np.bincount(hp, weights=p[hb - 1] * hw, minlength=12)
+        m_in, left, right = mag[bins - 1], mag[bins - 2], mag[bins]
+        peak = np.bincount(pc, weights=np.where((m_in > left) & (m_in >= right), m_in ** EXPONENT, 0.0), minlength=12)
+        if app.sum() <= 0:
+            continue
+        for i, c in enumerate((app, har, peak)):
+            if c.sum() > 0:
+                sums[i] += c / c.sum()
+        frames += 1
+    return sums, frames
+
+
 def _scores(hist, major, minor):
     """Pearson r of the histogram against all 24 rotated profiles: {(tonic, mode): r}."""
     out = {}
@@ -130,13 +180,36 @@ def learned_probabilities(hist):
     return p / p.sum()
 
 
-def estimate_app(hist, profiles=PROFILES):
-    """What the watch app reports: learned-model probabilities decide; the symbolic profile sets only vote.
+# --- production model (tools/final_mlp.py; weights in tools/data/model_mlp.npz, exported to Swift by tools/export_swift_model.py) ---
+# Input: the three front-end histograms, each normalized to sum 1 and centred (12 h - 1), rotated so the candidate tonic is
+# first, concatenated (36 numbers a). Per mode m: logit = b[m] + w[m].a + v[m] . tanh(U[m] a + c[m]); softmax over 24 keys.
+import os as _os
+_MLP = np.load(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "data", "model_mlp.npz"))
+MLP_W, MLP_B, MLP_U, MLP_C, MLP_V = (_MLP[k] for k in ("w", "b", "U", "c", "v"))
 
+
+def mlp_probabilities(hists):
+    """hists: three 12-bin histograms (app, harmonic, peak), any scale. Returns 24 probabilities (0-11 major, 12-23 minor)."""
+    xs = [np.asarray(h, dtype=float) / np.sum(h) * 12 - 1 for h in hists]
+    logit = np.zeros(24)
+    for t in range(12):
+        a = np.concatenate([np.roll(x, -t) for x in xs])
+        for mode in (0, 1):
+            logit[t + 12 * mode] = (MLP_B[mode] + MLP_W[mode] @ a
+                                    + MLP_V[mode] @ np.tanh(MLP_U[mode] @ a + MLP_C[mode]))
+    p = np.exp(logit - logit.max())
+    return p / p.sum()
+
+
+def estimate_app(hist, hist3=None, profiles=PROFILES):
+    """What the watch app reports: the model's probabilities decide; the symbolic profile sets only vote.
+
+    hist: the 12-bin app histogram (used for the votes). hist3: (app, harmonic, peak) histograms from histogram3();
+    without it the app histogram stands in for all three (old logged sessions only have that one).
     Same return shape as estimate(); ranked scores are probabilities.
     """
     vote = estimate(hist, profiles)
-    p = learned_probabilities(hist)
+    p = mlp_probabilities(hist3 if hist3 is not None else (hist, hist, hist))
     keys = [(t, "major") for t in range(12)] + [(t, "minor") for t in range(12)]
     ranked = sorted(((float(p[i]), k[0], k[1], key_name(*k)) for i, k in enumerate(keys)), reverse=True)
     best = (ranked[0][1], ranked[0][2])

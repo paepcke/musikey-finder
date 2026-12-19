@@ -26,8 +26,8 @@ CASES = [  # (label, progression, transpose, expected tonic, expected mode)
 def main():
     failures = 0
     for label, prog, transpose, tonic, mode in CASES:
-        hist, frames = m.histogram(m.synthesize(prog, transpose=transpose))
-        e = m.estimate_app(hist)
+        sums, frames = m.histogram3(m.synthesize(prog, transpose=transpose))
+        e = m.estimate_app(sums[0], tuple(sums))
         best, runner = e["ranked"][0], e["ranked"][1]
         ok = (best[1], best[2]) == (tonic, mode)
         failures += not ok
