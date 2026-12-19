@@ -158,6 +158,47 @@ makes), then re-check `devicectl list devices`; the Developer Mode toggle should
 the `musikey Watch App` scheme. Logs come back through Device Hub or Xcode > installed apps > Download Container
 (the app writes `musikey-*.tsv` into its Documents folder); copy them to `tools/data/` and add rows to `sessions.csv`.
 
+#### How the watch finally connected to Xcode (found 2026-12-18)
+
+Re-pairing the watch with the iPhone did not make the watch visible (the iPhone's "Finish Setting Up" banner stayed, its sheet
+opened blank). What worked was pairing the watch with the Mac directly from Device Hub:
+
+1. In Xcode: Product > Destination > Manage Devices... This opens the Device Hub.
+2. Above the device list, to the right of the usual window controls, click the "+" sign.
+3. Choose "Pair nearby device...". Device Hub opens a ready-to-pair window.
+4. On the watch, Settings > Privacy & Security > Developer Mode now becomes available.
+5. Turn Developer Mode on and let the watch reboot.
+6. On the Mac that runs Xcode, turn Wi-Fi on.
+7. After the reboot, on the watch go to Settings > Privacy & Security > Developer Mode again and scroll all the way down to
+   "Pair with <name of the Mac running Xcode>". Tap it; the Mac shows a pairing security code to enter.
+
+(Tried first without effect: unpairing and re-pairing the watch with the iPhone, removing the old watch, restarting all devices.
+The iPhone's "Finish Setting Up" banner was not what blocked this; whether it still shows afterwards was not checked.)
+
+Still to do after pairing: build and run the `musikey Watch App` scheme with the physical watch as destination, then copy the
+session logs back (Device Hub or Xcode > installed apps > Download Container; the app writes `musikey-*.tsv` into Documents).
+
+#### First runs on the real watch (2026-12-18)
+
+The app installed on the Apple Watch SE 3 (after Clean Build Folder cleared a stale provisioning-profile error) and listens through the
+watch's own microphone. Logs come back with
+`xcrun devicectl device copy from --device <watch UDID> --domain-type appDataContainer --domain-identifier com.dresl.musikey.watchkitapp --source Documents --destination tools/data/watch_logs`
+(the UDID does not change; every listening session is its own `musikey-*.tsv`). Copy the ones to score into `tools/data/` and add rows to `sessions.csv`.
+
+Test piece: Minuet in G major, YouTube https://www.youtube.com/watch?v=icZob9-1MDw, played through sparky's speaker at macOS output volume 82,
+YouTube Stats for nerds: Volume / Normalized 100% / 100%, content loudness -21.6 dB against a -14.0 dB target (a quiet recording that YouTube does not boost).
+
+| Run | Condition | Result |
+|---|---|---|
+| 20:22 | watch on the wrist, speaker at the side, distance more than 1 m | F# minor p 0.36, unsure (histogram 64 % F#, no music visible) |
+| 20:33 | silence, same room | no estimates at all (everything below the loudness gate) |
+| 20:36 | watch about 20-30 cm from the speaker | **G major p 0.88, 3/3 votes, confident**, right in 38 of 39 estimates |
+| later (log not pulled) | same volume, watch on the wrist, speaker to the right | no estimate until the watch was about 1 m or closer; then G major at once |
+
+Reading: the watch microphone path works. At this volume and with this quiet recording the working range is about 1 m; farther away, either nothing
+passes the loudness gate or the few frames that do may be dominated by one steady tone (the F# run; cause not established), which the model then reads as a key. A louder recording would
+reach farther. Possible app change, not yet made: say "too quiet, move closer" instead of showing nothing or a confident-looking wrong key.
+
 ## FMAKv2 as out-of-domain test and extra training data (2026-12-17)
 
 Data: FMAKv2 (Zenodo 12759100, CC BY 4.0): 5489 Free Music Archive songs with song-level key and mode from one annotator.
