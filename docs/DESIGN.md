@@ -255,3 +255,8 @@ Parity check Swift == Python (needs a Mac): `swift run -c release --package-path
 then `tools/compare_eval.py tools/data/gtzan_eval.csv tools/data/gtzan_swift.csv`; for FMAK add `--root test_music/fmak --stride 10`
 and compare with `tools/data/fmak_eval_mlp.csv`. The unit test `learnedModelMatchesPythonReference` pins the Swift hidden layer to
 the Python probabilities on a fixed input.
+
+Result (2026-12-18, run on the Mac): all 9 unit tests pass. Real Swift code against the Python reference: GTZAN 1000/1000 tracks
+with the same key, votes and confidence flag (max probability difference 0.0000 at three decimals); FMAK (every tenth track, 548
+compared, 1 skipped as too quiet) 548/548 identical. The hidden-layer model is in the watch app and verified; still to do:
+the live speaker test with the new model, and the real-watch install.
