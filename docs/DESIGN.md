@@ -340,3 +340,6 @@ same clips analysed from the clean file. Output: `tools/data/watch_results.csv`.
 **Web page:** `python tools/build_web.py` writes `web/musikey/index.html` (static, inline CSS, no scripts) and `results.json`. The table uses exclusive outcome
 columns plus three sums (same notes = exact+relative, same tonic = exact+parallel, fifth neighbor = exact+fifth), sure/right columns, and 95% intervals;
 the watch rows read `watch_results.csv` and say "pending" until it exists.
+
+**Watch test setup (photo `assets/test_setup_closeup.JPG`):** the watch sits on a tripod, on its charger, 50 cm from the point where the laptop's display and keyboard
+meet, roughly where it was held for the earlier hand-held tests. Use `--where "watch on tripod, 50 cm from laptop speakers"`. Keep the laptop lid open.

@@ -23,7 +23,7 @@ While it runs it keeps sparky awake (caffeinate), fixes the output volume (--vol
 and stops by itself if the watch stops accepting launches (so music does not play for hours into nothing).
 
 Before leaving, on the WATCH (settings cannot be changed from here):
-  * Put the watch in the same spot for the whole run, screen up, about 1 m from sparky's speaker, and note it with --where.
+  * Put the watch in the same spot for the whole run, screen up, about 50 cm from sparky's speakers (where display and keyboard meet), on a tripod, screen up, and note it with --where.
   * Keep it awake and unlocked: Settings > Display & Brightness > Wake Duration > Wake for 70 Seconds; Settings > General >
     Return to Clock > Always (or After 1 Hour); and Settings > Passcode > Wrist Detection off (otherwise the watch locks as
     soon as it sits on the desk and `devicectl` can no longer launch the app). Turn Wrist Detection back on in the morning.
@@ -165,7 +165,7 @@ def watch_device(explicit=None):
 
 def launch_app(udid, bundle):
     return sh("xcrun", "devicectl", "device", "process", "launch", "--device", udid, "--terminate-existing",
-              bundle, "-autolisten", timeout=60)
+              bundle, "--", "-autolisten", timeout=60)
 
 
 def pull_logs(udid, bundle):
@@ -488,7 +488,7 @@ def main():
                        help="loudness every clip is played at (default -14, a typical streamed song; the quiet Minuet video was -21.6)")
         p.add_argument("--play-seconds", type=int, default=29)
         p.add_argument("--pause", type=float, default=5.0)
-        p.add_argument("--where", default="", help="free text stored with the results, e.g. 'watch on desk, 1 m from speaker'")
+        p.add_argument("--where", default="", help="free text stored with the results, e.g. 'watch on tripod, 50 cm from laptop speakers'")
 
     c = sub.add_parser("check")
     common(c)
