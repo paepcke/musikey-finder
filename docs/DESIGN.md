@@ -64,6 +64,20 @@ Findings from the first three logs (references: Fauré D♭ major, Wayfaring Str
   the reference B minor ranked #2. Krumhansl alone said B minor all along.
 - When the app was confident it was right in 60 of 64 estimates.
 
+## Live test recordings (speaker playback)
+
+YouTube recordings used for the speaker-to-microphone tests (simulator and real watch). `tools/songs_batch.py` plays each from a fixed offset
+(`&t=<seconds>s`); offsets used so far are 0, 30, 60, 90, 120 and 150 s. Reference keys come from Andreas, for the sheet-music ones from the licensed sheet
+music of that performance. A reference is the piece's home key, so a 20 s window of a modulating piece can legitimately sit in another key.
+
+| Piece | Reference key | URL |
+|---|---|---|
+| Fauré: Cantique de Jean Racine, Op. 11 | D♭ major (home key; windows at 60 s and 120 s sound minor, F minor likely right locally) | https://www.youtube.com/watch?v=g16zSj6Ynko |
+| Wayfaring Stranger | A minor | https://www.youtube.com/watch?v=Ti-FtTz8t5U |
+| Sixteen Tons (standard recording) | B minor | https://www.youtube.com/watch?v=BSvORvIjZiU |
+| Sixteen Tons (first, Google-search video; earliest sessions only) | B minor | http://www.youtube.com/watch?v=RRh0QiXyZSk |
+| Minuet in G major (real-watch runs, 2026-12-18) | G major | https://www.youtube.com/watch?v=icZob9-1MDw |
+
 ## Known weaknesses
 - Relative major/minor (C vs Am) and dominant (C vs G) confusion; the UI shows the runner-up for this reason.
 - Songs that modulate; detuned recordings (tuning offset is a fixed 0 cents for now).
@@ -306,3 +320,23 @@ First live run of the hidden-layer build (2026-12-18, simulator, speaker playbac
 Sixteen Tons (B minor) correct in all four windows, with higher probabilities than the previous build (0.59-0.89 vs 0.48-0.71). Fauré at 60 s and 120 s
 gives F minor (3/3 symbolic votes; unsure at 60 s, p 0.71 at 120 s). Andreas heard both windows as clearly minor, so F minor is probably the right local key
 and the D♭ major reference is the piece's home key, not a per-window label. Fixed-window scores against a single global key undercount for modulating music.
+
+## More test data, the unattended watch run, and the web page (2026-12-20)
+
+**Further key-annotated datasets (candidates, none downloaded yet).** Checked on 2026-12-20:
+- *Beatport EDM Key dataset* (GiantSteps-MTG, 1,486 two-minute excerpts, Zenodo 1101082, CC BY-SA 4.0) and *GiantSteps+* (600 excerpts, Zenodo
+  1095691, revised labels with confidence levels, same license). Electronic dance music only; minor-heavy; use only single-key, high-confidence labels.
+  Audio is Beatport preview snippets. The original labels came from user corrections, which is why the revised "+" version is preferred.
+- *Schubert Winterreise Dataset* (Zenodo 3968388): expert global-key annotations per song, but only two of nine performances ship with audio (48 recordings),
+  and many songs modulate. Useful as a small classical check, not as a benchmark.
+- Not usable for from-file tests because the audio is not distributed: McGill Billboard, Isophonics Beatles/Queen.
+- Already used: GTZAN-Key (Lerch + VISAL labels) and FMAKv2.
+
+**Unattended speaker -> watch run:** `tools/watch_batch.py` (`check`, `plan`, `run`, `status`, `collect`; see its docstring). It plays held-out
+clips (GTZAN test split with agreed labels, FMAK test split, capped per genre, interleaved across genres) at a fixed loudness through sparky's speaker,
+launches the app on the real watch with `-autolisten` via `xcrun devicectl`, pulls the logs, pairs them with the clips by time and scores them against the
+same clips analysed from the clean file. Output: `tools/data/watch_results.csv`. The loudness reference is -14 LUFS at volume 82; the quiet Minuet video was -21.6.
+
+**Web page:** `python tools/build_web.py` writes `web/musikey/index.html` (static, inline CSS, no scripts) and `results.json`. The table uses exclusive outcome
+columns plus three sums (same notes = exact+relative, same tonic = exact+parallel, fifth neighbor = exact+fifth), sure/right columns, and 95% intervals;
+the watch rows read `watch_results.csv` and say "pending" until it exists.

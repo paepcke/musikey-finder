@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Musikey: the key of the music you are hearing</title>
+<style>
+:root{--ink:#1d2433;--muted:#5b6475;--line:#dfe3ea;--accent:#2f5fd0;--bg:#fbfbfd;--tint:#f1f4fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:76rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{font-size:2.4rem;line-height:1.15;margin:0 0 .4rem;letter-spacing:-.02em}
+h2{font-size:1.4rem;margin:2.6rem 0 .6rem;letter-spacing:-.01em}
+.lede{font-size:1.2rem;color:var(--muted);max-width:42rem}
+.status{display:inline-block;margin:.9rem 0 0;padding:.2rem .7rem;border:1px solid var(--line);border-radius:99px;font-size:.85rem;color:var(--muted);background:#fff}
+dl.outcomes{display:grid;grid-template-columns:max-content 1fr;gap:.35rem 1.2rem;margin:1rem 0;padding:1rem 1.2rem;background:var(--tint);border-radius:10px}
+dl.outcomes dt{font-weight:600}dl.outcomes dd{margin:0;color:var(--ink)}
+.scroll{overflow-x:auto;margin:1.2rem 0;border:1px solid var(--line);border-radius:10px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:.88rem;font-variant-numeric:tabular-nums}
+th,td{padding:.42rem .5rem;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+thead th{background:var(--tint);font-weight:600;text-align:center;border-bottom:1px solid var(--line)}
+tbody th{text-align:left;font-weight:600;background:#fff;vertical-align:top;text-transform:capitalize}
+td.cond{text-align:left;color:var(--muted)}
+td.num small{display:block;font-size:.68rem;color:var(--muted)}
+td.sum{background:#f7f9fd}td.few{color:#b45309}
+tr.alt td{background:#fcfcfe}tr.alt td.sum{background:#f4f7fc}
+td.pending{text-align:center;color:var(--muted);font-style:italic}
+.notes li{margin:.4rem 0}
+footer{margin-top:3rem;color:var(--muted);font-size:.85rem}
+code{font-size:.9em;background:var(--tint);padding:.05rem .3rem;border-radius:4px}
+</style></head>
+<body><main>
+<h1>Musikey</h1>
+<p class="lede">An Apple Watch app that listens to music for about twenty seconds and tells you its key,
+for example “G major” or “F♯ minor”, with a plain “unsure” when it cannot tell.</p>
+<span class="status">In development · figures updated December 20, 2026</span>
+
+<h2>What “right” means</h2>
+<p>A song has one home key: a tonic note and a mode, major or minor. Many keys are close relatives of each other,
+and musicians care about the difference between a near miss and a real miss. The table sorts every answer into one of
+these groups, shown here for a song whose true key is <b>G major</b>:</p>
+<dl class="outcomes">
+<dt>Exact</dt><dd>G major. Right tonic, right mode.</dd>
+<dt>Fifth</dt><dd>D major or C major. The same mode, a perfect fifth up or down, so the scales differ by a single note.</dd>
+<dt>Relative</dt><dd>E minor. The minor key that uses the same seven notes as G major.</dd>
+<dt>Parallel</dt><dd>G minor. The same tonic, but the wrong mode.</dd>
+<dt>Other</dt><dd>Any other key.</dd>
+<dt>No answer</dt><dd>The app could not hear enough music to say anything (watch rows only).</dd>
+</dl>
+<p>Three summaries add these groups up in ways that matter in practice. <b>Same notes</b> is exact plus relative: you would
+play the same scale. <b>Same tonic</b> is exact plus parallel: the home note is right and only major or minor is in doubt.
+<b>Fifth neighbor</b> is exact plus fifth. <b>Sure</b> is how often the app commits to an answer instead of showing “unsure”,
+and <b>Right</b> is how often that committed answer is exact. <b>Score</b> is the standard research score (MIREX): exact 1,
+fifth 0.5, relative 0.3, parallel 0.2, other 0.</p>
+
+<h2>How well does it work?</h2>
+<p><b>File</b> rows analyse the first 20 seconds of a clean recording. <b>Watch</b> rows play the clip through a speaker
+at the same loudness as typical streamed music, about a metre from the watch, and use the watch's microphone. The watch rows are filled in from an overnight run on a real Apple Watch and are still pending.
+All clips are <i>held out</i>: the app never saw them while it was being trained. Percentages in the “Exact” column carry a
+95% interval underneath, because small groups are noisy. Orange clip counts mean fewer than 20 clips, so read those
+rows as a hint, not a measurement.</p>
+<div class="scroll"><table><thead>
+<tr class="grp"><th rowspan="2">Genre</th><th rowspan="2">Condition</th><th rowspan="2">Clips</th>
+<th colspan="6">What the app said (each clip counted once)</th>
+<th colspan="3">Practical summaries</th><th colspan="2">When sure</th><th rowspan="2" title="MIREX score: exact 1, fifth 0.5, relative 0.3, parallel 0.2">Score</th></tr>
+<tr><th>Exact</th><th>Fifth</th><th>Relative</th><th>Parallel</th><th>Other</th><th>No answer</th>
+<th title="exact + relative">Same notes</th><th title="exact + parallel">Same tonic</th><th title="exact + fifth">Fifth neighbor</th>
+<th>Sure</th><th>Right</th></tr>
+</thead><tbody><tr class=""><th rowspan="2" scope="rowgroup">all genres</th><td class="cond">File</td><td>1052</td><td class="num ex"><span title="95% interval 54–60%">57%</span><small>54–60</small></td><td class="num">11%</td><td class="num">9%</td><td class="num">4%</td><td class="num">19%</td><td class="num">0%</td><td class="num sum">66%</td><td class="num sum">61%</td><td class="num sum">68%</td><td class="num">75%</td><td class="num">64%</td><td class="num">0.66</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr><tr class=""><th rowspan="2" scope="rowgroup">unknown genre</th><td class="cond">File</td><td>503</td><td class="num ex"><span title="95% interval 52–61%">57%</span><small>52–61</small></td><td class="num">9%</td><td class="num">11%</td><td class="num">4%</td><td class="num">20%</td><td class="num">0%</td><td class="num sum">67%</td><td class="num sum">60%</td><td class="num sum">66%</td><td class="num">78%</td><td class="num">63%</td><td class="num">0.65</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr><tr class=""><th rowspan="2" scope="rowgroup">rock</th><td class="cond">File</td><td>167</td><td class="num ex"><span title="95% interval 44–59%">51%</span><small>44–59</small></td><td class="num">12%</td><td class="num">6%</td><td class="num">7%</td><td class="num">23%</td><td class="num">0%</td><td class="num sum">57%</td><td class="num sum">59%</td><td class="num sum">63%</td><td class="num">71%</td><td class="num">58%</td><td class="num">0.61</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr><tr class=""><th rowspan="2" scope="rowgroup">electronic</th><td class="cond">File</td><td>103</td><td class="num ex"><span title="95% interval 50–68%">59%</span><small>50–68</small></td><td class="num">15%</td><td class="num">7%</td><td class="num">3%</td><td class="num">17%</td><td class="num">0%</td><td class="num sum">66%</td><td class="num sum">62%</td><td class="num sum">74%</td><td class="num">80%</td><td class="num">67%</td><td class="num">0.69</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr><tr class=""><th rowspan="2" scope="rowgroup">hip-hop</th><td class="cond">File</td><td>58</td><td class="num ex"><span title="95% interval 39–64%">52%</span><small>39–64</small></td><td class="num">14%</td><td class="num">3%</td><td class="num">7%</td><td class="num">24%</td><td class="num">0%</td><td class="num sum">55%</td><td class="num sum">59%</td><td class="num sum">66%</td><td class="num">41%</td><td class="num">62%</td><td class="num">0.61</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr><tr class=""><th rowspan="2" scope="rowgroup">pop</th><td class="cond">File</td><td>52</td><td class="num ex"><span title="95% interval 39–65%">52%</span><small>39–65</small></td><td class="num">21%</td><td class="num">10%</td><td class="num">2%</td><td class="num">15%</td><td class="num">0%</td><td class="num sum">62%</td><td class="num sum">54%</td><td class="num sum">73%</td><td class="num">75%</td><td class="num">62%</td><td class="num">0.66</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr><tr class=""><th rowspan="2" scope="rowgroup">experimental</th><td class="cond">File</td><td>27</td><td class="num ex"><span title="95% interval 34–69%">52%</span><small>34–69</small></td><td class="num">11%</td><td class="num">7%</td><td class="num">4%</td><td class="num">26%</td><td class="num">0%</td><td class="num sum">59%</td><td class="num sum">56%</td><td class="num sum">63%</td><td class="num">85%</td><td class="num">61%</td><td class="num">0.60</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr><tr class=""><th rowspan="2" scope="rowgroup">country</th><td class="cond">File</td><td>22</td><td class="num ex"><span title="95% interval 47–84%">68%</span><small>47–84</small></td><td class="num">9%</td><td class="num">14%</td><td class="num">0%</td><td class="num">9%</td><td class="num">0%</td><td class="num sum">82%</td><td class="num sum">68%</td><td class="num sum">77%</td><td class="num">86%</td><td class="num">74%</td><td class="num">0.77</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr><tr class=""><th rowspan="2" scope="rowgroup">folk</th><td class="cond">File</td><td>22</td><td class="num ex"><span title="95% interval 39–77%">59%</span><small>39–77</small></td><td class="num">14%</td><td class="num">18%</td><td class="num">5%</td><td class="num">5%</td><td class="num">0%</td><td class="num sum">77%</td><td class="num sum">64%</td><td class="num sum">73%</td><td class="num">86%</td><td class="num">68%</td><td class="num">0.72</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr><tr class=""><th rowspan="2" scope="rowgroup">jazz</th><td class="cond">File</td><td class="few">18</td><td class="num ex"><span title="95% interval 39–80%">61%</span><small>39–80</small></td><td class="num">6%</td><td class="num">11%</td><td class="num">6%</td><td class="num">17%</td><td class="num">0%</td><td class="num sum">72%</td><td class="num sum">67%</td><td class="num sum">67%</td><td class="num">61%</td><td class="num">64%</td><td class="num">0.68</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr><tr class=""><th rowspan="2" scope="rowgroup">reggae</th><td class="cond">File</td><td class="few">18</td><td class="num ex"><span title="95% interval 49–88%">72%</span><small>49–88</small></td><td class="num">17%</td><td class="num">0%</td><td class="num">0%</td><td class="num">11%</td><td class="num">0%</td><td class="num sum">72%</td><td class="num sum">72%</td><td class="num sum">89%</td><td class="num">72%</td><td class="num">77%</td><td class="num">0.81</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr><tr class=""><th rowspan="2" scope="rowgroup">disco</th><td class="cond">File</td><td class="few">16</td><td class="num ex"><span title="95% interval 51–90%">75%</span><small>51–90</small></td><td class="num">0%</td><td class="num">6%</td><td class="num">6%</td><td class="num">12%</td><td class="num">0%</td><td class="num sum">81%</td><td class="num sum">81%</td><td class="num sum">75%</td><td class="num">75%</td><td class="num">92%</td><td class="num">0.78</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr><tr class=""><th rowspan="2" scope="rowgroup">metal</th><td class="cond">File</td><td class="few">15</td><td class="num ex"><span title="95% interval 48–89%">73%</span><small>48–89</small></td><td class="num">20%</td><td class="num">7%</td><td class="num">0%</td><td class="num">0%</td><td class="num">0%</td><td class="num sum">80%</td><td class="num sum">73%</td><td class="num sum">93%</td><td class="num">80%</td><td class="num">75%</td><td class="num">0.85</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr><tr class=""><th rowspan="2" scope="rowgroup">international</th><td class="cond">File</td><td class="few">15</td><td class="num ex"><span title="95% interval 42–85%">67%</span><small>42–85</small></td><td class="num">7%</td><td class="num">20%</td><td class="num">0%</td><td class="num">7%</td><td class="num">0%</td><td class="num sum">87%</td><td class="num sum">67%</td><td class="num sum">73%</td><td class="num">100%</td><td class="num">67%</td><td class="num">0.76</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr><tr class=""><th rowspan="2" scope="rowgroup">blues</th><td class="cond">File</td><td class="few">13</td><td class="num ex"><span title="95% interval 42–87%">69%</span><small>42–87</small></td><td class="num">15%</td><td class="num">0%</td><td class="num">8%</td><td class="num">8%</td><td class="num">0%</td><td class="num sum">69%</td><td class="num sum">77%</td><td class="num sum">85%</td><td class="num">62%</td><td class="num">88%</td><td class="num">0.78</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr><tr class=""><th rowspan="2" scope="rowgroup">instrumental</th><td class="cond">File</td><td class="few">3</td><td class="num ex"><span title="95% interval 6–79%">33%</span><small>6–79</small></td><td class="num">0%</td><td class="num">0%</td><td class="num">0%</td><td class="num">67%</td><td class="num">0%</td><td class="num sum">33%</td><td class="num sum">33%</td><td class="num sum">33%</td><td class="num">67%</td><td class="num">50%</td><td class="num">0.33</td></tr><tr class="alt"><td class="cond">Watch</td><td colspan="13" class="pending">pending</td></tr></tbody></table></div>
+<p>Across all genres the file analysis gets the exact key for <b>57%</b> of 1052 clips,
+the same notes (exact or relative) for <b>66%</b>, and when it says it is sure it is exactly right
+<b>64%</b> of the time.</p>
+
+<h2>Things to know</h2>
+<ul class="notes">
+<li><b>Home key, not the key right now.</b> A piece that modulates can sit in another key for a stretch. The app reports the
+key of the twenty seconds it heard, and the references here are each song's overall key.</li>
+<li><b>Labels are human judgments.</b> The reference keys come from two public collections (GTZAN-Key and FMAKv2), each
+annotated by a small number of people. Some labels are debatable, which puts a ceiling on any measured accuracy.</li>
+<li><b>Genre labels are coarse.</b> FMAKv2 has genre information for only part of its tracks; the rest appear as “unknown genre”.
+Genres with few clips are marked in orange.</li>
+<li><b>Loudness and distance matter.</b> A quiet recording or a watch several metres from the speaker gives “no answer” or an
+unreliable one. Within about a metre of a normal speaker the watch results above apply.</li>
+</ul>
+
+<footer>Held-out test clips: 1052 for file analysis. Generated by <code>tools/build_web.py</code>. Data and method are in the project repository.</footer>
+</main></body></html>

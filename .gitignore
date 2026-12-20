@@ -89,3 +89,4 @@ test_music/fmak/_cache/
 tools/data/features_shards/
 tools/data/features.npz
 tools/data/feature_cv_base.npy
+tools/data/watch_clips/
