@@ -172,7 +172,35 @@ makes), then re-check `devicectl list devices`; the Developer Mode toggle should
 the `musikey Watch App` scheme. Logs come back through Device Hub or Xcode > installed apps > Download Container
 (the app writes `musikey-*.tsv` into its Documents folder); copy them to `tools/data/` and add rows to `sessions.csv`.
 
-#### How the watch finally connected to Xcode (found 2026-12-18)
+#### How the watch finally connected to Xcode (found 2026-12-18; made reliable 2026-12-21)
+
+> **IMPORTANT: TURN OFF THE iPHONE'S BLUETOOTH BEFORE PAIRING THE WATCH WITH XCODE. WITHOUT THAT THE PAIRING FAILS.**
+>
+> **To pair the watch with Xcode:**
+>
+> 1. **Critical: turn off iPhone Bluetooth during the pairing.**
+> 2. Start Xcode.
+> 3. Open Device Hub: Product > Destination > Manage Devices.
+> 4. Put Device Hub into pairing mode: in the left column, "+" to add a device > Pair nearby device.
+> 5. On the watch: Settings > Privacy & Security > Developer Mode.
+> 6. At the bottom, find the laptop as a device willing to pair ("Pair with <Mac>"). Tap it and confirm.
+> 7. The laptop shows a pairing number and the watch shows a number pad. Enter the number.
+>
+> These variations were tested and do **not** matter: laptop Wi-Fi off, iPhone Wi-Fi on, watch passcode set or not set.
+> Only the iPhone's Bluetooth matters. Under these conditions pairing is reliable and Device Hub shows a pairing number.
+> If Developer Mode is not turned on yet on the watch, see "Turning on Developer mode in the watch" in `~/WORKSTAT/notes.txt`
+> (Settings > Privacy & Security > Developer Mode > On, confirm the restart, confirm "turn on" again after the reboot).
+
+What the failure looked like (2026-12-20, after the passcode had been switched off on the watch): `devicectl` reported
+"The device rejected the Bluetooth connection attempt ... may have been unpaired from this Mac", while `devicectl list devices`
+still said "available (paired)"; Device Hub showed the watch as "Currently Unavailable" with brief flickers of availability;
+tapping "Pair with <Mac>" on the watch showed a wait cursor, no code appeared on the Mac, and the button came back. Stale
+"Pair with <Mac>" buttons piled up on the watch. They survived quitting Xcode, restarting the watch and restarting the Mac.
+Turning Developer Mode off and restarting the watch cleared them. Unpairing the watch (right-click it in Device Hub > Unpair)
+removed it from `devicectl list devices`. None of that fixed the pairing by itself; turning off the iPhone's Bluetooth did.
+Why the iPhone's Bluetooth interferes was not investigated.
+
+Original 2026-12-18 account, kept for the record. Step 6 (Mac Wi-Fi on) turned out not to be needed:
 
 Re-pairing the watch with the iPhone did not make the watch visible (the iPhone's "Finish Setting Up" banner stayed, its sheet
 opened blank). What worked was pairing the watch with the Mac directly from Device Hub:
