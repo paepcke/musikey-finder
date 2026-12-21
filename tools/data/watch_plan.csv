@@ -1,0 +1,370 @@
+order,source,wav,genre,group,reference,tonic,mode
+1,fmak,fmak/audio/Electronic/042748.wav,Electronic,electronic,A minor,A,minor
+2,gtzan,gtzan/audio/country/country.00078.wav,country,country,A major,A,major
+3,fmak,fmak/audio/Instrumental/051776.wav,Instrumental,instrumental,D major,D,major
+4,gtzan,gtzan/audio/reggae/reggae.00018.wav,reggae,reggae,A minor,A,minor
+5,fmak,fmak/audio/Hip-Hop/098553.wav,Hip-Hop,hip-hop,D minor,D,minor
+6,gtzan,gtzan/audio/blues/blues.00061.wav,blues,blues,G minor,G,minor
+7,fmak,fmak/audio/Folk/074937.wav,Folk,folk,C major,C,major
+8,gtzan,gtzan/audio/pop/pop.00093.wav,pop,pop,C minor,C,minor
+9,fmak,fmak/audio/Rock/098702.wav,Rock,rock,F minor,F,minor
+10,fmak,fmak/audio/unknown/112362.wav,unknown,unknown genre,C minor,C,minor
+11,fmak,fmak/audio/International/107951.wav,International,international,G major,G,major
+12,gtzan,gtzan/audio/disco/disco.00010.wav,disco,disco,A# minor,A#,minor
+13,gtzan,gtzan/audio/jazz/jazz.00063.wav,jazz,jazz,F major,F,major
+14,fmak,fmak/audio/Experimental/107853.wav,Experimental,experimental,A# minor,A#,minor
+15,gtzan,gtzan/audio/metal/metal.00087.wav,metal,metal,A minor,A,minor
+16,fmak,fmak/audio/Electronic/098206.wav,Electronic,electronic,A minor,A,minor
+17,gtzan,gtzan/audio/country/country.00014.wav,country,country,A major,A,major
+18,fmak,fmak/audio/Instrumental/092325.wav,Instrumental,instrumental,C major,C,major
+19,gtzan,gtzan/audio/reggae/reggae.00049.wav,reggae,reggae,G# major,G#,major
+20,fmak,fmak/audio/Hip-Hop/007482.wav,Hip-Hop,hip-hop,C# minor,C#,minor
+21,gtzan,gtzan/audio/blues/blues.00019.wav,blues,blues,A minor,A,minor
+22,fmak,fmak/audio/Folk/023014.wav,Folk,folk,F# minor,F#,minor
+23,fmak,fmak/audio/Pop/067333.wav,Pop,pop,E major,E,major
+24,fmak,fmak/audio/Rock/020227.wav,Rock,rock,E major,E,major
+25,fmak,fmak/audio/unknown/080491.wav,unknown,unknown genre,F minor,F,minor
+26,fmak,fmak/audio/International/025796.wav,International,international,A minor,A,minor
+27,gtzan,gtzan/audio/disco/disco.00098.wav,disco,disco,B minor,B,minor
+28,fmak,fmak/audio/Jazz/027127.wav,Jazz,jazz,F minor,F,minor
+29,fmak,fmak/audio/Experimental/103828.wav,Experimental,experimental,A# minor,A#,minor
+30,gtzan,gtzan/audio/metal/metal.00030.wav,metal,metal,E minor,E,minor
+31,fmak,fmak/audio/Electronic/097687.wav,Electronic,electronic,A minor,A,minor
+32,gtzan,gtzan/audio/country/country.00074.wav,country,country,G major,G,major
+33,fmak,fmak/audio/Instrumental/041758.wav,Instrumental,instrumental,G major,G,major
+34,gtzan,gtzan/audio/reggae/reggae.00040.wav,reggae,reggae,D major,D,major
+35,fmak,fmak/audio/Hip-Hop/075376.wav,Hip-Hop,hip-hop,C# minor,C#,minor
+36,gtzan,gtzan/audio/blues/blues.00053.wav,blues,blues,G# minor,G#,minor
+37,fmak,fmak/audio/Folk/032756.wav,Folk,folk,G minor,G,minor
+38,fmak,fmak/audio/Pop/067329.wav,Pop,pop,F# minor,F#,minor
+39,fmak,fmak/audio/Rock/093867.wav,Rock,rock,B major,B,major
+40,fmak,fmak/audio/unknown/074509.wav,unknown,unknown genre,C major,C,major
+41,fmak,fmak/audio/International/025800.wav,International,international,D# minor,D#,minor
+42,gtzan,gtzan/audio/disco/disco.00033.wav,disco,disco,F major,F,major
+43,gtzan,gtzan/audio/jazz/jazz.00070.wav,jazz,jazz,F major,F,major
+44,fmak,fmak/audio/Experimental/030544.wav,Experimental,experimental,D minor,D,minor
+45,gtzan,gtzan/audio/metal/metal.00039.wav,metal,metal,G# minor,G#,minor
+46,fmak,fmak/audio/Electronic/051779.wav,Electronic,electronic,G minor,G,minor
+47,fmak,fmak/audio/Country/003465.wav,Country,country,A minor,A,minor
+48,gtzan,gtzan/audio/reggae/reggae.00031.wav,reggae,reggae,C major,C,major
+49,fmak,fmak/audio/Hip-Hop/075413.wav,Hip-Hop,hip-hop,C# minor,C#,minor
+50,gtzan,gtzan/audio/blues/blues.00065.wav,blues,blues,C minor,C,minor
+51,fmak,fmak/audio/Folk/103597.wav,Folk,folk,E major,E,major
+52,fmak,fmak/audio/Pop/067332.wav,Pop,pop,E major,E,major
+53,fmak,fmak/audio/Rock/019742.wav,Rock,rock,A# minor,A#,minor
+54,fmak,fmak/audio/unknown/104146.wav,unknown,unknown genre,D# major,D#,major
+55,fmak,fmak/audio/International/107955.wav,International,international,E minor,E,minor
+56,gtzan,gtzan/audio/disco/disco.00038.wav,disco,disco,F major,F,major
+57,gtzan,gtzan/audio/jazz/jazz.00001.wav,jazz,jazz,F major,F,major
+58,fmak,fmak/audio/Experimental/007391.wav,Experimental,experimental,D major,D,major
+59,gtzan,gtzan/audio/metal/metal.00045.wav,metal,metal,A minor,A,minor
+60,fmak,fmak/audio/Electronic/105703.wav,Electronic,electronic,A minor,A,minor
+61,gtzan,gtzan/audio/country/country.00029.wav,country,country,C# major,C#,major
+62,gtzan,gtzan/audio/reggae/reggae.00007.wav,reggae,reggae,A# major,A#,major
+63,fmak,fmak/audio/Hip-Hop/014372.wav,Hip-Hop,hip-hop,F minor,F,minor
+64,gtzan,gtzan/audio/blues/blues.00029.wav,blues,blues,D minor,D,minor
+65,fmak,fmak/audio/Folk/019708.wav,Folk,folk,C# major,C#,major
+66,fmak,fmak/audio/Pop/050595.wav,Pop,pop,D minor,D,minor
+67,fmak,fmak/audio/Rock/075232.wav,Rock,rock,E minor,E,minor
+68,fmak,fmak/audio/unknown/014012.wav,unknown,unknown genre,A major,A,major
+69,fmak,fmak/audio/International/107953.wav,International,international,E minor,E,minor
+70,gtzan,gtzan/audio/disco/disco.00013.wav,disco,disco,E minor,E,minor
+71,fmak,fmak/audio/Jazz/017439.wav,Jazz,jazz,C# minor,C#,minor
+72,fmak,fmak/audio/Experimental/107854.wav,Experimental,experimental,B major,B,major
+73,gtzan,gtzan/audio/metal/metal.00095.wav,metal,metal,F# minor,F#,minor
+74,fmak,fmak/audio/Electronic/091082.wav,Electronic,electronic,C minor,C,minor
+75,gtzan,gtzan/audio/country/country.00022.wav,country,country,B major,B,major
+76,gtzan,gtzan/audio/reggae/reggae.00036.wav,reggae,reggae,F# minor,F#,minor
+77,fmak,fmak/audio/Hip-Hop/075424.wav,Hip-Hop,hip-hop,E minor,E,minor
+78,gtzan,gtzan/audio/blues/blues.00048.wav,blues,blues,D# minor,D#,minor
+79,fmak,fmak/audio/Folk/047860.wav,Folk,folk,B major,B,major
+80,fmak,fmak/audio/Pop/079731.wav,Pop,pop,D major,D,major
+81,fmak,fmak/audio/Rock/102184.wav,Rock,rock,F minor,F,minor
+82,fmak,fmak/audio/unknown/062910.wav,unknown,unknown genre,A major,A,major
+83,fmak,fmak/audio/International/025798.wav,International,international,D minor,D,minor
+84,gtzan,gtzan/audio/disco/disco.00031.wav,disco,disco,D major,D,major
+85,fmak,fmak/audio/Jazz/064363.wav,Jazz,jazz,G major,G,major
+86,fmak,fmak/audio/Experimental/001499.wav,Experimental,experimental,C major,C,major
+87,gtzan,gtzan/audio/metal/metal.00032.wav,metal,metal,E minor,E,minor
+88,fmak,fmak/audio/Electronic/066853.wav,Electronic,electronic,C minor,C,minor
+89,gtzan,gtzan/audio/country/country.00080.wav,country,country,G major,G,major
+90,gtzan,gtzan/audio/reggae/reggae.00095.wav,reggae,reggae,C major,C,major
+91,fmak,fmak/audio/Hip-Hop/075389.wav,Hip-Hop,hip-hop,F minor,F,minor
+92,gtzan,gtzan/audio/blues/blues.00063.wav,blues,blues,F minor,F,minor
+93,fmak,fmak/audio/Folk/082507.wav,Folk,folk,A# major,A#,major
+94,fmak,fmak/audio/Pop/027549.wav,Pop,pop,G minor,G,minor
+95,fmak,fmak/audio/Rock/019671.wav,Rock,rock,B minor,B,minor
+96,fmak,fmak/audio/unknown/083260.wav,unknown,unknown genre,G major,G,major
+97,fmak,fmak/audio/International/107954.wav,International,international,G major,G,major
+98,gtzan,gtzan/audio/disco/disco.00096.wav,disco,disco,G major,G,major
+99,gtzan,gtzan/audio/jazz/jazz.00010.wav,jazz,jazz,G minor,G,minor
+100,fmak,fmak/audio/Experimental/024877.wav,Experimental,experimental,D major,D,major
+101,gtzan,gtzan/audio/metal/metal.00083.wav,metal,metal,E minor,E,minor
+102,fmak,fmak/audio/Electronic/066886.wav,Electronic,electronic,D# minor,D#,minor
+103,gtzan,gtzan/audio/country/country.00035.wav,country,country,F major,F,major
+104,gtzan,gtzan/audio/reggae/reggae.00065.wav,reggae,reggae,A# minor,A#,minor
+105,fmak,fmak/audio/Hip-Hop/075395.wav,Hip-Hop,hip-hop,D minor,D,minor
+106,gtzan,gtzan/audio/blues/blues.00021.wav,blues,blues,F minor,F,minor
+107,fmak,fmak/audio/Folk/080005.wav,Folk,folk,E major,E,major
+108,gtzan,gtzan/audio/pop/pop.00082.wav,pop,pop,B minor,B,minor
+109,fmak,fmak/audio/Rock/075910.wav,Rock,rock,A# major,A#,major
+110,fmak,fmak/audio/unknown/083275.wav,unknown,unknown genre,E major,E,major
+111,fmak,fmak/audio/International/107952.wav,International,international,D major,D,major
+112,gtzan,gtzan/audio/disco/disco.00014.wav,disco,disco,F minor,F,minor
+113,gtzan,gtzan/audio/jazz/jazz.00020.wav,jazz,jazz,A major,A,major
+114,fmak,fmak/audio/Experimental/024868.wav,Experimental,experimental,C minor,C,minor
+115,gtzan,gtzan/audio/metal/metal.00047.wav,metal,metal,D minor,D,minor
+116,fmak,fmak/audio/Electronic/087575.wav,Electronic,electronic,D# minor,D#,minor
+117,gtzan,gtzan/audio/country/country.00072.wav,country,country,D major,D,major
+118,gtzan,gtzan/audio/reggae/reggae.00008.wav,reggae,reggae,G minor,G,minor
+119,fmak,fmak/audio/Hip-Hop/026024.wav,Hip-Hop,hip-hop,G minor,G,minor
+120,gtzan,gtzan/audio/blues/blues.00086.wav,blues,blues,G minor,G,minor
+121,fmak,fmak/audio/Folk/103596.wav,Folk,folk,F# major,F#,major
+122,fmak,fmak/audio/Pop/108461.wav,Pop,pop,A minor,A,minor
+123,fmak,fmak/audio/Rock/076351.wav,Rock,rock,C major,C,major
+124,fmak,fmak/audio/unknown/014283.wav,unknown,unknown genre,D major,D,major
+125,fmak,fmak/audio/International/025795.wav,International,international,C major,C,major
+126,gtzan,gtzan/audio/disco/disco.00072.wav,disco,disco,D major,D,major
+127,gtzan,gtzan/audio/jazz/jazz.00039.wav,jazz,jazz,G# major,G#,major
+128,fmak,fmak/audio/Experimental/028365.wav,Experimental,experimental,D minor,D,minor
+129,gtzan,gtzan/audio/metal/metal.00005.wav,metal,metal,E minor,E,minor
+130,fmak,fmak/audio/Electronic/066873.wav,Electronic,electronic,F minor,F,minor
+131,gtzan,gtzan/audio/country/country.00028.wav,country,country,D major,D,major
+132,gtzan,gtzan/audio/reggae/reggae.00028.wav,reggae,reggae,C# major,C#,major
+133,fmak,fmak/audio/Hip-Hop/098556.wav,Hip-Hop,hip-hop,A minor,A,minor
+134,gtzan,gtzan/audio/blues/blues.00030.wav,blues,blues,C minor,C,minor
+135,fmak,fmak/audio/Folk/007713.wav,Folk,folk,A# major,A#,major
+136,gtzan,gtzan/audio/pop/pop.00036.wav,pop,pop,C major,C,major
+137,fmak,fmak/audio/Rock/001535.wav,Rock,rock,C major,C,major
+138,fmak,fmak/audio/unknown/054231.wav,unknown,unknown genre,C major,C,major
+139,fmak,fmak/audio/International/073770.wav,International,international,A major,A,major
+140,gtzan,gtzan/audio/disco/disco.00035.wav,disco,disco,D# minor,D#,minor
+141,gtzan,gtzan/audio/jazz/jazz.00089.wav,jazz,jazz,D minor,D,minor
+142,fmak,fmak/audio/Experimental/063929.wav,Experimental,experimental,F minor,F,minor
+143,gtzan,gtzan/audio/metal/metal.00080.wav,metal,metal,F# minor,F#,minor
+144,fmak,fmak/audio/Electronic/087572.wav,Electronic,electronic,A minor,A,minor
+145,gtzan,gtzan/audio/country/country.00009.wav,country,country,G minor,G,minor
+146,gtzan,gtzan/audio/reggae/reggae.00064.wav,reggae,reggae,A major,A,major
+147,fmak,fmak/audio/Hip-Hop/007487.wav,Hip-Hop,hip-hop,B major,B,major
+148,gtzan,gtzan/audio/blues/blues.00025.wav,blues,blues,A# minor,A#,minor
+149,fmak,fmak/audio/Folk/108013.wav,Folk,folk,F major,F,major
+150,fmak,fmak/audio/Pop/108458.wav,Pop,pop,G minor,G,minor
+151,fmak,fmak/audio/Rock/010190.wav,Rock,rock,D major,D,major
+152,fmak,fmak/audio/unknown/048961.wav,unknown,unknown genre,D major,D,major
+153,fmak,fmak/audio/International/025799.wav,International,international,A minor,A,minor
+154,gtzan,gtzan/audio/disco/disco.00046.wav,disco,disco,G minor,G,minor
+155,gtzan,gtzan/audio/jazz/jazz.00038.wav,jazz,jazz,F minor,F,minor
+156,fmak,fmak/audio/Experimental/028364.wav,Experimental,experimental,F major,F,major
+157,gtzan,gtzan/audio/metal/metal.00060.wav,metal,metal,E minor,E,minor
+158,fmak,fmak/audio/Electronic/045101.wav,Electronic,electronic,A minor,A,minor
+159,gtzan,gtzan/audio/country/country.00007.wav,country,country,G# major,G#,major
+160,gtzan,gtzan/audio/reggae/reggae.00091.wav,reggae,reggae,G major,G,major
+161,fmak,fmak/audio/Hip-Hop/098552.wav,Hip-Hop,hip-hop,F# minor,F#,minor
+162,gtzan,gtzan/audio/blues/blues.00000.wav,blues,blues,G minor,G,minor
+163,fmak,fmak/audio/Folk/080000.wav,Folk,folk,G major,G,major
+164,gtzan,gtzan/audio/pop/pop.00042.wav,pop,pop,C# minor,C#,minor
+165,gtzan,gtzan/audio/rock/rock.00074.wav,rock,rock,G major,G,major
+166,fmak,fmak/audio/unknown/015956.wav,unknown,unknown genre,D minor,D,minor
+167,fmak,fmak/audio/International/107956.wav,International,international,D major,D,major
+168,gtzan,gtzan/audio/disco/disco.00042.wav,disco,disco,G major,G,major
+169,fmak,fmak/audio/Jazz/064362.wav,Jazz,jazz,G minor,G,minor
+170,fmak,fmak/audio/Experimental/103831.wav,Experimental,experimental,A minor,A,minor
+171,gtzan,gtzan/audio/metal/metal.00076.wav,metal,metal,E minor,E,minor
+172,fmak,fmak/audio/Electronic/099305.wav,Electronic,electronic,G major,G,major
+173,gtzan,gtzan/audio/country/country.00004.wav,country,country,E major,E,major
+174,gtzan,gtzan/audio/reggae/reggae.00094.wav,reggae,reggae,D# major,D#,major
+175,fmak,fmak/audio/Hip-Hop/007489.wav,Hip-Hop,hip-hop,D# minor,D#,minor
+176,gtzan,gtzan/audio/blues/blues.00051.wav,blues,blues,E minor,E,minor
+177,fmak,fmak/audio/Folk/080002.wav,Folk,folk,F# major,F#,major
+178,gtzan,gtzan/audio/pop/pop.00071.wav,pop,pop,E minor,E,minor
+179,fmak,fmak/audio/Rock/076506.wav,Rock,rock,E minor,E,minor
+180,fmak,fmak/audio/unknown/090606.wav,unknown,unknown genre,F minor,F,minor
+181,fmak,fmak/audio/International/107949.wav,International,international,D# minor,D#,minor
+182,gtzan,gtzan/audio/disco/disco.00071.wav,disco,disco,F minor,F,minor
+183,gtzan,gtzan/audio/jazz/jazz.00057.wav,jazz,jazz,G# major,G#,major
+184,fmak,fmak/audio/Experimental/001073.wav,Experimental,experimental,C minor,C,minor
+185,gtzan,gtzan/audio/metal/metal.00062.wav,metal,metal,A minor,A,minor
+186,fmak,fmak/audio/Electronic/072474.wav,Electronic,electronic,F minor,F,minor
+187,gtzan,gtzan/audio/country/country.00050.wav,country,country,C major,C,major
+188,gtzan,gtzan/audio/reggae/reggae.00021.wav,reggae,reggae,C major,C,major
+189,fmak,fmak/audio/Hip-Hop/075417.wav,Hip-Hop,hip-hop,G# major,G#,major
+190,fmak,fmak/audio/Folk/107852.wav,Folk,folk,G# major,G#,major
+191,fmak,fmak/audio/Pop/077564.wav,Pop,pop,D minor,D,minor
+192,fmak,fmak/audio/Rock/040989.wav,Rock,rock,C# major,C#,major
+193,fmak,fmak/audio/unknown/083252.wav,unknown,unknown genre,E major,E,major
+194,fmak,fmak/audio/International/107950.wav,International,international,F minor,F,minor
+195,gtzan,gtzan/audio/disco/disco.00034.wav,disco,disco,D major,D,major
+196,gtzan,gtzan/audio/jazz/jazz.00030.wav,jazz,jazz,D minor,D,minor
+197,fmak,fmak/audio/Experimental/103830.wav,Experimental,experimental,B minor,B,minor
+198,gtzan,gtzan/audio/metal/metal.00065.wav,metal,metal,A minor,A,minor
+199,fmak,fmak/audio/Electronic/099309.wav,Electronic,electronic,A# minor,A#,minor
+200,fmak,fmak/audio/Country/013976.wav,Country,country,A major,A,major
+201,gtzan,gtzan/audio/reggae/reggae.00096.wav,reggae,reggae,C major,C,major
+202,fmak,fmak/audio/Hip-Hop/075381.wav,Hip-Hop,hip-hop,A minor,A,minor
+203,fmak,fmak/audio/Folk/019705.wav,Folk,folk,F# minor,F#,minor
+204,gtzan,gtzan/audio/pop/pop.00089.wav,pop,pop,D major,D,major
+205,fmak,fmak/audio/Rock/011956.wav,Rock,rock,G major,G,major
+206,fmak,fmak/audio/unknown/091598.wav,unknown,unknown genre,G minor,G,minor
+207,fmak,fmak/audio/International/107957.wav,International,international,D# minor,D#,minor
+208,gtzan,gtzan/audio/disco/disco.00058.wav,disco,disco,D minor,D,minor
+209,gtzan,gtzan/audio/jazz/jazz.00092.wav,jazz,jazz,C major,C,major
+210,fmak,fmak/audio/Experimental/024876.wav,Experimental,experimental,C major,C,major
+211,gtzan,gtzan/audio/metal/metal.00043.wav,metal,metal,F# minor,F#,minor
+212,fmak,fmak/audio/Electronic/093934.wav,Electronic,electronic,F minor,F,minor
+213,gtzan,gtzan/audio/country/country.00048.wav,country,country,A# major,A#,major
+214,gtzan,gtzan/audio/reggae/reggae.00054.wav,reggae,reggae,A major,A,major
+215,fmak,fmak/audio/Hip-Hop/007488.wav,Hip-Hop,hip-hop,F minor,F,minor
+216,fmak,fmak/audio/Folk/103595.wav,Folk,folk,A# major,A#,major
+217,fmak,fmak/audio/Pop/067330.wav,Pop,pop,E major,E,major
+218,fmak,fmak/audio/Rock/029450.wav,Rock,rock,A major,A,major
+219,fmak,fmak/audio/unknown/042837.wav,unknown,unknown genre,C major,C,major
+220,gtzan,gtzan/audio/disco/disco.00056.wav,disco,disco,E minor,E,minor
+221,fmak,fmak/audio/Jazz/064361.wav,Jazz,jazz,D minor,D,minor
+222,fmak,fmak/audio/Experimental/065472.wav,Experimental,experimental,A minor,A,minor
+223,fmak,fmak/audio/Electronic/091083.wav,Electronic,electronic,C minor,C,minor
+224,gtzan,gtzan/audio/country/country.00077.wav,country,country,F major,F,major
+225,gtzan,gtzan/audio/reggae/reggae.00035.wav,reggae,reggae,G minor,G,minor
+226,fmak,fmak/audio/Hip-Hop/098548.wav,Hip-Hop,hip-hop,G minor,G,minor
+227,fmak,fmak/audio/Folk/019638.wav,Folk,folk,C minor,C,minor
+228,fmak,fmak/audio/Pop/063998.wav,Pop,pop,E minor,E,minor
+229,fmak,fmak/audio/Rock/017355.wav,Rock,rock,D major,D,major
+230,fmak,fmak/audio/unknown/012491.wav,unknown,unknown genre,A# major,A#,major
+231,gtzan,gtzan/audio/jazz/jazz.00075.wav,jazz,jazz,A# major,A#,major
+232,fmak,fmak/audio/Experimental/028377.wav,Experimental,experimental,G minor,G,minor
+233,fmak,fmak/audio/Electronic/121207.wav,Electronic,electronic,C major,C,major
+234,gtzan,gtzan/audio/country/country.00052.wav,country,country,F major,F,major
+235,gtzan,gtzan/audio/reggae/reggae.00042.wav,reggae,reggae,D major,D,major
+236,fmak,fmak/audio/Hip-Hop/095911.wav,Hip-Hop,hip-hop,F minor,F,minor
+237,fmak,fmak/audio/Folk/103598.wav,Folk,folk,C# major,C#,major
+238,gtzan,gtzan/audio/pop/pop.00043.wav,pop,pop,F# major,F#,major
+239,fmak,fmak/audio/Rock/001014.wav,Rock,rock,C minor,C,minor
+240,fmak,fmak/audio/unknown/047369.wav,unknown,unknown genre,A major,A,major
+241,gtzan,gtzan/audio/jazz/jazz.00006.wav,jazz,jazz,B major,B,major
+242,fmak,fmak/audio/Experimental/026311.wav,Experimental,experimental,C major,C,major
+243,fmak,fmak/audio/Electronic/097400.wav,Electronic,electronic,E minor,E,minor
+244,gtzan,gtzan/audio/country/country.00018.wav,country,country,F major,F,major
+245,fmak,fmak/audio/Hip-Hop/098567.wav,Hip-Hop,hip-hop,F# minor,F#,minor
+246,fmak,fmak/audio/Folk/020210.wav,Folk,folk,C major,C,major
+247,fmak,fmak/audio/Pop/001844.wav,Pop,pop,A minor,A,minor
+248,gtzan,gtzan/audio/rock/rock.00089.wav,rock,rock,G major,G,major
+249,fmak,fmak/audio/unknown/012507.wav,unknown,unknown genre,A# major,A#,major
+250,fmak,fmak/audio/Experimental/065475.wav,Experimental,experimental,D major,D,major
+251,fmak,fmak/audio/Electronic/072206.wav,Electronic,electronic,D minor,D,minor
+252,gtzan,gtzan/audio/country/country.00071.wav,country,country,D major,D,major
+253,gtzan,gtzan/audio/hiphop/hiphop.00009.wav,hiphop,hip-hop,E minor,E,minor
+254,fmak,fmak/audio/Folk/097589.wav,Folk,folk,E major,E,major
+255,fmak,fmak/audio/Pop/005095.wav,Pop,pop,C major,C,major
+256,fmak,fmak/audio/Rock/051317.wav,Rock,rock,D major,D,major
+257,fmak,fmak/audio/unknown/111273.wav,unknown,unknown genre,E minor,E,minor
+258,fmak,fmak/audio/Experimental/020761.wav,Experimental,experimental,D# minor,D#,minor
+259,fmak,fmak/audio/Electronic/042742.wav,Electronic,electronic,F minor,F,minor
+260,gtzan,gtzan/audio/country/country.00098.wav,country,country,C major,C,major
+261,gtzan,gtzan/audio/hiphop/hiphop.00074.wav,hiphop,hip-hop,D minor,D,minor
+262,fmak,fmak/audio/Folk/080001.wav,Folk,folk,D major,D,major
+263,fmak,fmak/audio/Pop/064006.wav,Pop,pop,E minor,E,minor
+264,fmak,fmak/audio/Rock/027864.wav,Rock,rock,G major,G,major
+265,fmak,fmak/audio/unknown/045334.wav,unknown,unknown genre,A major,A,major
+266,fmak,fmak/audio/Experimental/074378.wav,Experimental,experimental,C major,C,major
+267,fmak,fmak/audio/Electronic/116565.wav,Electronic,electronic,G major,G,major
+268,gtzan,gtzan/audio/country/country.00031.wav,country,country,F major,F,major
+269,fmak,fmak/audio/Hip-Hop/075396.wav,Hip-Hop,hip-hop,E minor,E,minor
+270,fmak,fmak/audio/Folk/019707.wav,Folk,folk,D major,D,major
+271,fmak,fmak/audio/Pop/027550.wav,Pop,pop,E minor,E,minor
+272,fmak,fmak/audio/Rock/001534.wav,Rock,rock,E minor,E,minor
+273,fmak,fmak/audio/unknown/034501.wav,unknown,unknown genre,A# major,A#,major
+274,fmak,fmak/audio/Experimental/024866.wav,Experimental,experimental,E major,E,major
+275,fmak,fmak/audio/Electronic/066860.wav,Electronic,electronic,D minor,D,minor
+276,fmak,fmak/audio/Hip-Hop/098551.wav,Hip-Hop,hip-hop,D minor,D,minor
+277,fmak,fmak/audio/Pop/002099.wav,Pop,pop,G# major,G#,major
+278,fmak,fmak/audio/Rock/073181.wav,Rock,rock,G# major,G#,major
+279,fmak,fmak/audio/unknown/097164.wav,unknown,unknown genre,F major,F,major
+280,fmak,fmak/audio/Experimental/007390.wav,Experimental,experimental,E minor,E,minor
+281,fmak,fmak/audio/Electronic/093930.wav,Electronic,electronic,D major,D,major
+282,fmak,fmak/audio/Hip-Hop/075394.wav,Hip-Hop,hip-hop,G# minor,G#,minor
+283,fmak,fmak/audio/Pop/075692.wav,Pop,pop,D major,D,major
+284,fmak,fmak/audio/Rock/020265.wav,Rock,rock,G# major,G#,major
+285,fmak,fmak/audio/unknown/112364.wav,unknown,unknown genre,G minor,G,minor
+286,fmak,fmak/audio/Experimental/107856.wav,Experimental,experimental,F minor,F,minor
+287,fmak,fmak/audio/Electronic/048203.wav,Electronic,electronic,D minor,D,minor
+288,fmak,fmak/audio/Hip-Hop/098547.wav,Hip-Hop,hip-hop,E major,E,major
+289,gtzan,gtzan/audio/pop/pop.00073.wav,pop,pop,B minor,B,minor
+290,fmak,fmak/audio/Rock/076497.wav,Rock,rock,E minor,E,minor
+291,fmak,fmak/audio/unknown/067292.wav,unknown,unknown genre,A major,A,major
+292,fmak,fmak/audio/Experimental/103829.wav,Experimental,experimental,G minor,G,minor
+293,fmak,fmak/audio/Electronic/046514.wav,Electronic,electronic,D minor,D,minor
+294,fmak,fmak/audio/Hip-Hop/075393.wav,Hip-Hop,hip-hop,B minor,B,minor
+295,gtzan,gtzan/audio/pop/pop.00038.wav,pop,pop,C# minor,C#,minor
+296,fmak,fmak/audio/Rock/019741.wav,Rock,rock,A# minor,A#,minor
+297,fmak,fmak/audio/unknown/056506.wav,unknown,unknown genre,E minor,E,minor
+298,fmak,fmak/audio/Experimental/063934.wav,Experimental,experimental,C major,C,major
+299,fmak,fmak/audio/Electronic/066851.wav,Electronic,electronic,C# minor,C#,minor
+300,gtzan,gtzan/audio/hiphop/hiphop.00050.wav,hiphop,hip-hop,D# major,D#,major
+301,fmak,fmak/audio/Pop/051271.wav,Pop,pop,E major,E,major
+302,fmak,fmak/audio/Rock/090691.wav,Rock,rock,C minor,C,minor
+303,fmak,fmak/audio/unknown/056508.wav,unknown,unknown genre,B minor,B,minor
+304,fmak,fmak/audio/Experimental/011019.wav,Experimental,experimental,G# minor,G#,minor
+305,fmak,fmak/audio/Electronic/066881.wav,Electronic,electronic,A minor,A,minor
+306,fmak,fmak/audio/Hip-Hop/007484.wav,Hip-Hop,hip-hop,C minor,C,minor
+307,fmak,fmak/audio/Pop/075693.wav,Pop,pop,D major,D,major
+308,fmak,fmak/audio/Rock/015307.wav,Rock,rock,B minor,B,minor
+309,fmak,fmak/audio/unknown/067257.wav,unknown,unknown genre,E major,E,major
+310,fmak,fmak/audio/Electronic/045103.wav,Electronic,electronic,A# minor,A#,minor
+311,fmak,fmak/audio/Hip-Hop/075419.wav,Hip-Hop,hip-hop,B minor,B,minor
+312,fmak,fmak/audio/Pop/079736.wav,Pop,pop,E major,E,major
+313,fmak,fmak/audio/Rock/093960.wav,Rock,rock,D minor,D,minor
+314,fmak,fmak/audio/unknown/117519.wav,unknown,unknown genre,C major,C,major
+315,fmak,fmak/audio/Electronic/097401.wav,Electronic,electronic,C minor,C,minor
+316,fmak,fmak/audio/Hip-Hop/075374.wav,Hip-Hop,hip-hop,D minor,D,minor
+317,fmak,fmak/audio/Pop/063999.wav,Pop,pop,F minor,F,minor
+318,fmak,fmak/audio/Rock/051774.wav,Rock,rock,E minor,E,minor
+319,fmak,fmak/audio/unknown/043493.wav,unknown,unknown genre,E minor,E,minor
+320,fmak,fmak/audio/Electronic/096100.wav,Electronic,electronic,C minor,C,minor
+321,fmak,fmak/audio/Hip-Hop/075378.wav,Hip-Hop,hip-hop,C minor,C,minor
+322,fmak,fmak/audio/Pop/067334.wav,Pop,pop,E major,E,major
+323,fmak,fmak/audio/Rock/001526.wav,Rock,rock,A# minor,A#,minor
+324,fmak,fmak/audio/unknown/057300.wav,unknown,unknown genre,G# major,G#,major
+325,fmak,fmak/audio/Electronic/040369.wav,Electronic,electronic,F# minor,F#,minor
+326,gtzan,gtzan/audio/hiphop/hiphop.00077.wav,hiphop,hip-hop,D# major,D#,major
+327,fmak,fmak/audio/Pop/064007.wav,Pop,pop,E minor,E,minor
+328,fmak,fmak/audio/Rock/084742.wav,Rock,rock,F major,F,major
+329,fmak,fmak/audio/unknown/091601.wav,unknown,unknown genre,D major,D,major
+330,fmak,fmak/audio/Electronic/001476.wav,Electronic,electronic,G minor,G,minor
+331,gtzan,gtzan/audio/hiphop/hiphop.00089.wav,hiphop,hip-hop,C minor,C,minor
+332,gtzan,gtzan/audio/pop/pop.00022.wav,pop,pop,C minor,C,minor
+333,fmak,fmak/audio/Rock/044282.wav,Rock,rock,B minor,B,minor
+334,fmak,fmak/audio/unknown/017328.wav,unknown,unknown genre,D major,D,major
+335,fmak,fmak/audio/Electronic/099300.wav,Electronic,electronic,F major,F,major
+336,fmak,fmak/audio/Hip-Hop/098549.wav,Hip-Hop,hip-hop,A# minor,A#,minor
+337,gtzan,gtzan/audio/pop/pop.00020.wav,pop,pop,C minor,C,minor
+338,fmak,fmak/audio/Rock/000805.wav,Rock,rock,B minor,B,minor
+339,fmak,fmak/audio/unknown/111270.wav,unknown,unknown genre,B minor,B,minor
+340,fmak,fmak/audio/Electronic/093932.wav,Electronic,electronic,D major,D,major
+341,fmak,fmak/audio/Hip-Hop/075422.wav,Hip-Hop,hip-hop,G# minor,G#,minor
+342,fmak,fmak/audio/Pop/064005.wav,Pop,pop,C minor,C,minor
+343,fmak,fmak/audio/Rock/076504.wav,Rock,rock,E major,E,major
+344,fmak,fmak/audio/unknown/076244.wav,unknown,unknown genre,F# major,F#,major
+345,fmak,fmak/audio/Electronic/097685.wav,Electronic,electronic,A major,A,major
+346,fmak,fmak/audio/Hip-Hop/075372.wav,Hip-Hop,hip-hop,C# minor,C#,minor
+347,gtzan,gtzan/audio/pop/pop.00018.wav,pop,pop,G# major,G#,major
+348,fmak,fmak/audio/Rock/001451.wav,Rock,rock,A minor,A,minor
+349,fmak,fmak/audio/unknown/014286.wav,unknown,unknown genre,D# major,D#,major
+350,fmak,fmak/audio/Electronic/048204.wav,Electronic,electronic,C# minor,C#,minor
+351,fmak,fmak/audio/Hip-Hop/075387.wav,Hip-Hop,hip-hop,D# minor,D#,minor
+352,fmak,fmak/audio/Pop/079734.wav,Pop,pop,D major,D,major
+353,fmak,fmak/audio/Rock/097896.wav,Rock,rock,F major,F,major
+354,fmak,fmak/audio/unknown/098760.wav,unknown,unknown genre,A major,A,major
+355,fmak,fmak/audio/Electronic/116571.wav,Electronic,electronic,D minor,D,minor
+356,fmak,fmak/audio/Hip-Hop/075385.wav,Hip-Hop,hip-hop,F# minor,F#,minor
+357,fmak,fmak/audio/Pop/027548.wav,Pop,pop,B major,B,major
+358,fmak,fmak/audio/Rock/011954.wav,Rock,rock,D# major,D#,major
+359,fmak,fmak/audio/unknown/049642.wav,unknown,unknown genre,E minor,E,minor
+360,fmak,fmak/audio/Electronic/116570.wav,Electronic,electronic,C# minor,C#,minor
+361,fmak,fmak/audio/Hip-Hop/075746.wav,Hip-Hop,hip-hop,G# minor,G#,minor
+362,gtzan,gtzan/audio/pop/pop.00037.wav,pop,pop,C minor,C,minor
+363,fmak,fmak/audio/Rock/075901.wav,Rock,rock,C# major,C#,major
+364,fmak,fmak/audio/unknown/024274.wav,unknown,unknown genre,A major,A,major
+365,fmak,fmak/audio/Electronic/048290.wav,Electronic,electronic,D minor,D,minor
+366,gtzan,gtzan/audio/hiphop/hiphop.00014.wav,hiphop,hip-hop,G# minor,G#,minor
+367,fmak,fmak/audio/Pop/108457.wav,Pop,pop,B major,B,major
+368,fmak,fmak/audio/Rock/042434.wav,Rock,rock,A minor,A,minor
+369,fmak,fmak/audio/unknown/083272.wav,unknown,unknown genre,F# major,F#,major

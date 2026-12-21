@@ -1,0 +1,6 @@
+order,source,wav,genre,group,reference,volume,lufs,where,log_file,started_at,live_status,live_found,live_relation,live_p,live_votes,live_confident,offline_found,offline_relation,offline_p,offline_confident
+1,fmak,fmak/audio/Electronic/042748.wav,Electronic,electronic,A minor,82,-18.0,"watch on tripod, 50 cm from laptop speakers",musikey-20261221-095205.tsv,2026-12-21 09:52:03,ok,F major,other,0.312,2,0,D minor,fifth,0.460,1
+2,gtzan,gtzan/audio/country/country.00078.wav,country,country,A major,82,-18.0,"watch on tripod, 50 cm from laptop speakers",musikey-20261221-095239.tsv,2026-12-21 09:52:38,ok,B minor,other,0.746,1,1,F♯ minor,relative,0.293,0
+3,fmak,fmak/audio/Instrumental/051776.wav,Instrumental,instrumental,D major,82,-18.0,"watch on tripod, 50 cm from laptop speakers",musikey-20261221-095314.tsv,2026-12-21 09:53:12,ok,F♯ minor,other,0.430,1,1,D major,exact,0.684,1
+4,gtzan,gtzan/audio/reggae/reggae.00018.wav,reggae,reggae,A minor,82,-18.0,"watch on tripod, 50 cm from laptop speakers",musikey-20261221-095348.tsv,2026-12-21 09:53:47,ok,D minor,fifth,0.444,0,1,A minor,exact,0.727,1
+5,fmak,fmak/audio/Hip-Hop/098553.wav,Hip-Hop,hip-hop,D minor,82,-18.0,"watch on tripod, 50 cm from laptop speakers",musikey-20261221-095423.tsv,2026-12-21 09:54:22,ok,D minor,exact,0.334,2,0,D minor,exact,0.432,1
