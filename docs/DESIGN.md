@@ -371,3 +371,7 @@ the watch rows read `watch_results.csv` and say "pending" until it exists.
 
 **Watch test setup (photo `assets/test_setup_closeup.JPG`):** the watch sits on a tripod, on its charger, 50 cm from the point where the laptop's display and keyboard
 meet, roughly where it was held for the earlier hand-held tests. Use `--where "watch on tripod, 50 cm from laptop speakers"`. Keep the laptop lid open.
+
+## Test documentation
+
+All test results, with conditions, numbers and how to reproduce them, are in `docs/test_results/` (start with its `README.md`).

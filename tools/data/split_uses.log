@@ -6,3 +6,4 @@
 2026-12-18T02:28:39	split=test	train_fmak --final (2nd GTZAN test use)
 2026-12-18T21:54:33	split=fmak-test	final_mlp (2nd use)
 2026-12-18T21:54:33	split=test	final_mlp (3rd GTZAN test use)
+2026-12-23T22:01:34	split=test+fmak-test	watch_batch run (measurement only, no tuning; 4th GTZAN test use, 3rd FMAK test use)
