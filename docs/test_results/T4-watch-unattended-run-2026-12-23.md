@@ -51,7 +51,7 @@ Regenerate the numbers with `python tools/analyze_watch_run.py`.
 
 Counting only the 348 clips that produced an estimate, the watch has exact 41% and score 0.516 (the runner's own end-of-run summary prints these), against 57% and 0.664 for the same 348 clips as File.
 
-The loss against the file is large and not noise: paired score difference **-0.173** (z -7.5, 368 clips). Among the 348 clips with an estimate, 115 were exact on both paths, 27 only on the watch, 82 only from the file and 124 on neither
+The loss against the file is large and not noise (the clips are not fully independent: 252 FMAK clips come from 114 artists, one artist has 27 clips; clustering by artist leaves z at -7.7, see the README): paired score difference **-0.173** (z -7.5, 368 clips). Among the 348 clips with an estimate, 115 were exact on both paths, 27 only on the watch, 82 only from the file and 124 on neither
 (McNemar chi-squared 26.8). The watch and the file found the **same key on 164 of the 348** clips.
 
 ### By genre

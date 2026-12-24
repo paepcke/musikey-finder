@@ -24,6 +24,23 @@ Every result names the condition it was measured under. The same names are used 
 - **Simulator.** A speaker plays the music, the Mac's microphone picks it up, the Xcode watch simulator listens through it.
 - **Watch.** A speaker plays the music and the microphone of the real Apple Watch SE 3 picks it up. Distances and levels are given per test.
 
+## Where the clips come from, and how independent they are
+
+The held-out test clips (T1 offline, T4 on the watch) come from two public collections. Only test-split clips were used; the splits are fixed (see below).
+
+| Source | Clips in T4 | Labels | Grouping |
+|---|---|---|---|
+| GTZAN test split | 116 | gold key labels where annotators agreed (key families for some classical clips, see T1) | Ten genres, 30 s excerpts. GTZAN has **no artist identifiers** in our files, and the collection is known to contain several excerpts of the same artist; how many fall in the test split was not checked. |
+| FMAK test split (FMA tracks with key annotations) | 252 | single-annotator key labels | Split **by artist**: an artist is entirely in train, validation or test, so no test artist was seen in training. |
+
+The 252 FMAK clips in T4 come from **114 artists**. 47 of those artists contribute more than one clip (185 clips between them), and the largest artist alone contributes 27 clips (11% of the FMAK clips). Artists tend to reuse keys, so
+clips by one artist are not fully independent measurements. The T4 plan caps the clips per genre (40) but not per artist.
+
+What this does to the numbers (computed 2026-12-24 for the paired watch-minus-file score difference of T4):
+treating all 368 clips as independent gives z -7.5. Treating the FMAK clips of one artist as one cluster (and each GTZAN clip as its own cluster, which is optimistic because GTZAN artists are unknown)
+gives the same mean difference (-0.173) and z -7.7, so the loss of the watch path against the file does not depend on this. The genre table of T4 and the 95% intervals do not account for clustering and are somewhat too narrow, most for genres dominated by a few artists.
+Capping the plan per artist is a design change worth making for any new run.
+
 ## What an outcome means
 
 Each answer is sorted into one group. For a song whose true key is G major:
