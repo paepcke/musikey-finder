@@ -14,6 +14,7 @@ pulled from one place.
 | T3 | **Real watch**, by hand, plus the preflight checks of the unattended runner | 2026-12-18 to 12-23 | 2 Minuet sessions, 5 checks | Right at 20-30 cm, wrong or silent at more than 1 m; the same clip gave three different keys in four checks (D minor, C major, F major, C major) | [T3](T3-real-watch-hand-tests-and-checks.md) |
 | T4 | **Real watch**, unattended run on held-out test clips | 2026-12-21 (5-clip pilot), 2026-12-23 (main run) | 368 clips, 15 genre groups | Watch: exact 39%, score 0.49. Same clips from the clean file: exact 56%, score 0.66 | [T4](T4-watch-unattended-run-2026-12-23.md) |
 | T5 | Concert, choir and band, Christmas music, real watch | 2026-12-20 | 27 sessions, no reference keys | Not scored: no reference keys yet | [T5](T5-concert-2026-12-20.md) |
+| T6 | **iPhone recording** of the T4 playback, scored offline with the app's model | 2026-12-25 | the same 368 clips | iPhone recording: exact 49%, score 0.60 (watch 0.49, clean file 0.66): about one third of the watch's loss is speaker and room, two thirds the watch itself | [T6](T6-phone-recording-2026-12-25.md) |
 
 ## Conditions
 

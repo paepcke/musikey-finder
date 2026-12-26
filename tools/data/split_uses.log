@@ -7,3 +7,4 @@
 2026-12-18T21:54:33	split=fmak-test	final_mlp (2nd use)
 2026-12-18T21:54:33	split=test	final_mlp (3rd GTZAN test use)
 2026-12-23T22:01:34	split=test+fmak-test	watch_batch run (measurement only, no tuning; 4th GTZAN test use, 3rd FMAK test use)
+2026-12-26T00:00:00	split=test+fmak-test	phone recording of the T4 clips, scored offline (measurement only, no tuning; 5th GTZAN test use, 4th FMAK test use)

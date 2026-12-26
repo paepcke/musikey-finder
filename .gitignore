@@ -90,3 +90,6 @@ tools/data/features_shards/
 tools/data/features.npz
 tools/data/feature_cv_base.npy
 tools/data/watch_clips/
+
+# Phone recording of the T4 playback (818 MB; keep out of git)
+tools/data/phone_recording/overnight.m4a
