@@ -23,7 +23,12 @@ final class KeyFinderModel {
         if phase == .listening { stop() } else { await start() }
     }
 
+    private var isStarting = false
+
     func start() async {
+        guard !isStarting, phase != .listening else { return }
+        isStarting = true
+        defer { isStarting = false }
         guard await AVAudioApplication.requestRecordPermission() else {
             phase = .denied
             return
@@ -33,9 +38,9 @@ final class KeyFinderModel {
         errorMessage = nil
         summaryLines = []
         do {
-            try pipeline.start { [weak self] estimate, seconds in
-                // Called on the analysis queue: hop to the main actor.
-                Task { @MainActor in self?.apply(estimate, seconds) }
+            // Called on the analysis queue: hop to the main actor.
+            try await pipeline.start { [weak self] estimate, seconds in
+                Task { @MainActor [weak self] in self?.apply(estimate, seconds) }
             }
             log = SessionLog()
             phase = .listening

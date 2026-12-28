@@ -98,6 +98,10 @@ struct ContentView: View {
                 .font(.title3)
                 .foregroundStyle(.secondary)
         }
+        CircleOfFifthsView(best: model.estimate?.best,
+                           runnerUp: model.estimate?.runnerUp,
+                           isConfident: model.estimate?.isConfident ?? true)
+            .frame(width: 240, height: 240)
     }
 }
 

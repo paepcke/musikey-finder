@@ -4,6 +4,38 @@ struct ContentView: View {
     @State private var model = KeyFinderModel()
 
     var body: some View {
+        // Two vertical pages (Digital Crown or swipe): the result, then the circle of fifths with the answer marked.
+        TabView {
+            resultPage
+            circlePage
+        }
+        .tabViewStyle(.verticalPage)
+        .onDisappear { model.stop() }
+        .task {
+            // Test hook: `xcrun simctl launch <udid> <bundle id> -autolisten` starts listening without a tap.
+            if ProcessInfo.processInfo.arguments.contains("-autolisten"), model.phase == .idle {
+                await model.start()
+            }
+        }
+    }
+
+    private var circlePage: some View {
+        VStack(spacing: 4) {
+            CircleOfFifthsView(best: model.estimate?.best,
+                               runnerUp: model.estimate?.runnerUp,
+                               isConfident: model.estimate?.isConfident ?? true)
+            if let estimate = model.estimate {
+                Text("\(estimate.best.name), or \(estimate.runnerUp.name)")
+                    .font(.caption2)
+                    .foregroundStyle(.secondary)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+            }
+        }
+        .padding(.horizontal, 4)
+    }
+
+    private var resultPage: some View {
         ScrollView {
             VStack(spacing: 6) {
                 switch model.phase {
@@ -34,13 +66,6 @@ struct ContentView: View {
                 }
             }
             .padding(.horizontal)
-        }
-        .onDisappear { model.stop() }
-        .task {
-            // Test hook: `xcrun simctl launch <udid> <bundle id> -autolisten` starts listening without a tap.
-            if ProcessInfo.processInfo.arguments.contains("-autolisten"), model.phase == .idle {
-                await model.start()
-            }
         }
     }
 
