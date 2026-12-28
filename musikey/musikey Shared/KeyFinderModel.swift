@@ -50,6 +50,16 @@ final class KeyFinderModel {
         }
     }
 
+    /// Throw away the current session (if any) and listen again from zero.
+    func restart() async {
+        if phase == .listening {
+            stop()
+            // The session is deactivated asynchronously; give that a moment before activating it again.
+            try? await Task.sleep(for: .milliseconds(300))
+        }
+        await start()
+    }
+
     func stop() {
         guard phase == .listening else { return }
         pipeline.stop()

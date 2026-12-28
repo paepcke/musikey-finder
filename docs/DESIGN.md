@@ -187,6 +187,10 @@ the `musikey Watch App` scheme. Logs come back through Device Hub or Xcode > ins
 > 7. The laptop shows a pairing number and the watch shows a number pad. Enter the number.
 >
 > These variations were tested and do **not** matter: laptop Wi-Fi off, iPhone Wi-Fi on, watch passcode set or not set.
+>
+> **2026-12-28 exception:** pairing the watch again, after the iPhone target was added, failed with the iPhone's Bluetooth off
+> (the watch showed a wait cursor and the Mac showed no number) until **sparky's Wi-Fi was turned off as well**. So if step 7 does not
+> show a number, turn the Mac's Wi-Fi off too. Not tested: whether the Mac's Wi-Fi off alone is enough.
 > Only the iPhone's Bluetooth matters. Under these conditions pairing is reliable and Device Hub shows a pairing number.
 > If Developer Mode is not turned on yet on the watch, see "Turning on Developer mode in the watch" in `~/WORKSTAT/notes.txt`
 > (Settings > Privacy & Security > Developer Mode > On, confirm the restart, confirm "turn on" again after the reboot).

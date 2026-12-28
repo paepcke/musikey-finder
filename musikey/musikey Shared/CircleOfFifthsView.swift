@@ -50,8 +50,8 @@ struct CircleOfFifthsView: View {
             let runnerSlot = runnerUp.map(Self.slot)
 
             for ring in 0..<2 {
-                let outer = ring == 0 ? radius : radius * 0.62
-                let inner = ring == 0 ? radius * 0.64 : radius * 0.26
+                let outer = ring == 0 ? radius : radius * 0.64
+                let inner = ring == 0 ? radius * 0.66 : radius * 0.40
                 let labelRadius = (outer + inner) / 2
                 for index in 0..<12 {
                     let path = Self.segment(center: center, inner: inner, outer: outer, index: index)
