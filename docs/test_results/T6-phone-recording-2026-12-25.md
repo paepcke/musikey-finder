@@ -29,7 +29,7 @@ Paired differences in score (same clips; z from the paired differences, clustere
 |---|---|---|
 | iPhone recording minus file | -0.058 | -3.0 |
 | watch minus iPhone recording | -0.115 | -4.9 |
-| watch minus file (T4) | -0.173 | -7.7 |
+| watch minus file (T4) | -0.173 | -7.4 |
 
 So of the 0.17 the watch path loses against the clean file, about one third is already lost between the speaker and a good microphone (speaker, room, level) and about two thirds are lost between that microphone and the watch.
 Exact answers: 63 clips are exact on the phone recording and not on the watch, 24 the other way round (McNemar chi-squared 16.6); against the file, 28 clips are exact only on the phone recording and 54 only from the file (chi-squared 7.6).

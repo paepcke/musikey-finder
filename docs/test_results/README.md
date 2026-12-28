@@ -29,17 +29,17 @@ Every result names the condition it was measured under. The same names are used 
 
 The held-out test clips (T1 offline, T4 on the watch) come from two public collections. Only test-split clips were used; the splits are fixed (see below).
 
-| Source | Clips in T4 | Labels | Grouping |
+| Source | Clips in T4 | Labels | Artists |
 |---|---|---|---|
-| GTZAN test split | 116 | gold key labels where annotators agreed (key families for some classical clips, see T1) | Ten genres, 30 s excerpts. GTZAN has **no artist identifiers** in our files, and the collection is known to contain several excerpts of the same artist; how many fall in the test split was not checked. |
-| FMAK test split (FMA tracks with key annotations) | 252 | single-annotator key labels | Split **by artist**: an artist is entirely in train, validation or test, so no test artist was seen in training. |
+| GTZAN test split | 116 | gold key labels where annotators agreed (key families for some classical clips, see T1) | 70 artists. GTZAN itself has no artist field; names come from `tools/data/gtzan_artists.csv`, built on 2026-12-27 from B. L. Sturm's GTZAN index (107 of the 116 clips) and Shazam fingerprint matches (8 clips) as bundled in GTZAN-Bind; one country clip has no artist on record. Name spellings were only normalised (case, "The"), so a few artists may be counted twice. |
+| FMAK test split (FMA tracks with key annotations) | 252 | single-annotator key labels | 114 artists. The split is **by artist**: an artist is entirely in train, validation or test, so no test artist was seen in training. (This does not hold for GTZAN, which was split by track.) |
 
-The 252 FMAK clips in T4 come from **114 artists**. 47 of those artists contribute more than one clip (185 clips between them), and the largest artist alone contributes 27 clips (11% of the FMAK clips). Artists tend to reuse keys, so
+Altogether the 368 clips come from **184 artists** (plus the one unmatched clip). 47 FMAK artists contribute more than one clip (185 clips between them); the largest artist alone contributes 27 clips (11% of all clips), 25 of them in hip-hop, where 33 FMAK clips come from only 5 artists. Artists tend to reuse keys, so
 clips by one artist are not fully independent measurements. The T4 plan caps the clips per genre (40) but not per artist.
 
-What this does to the numbers (computed 2026-12-24 for the paired watch-minus-file score difference of T4):
-treating all 368 clips as independent gives z -7.5. Treating the FMAK clips of one artist as one cluster (and each GTZAN clip as its own cluster, which is optimistic because GTZAN artists are unknown)
-gives the same mean difference (-0.173) and z -7.7, so the loss of the watch path against the file does not depend on this. The genre table of T4 and the 95% intervals do not account for clustering and are somewhat too narrow, most for genres dominated by a few artists.
+What this does to the numbers (computed 2026-12-27 for the paired watch-minus-file score difference of T4):
+treating all 368 clips as independent gives z -7.5. Treating the clips of one artist as one cluster (185 clusters, the unmatched clip on its own)
+gives the same mean difference (-0.173) and z -7.4, so the loss of the watch path against the file does not depend on this. The genre table of T4 and the 95% intervals do not account for clustering and are somewhat too narrow, most for genres dominated by a few artists (hip-hop, international).
 Capping the plan per artist is a design change worth making for any new run.
 
 ## What an outcome means
