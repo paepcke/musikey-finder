@@ -15,6 +15,7 @@ pulled from one place.
 | T4 | **Real watch**, unattended run on held-out test clips | 2026-12-21 (5-clip pilot), 2026-12-23 (main run) | 368 clips, 15 genre groups | Watch: exact 39%, score 0.49. Same clips from the clean file: exact 56%, score 0.66 | [T4](T4-watch-unattended-run-2026-12-23.md) |
 | T5 | Concert, choir and band, Christmas music, real watch | 2026-12-20 | 27 sessions, no reference keys | Not scored: no reference keys yet | [T5](T5-concert-2026-12-20.md) |
 | T6 | **iPhone recording** of the T4 playback, scored offline with the app's model | 2026-12-25 | the same 368 clips | iPhone recording: exact 49%, score 0.60 (watch 0.49, clean file 0.66): about one third of the watch's loss is speaker and room, two thirds the watch itself | [T6](T6-phone-recording-2026-12-25.md) |
+| T7 | **iPhone app, live**, on the T4 clips | 2026-12-27/28 | the same 368 clips | iPhone app: exact 48%, score 0.59 (iPhone recording 0.60, watch 0.49, clean file 0.66): the live app adds nothing measurable to the recording, so the watch's extra loss is in the watch's own capture path | [T7](T7-iphone-app-live-2026-12-27.md) |
 
 ## Conditions
 
@@ -24,6 +25,8 @@ Every result names the condition it was measured under. The same names are used 
   loudspeaker, no microphone.
 - **Simulator.** A speaker plays the music, the Mac's microphone picks it up, the Xcode watch simulator listens through it.
 - **Watch.** A speaker plays the music and the microphone of the real Apple Watch SE 3 picks it up. Distances and levels are given per test.
+- **Phone recording.** A speaker plays the music, an iPhone records it (Voice Memos, lossless), and the recording is analysed afterwards (T6).
+- **Phone app.** A speaker plays the music and the Musikey iPhone app listens live with the iPhone's microphone (T7).
 
 ## Where the clips come from, and how independent they are
 

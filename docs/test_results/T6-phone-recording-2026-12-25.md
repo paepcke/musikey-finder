@@ -51,6 +51,6 @@ Other observations:
 
 ## Open questions
 
-1. A live iPhone test-harness app on the same plan, to measure what the iOS audio session adds or removes (the original plan).
+1. A live iPhone app on the same plan, to measure what the iOS audio session adds or removes (the original plan). Done: see [T7](T7-iphone-app-live-2026-12-27.md); the live app matches the recording.
 2. A recording with the watch placed next to the phone (watch app live, phone recording) at the same time, to remove the night-to-night differences.
 3. Another speaker (external, flatter bass) and the same phone recording, to measure how much of the remaining 0.06 is the laptop speaker.

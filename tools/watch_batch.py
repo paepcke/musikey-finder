@@ -9,6 +9,13 @@ Run on sparky, from the repository root, with the conda env active. Plug sparky 
     tools/watch_batch.py status                    # how far the run got
     tools/watch_batch.py collect                   # pull the logs, pair them with the clips, score (run does this too)
 
+The same script runs the iPhone app: put `--platform iphone` before the command, e.g.
+    tools/watch_batch.py --platform iphone check --lufs -18 --where "iPhone on stand, 50 cm from laptop speakers"
+    tools/watch_batch.py --platform iphone run --lufs -18 --hours 5 --where "..."
+It uses the same clip plan and writes iphone_run.csv / iphone_run.log / iphone_logs/ / iphone_results.csv beside the watch files.
+On the IPHONE: connect it to sparky by cable and charge it; Settings > Display & Brightness > Auto-Lock > Never; unlock it and leave it
+unlocked (devicectl cannot launch an app on a locked phone); Low Power Mode and Focus/Do Not Disturb on; automatic date and time.
+
 What `run` does for every clip:
   1. Measures the clip's loudness (ffmpeg, EBU R128) and applies a fixed gain so every clip plays at the same
      loudness (--lufs, default -14, a typical streamed song). The result is cached in tools/data/watch_clips/.
@@ -61,6 +68,7 @@ RESULTS = DATA / "watch_results.csv"
 CLIPS = DATA / "watch_clips"
 FMAK = REPO / "test_music" / "fmak"
 BUNDLE = "com.dresl.musikey.watchkitapp"
+DEVICE_WORD = "Watch"          # which devicectl line to look for; --platform iphone changes it
 
 PCOLS = ["order", "source", "wav", "genre", "group", "reference", "tonic", "mode"]
 RCOLS = ["order", "started_at", "started_epoch", "status", "volume", "lufs", "clip_loudness_in"]
@@ -144,23 +152,33 @@ def keep_awake(keep_display=False):
 
 # ------------------------------------------------------------------------------------------------ the watch side
 def watch_device(explicit=None):
-    """The UDID of the connected physical Apple Watch."""
+    """The UDID of the connected physical Apple Watch (or iPhone with --platform iphone)."""
     if explicit:
         return explicit
+    what = "Apple Watch" if DEVICE_WORD == "Watch" else "iPhone"
     r = sh("xcrun", "devicectl", "list", "devices")
     found = []
     for line in r.stdout.splitlines():
-        if "Watch" in line and "physical" in line and UDID_RE.search(line):
+        if DEVICE_WORD in line and UDID_RE.search(line) and (DEVICE_WORD != "Watch" or "physical" in line):
             found.append((UDID_RE.search(line).group(0), line.strip()))
     if not found:
-        sys.exit("No physical Apple Watch in `xcrun devicectl list devices`. Wake the watch, unlock it, keep the iPhone "
-                 "nearby and connected, and check Device Hub (Product > Destination > Manage Devices).")
+        sys.exit(f"No physical {what} in `xcrun devicectl list devices`. Unlock it, connect it, "
+                 "and check Device Hub (Product > Destination > Manage Devices).")
     if len(found) > 1:
-        sys.exit("Several physical watches listed; pass --device:\n  " + "\n  ".join(l for _, l in found))
+        sys.exit(f"Several physical devices match {DEVICE_WORD}; pass --device:\n  " + "\n  ".join(l for _, l in found))
     udid, line = found[0]
     if "connected" not in line and "available" not in line:
-        sys.exit(f"The watch is listed but not connected:\n  {line}")
+        sys.exit(f"The {what} is listed but not connected:\n  {line}")
     return udid
+
+
+def use_platform(name):
+    """Point the run at the iPhone app instead of the watch app: other bundle, device, and output files."""
+    global BUNDLE, DEVICE_WORD, PULLED, RESULTS, RUNLOG, RUNTXT
+    if name == "iphone":
+        BUNDLE, DEVICE_WORD = "com.dresl.musikey", "iPhone"
+        PULLED, RESULTS = DATA / "iphone_logs", DATA / "iphone_results.csv"
+        RUNLOG, RUNTXT = DATA / "iphone_run.csv", DATA / "iphone_run.log"
 
 
 def launch_app(udid, bundle):
@@ -479,7 +497,9 @@ def cmd_run(a):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--device", help="watch UDID (default: the connected physical Apple Watch)")
+    ap.add_argument("--device", help="device UDID (default: the connected physical Apple Watch, or iPhone with --platform iphone)")
+    ap.add_argument("--platform", choices=["watch", "iphone"], default="watch",
+                    help="which app to test (default watch); give it before the command")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     def common(p):
@@ -513,6 +533,7 @@ def main():
     cl.add_argument("--where", default="")
     cl.set_defaults(fn=cmd_collect)
     a = ap.parse_args()
+    use_platform(a.platform)
     a.fn(a)
 
 

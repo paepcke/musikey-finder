@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
-"""Build the Musikey web page (web/musikey/index.html) and its data (web/musikey/results.json).
+"""Build the numbers of the Musikey web page (web/musikey/index.html) from the test results.
 
 Run from the repository root with the conda env active:
 
-    python tools/build_web.py
+    python tools/build_web.py                 # writes web/musikey/results.json and tools/data/web_table.html (the table only)
+    python tools/build_web.py --splice-table  # also replaces the performance table inside the existing index.html
+    python tools/build_web.py --page          # writes a complete NEW index.html: this overwrites hand edits of the prose!
 
+index.html is now edited by hand; only its performance table (the first table in the file) comes from this script.
 The page is one static HTML file with inline CSS and no scripts, so it can be copied to any web server.
 Numbers come from held-out test clips only (clips the model never trained on):
-  * Three conditions on the SAME sampled clips (the T4 plan, tools/data/watch_plan.csv):
-      "File"  : the clean-file analysis of those clips (columns offline_* of tools/data/watch_results.csv),
-      "Phone" : an iPhone recording of the speaker playback, analysed offline (tools/data/phone_recording/phone_results.csv),
-      "Watch" : the live watch app (columns live_* of tools/data/watch_results.csv, written by tools/watch_batch.py).
+  * Four conditions on the SAME sampled clips (the T4 plan, tools/data/watch_plan.csv):
+      "File"            : the clean-file analysis of those clips (columns offline_* of tools/data/watch_results.csv),
+      "Phone recording" : an iPhone recording of the speaker playback, analysed offline (tools/data/phone_recording/phone_results.csv),
+      "Phone app"       : the live iPhone app (columns live_* of tools/data/iphone_results.csv, from tools/watch_batch.py --platform iphone),
+      "Watch"           : the live watch app (columns live_* of tools/data/watch_results.csv, written by tools/watch_batch.py).
     A condition whose data file is missing shows "pending".
   * The larger File-only evaluation (all held-out test clips; tools/data/gtzan_eval.csv, fmak_eval_mlp.csv) is quoted in the text.
 """
@@ -68,11 +72,14 @@ def offline_clips():
     return out
 
 
+CONDITIONS = ("File", "Phone recording", "Phone app", "Watch")
+
+
 def sample_conditions():
     """{condition: [(group, relation, confident)]} on the sampled clips; a missing condition is None."""
     res = read_csv(DATA / "watch_results.csv")
     if not res:
-        return {"File": None, "Phone": None, "Watch": None}
+        return {k: None for k in CONDITIONS}
     file_items = [(r["group"], r["offline_relation"], r["offline_confident"] == "1") for r in res]
     watch_items = []
     for r in res:
@@ -82,7 +89,10 @@ def sample_conditions():
             watch_items.append((r["group"], "none", False))      # no estimate or no log: no answer
     ph = read_csv(DATA / "phone_recording" / "phone_results.csv")
     phone_items = [(r["group"], r["0_20_relation"] or "none", r["0_20_confident"] == "1") for r in ph] if ph else None
-    return {"File": file_items, "Phone": phone_items, "Watch": watch_items}
+    ip = read_csv(DATA / "iphone_results.csv")
+    app_items = [(r["group"], r["live_relation"] if r["live_status"] == "ok" else "none", r["live_confident"] == "1")
+                 for r in ip] if ip else None
+    return {"File": file_items, "Phone recording": phone_items, "Phone app": app_items, "Watch": watch_items}
 
 
 def display_percents(counts, n):
@@ -139,9 +149,9 @@ def exact_cell(t):
             f'<small>{100 * lo:.0f}–{100 * hi:.0f}</small>')
 
 
-CLASS = {"File": "", "Phone": "mid", "Watch": "alt"}
-TIP = {"File": "analysis of the clean file", "Phone": "iPhone recording of the speaker, analysed afterwards",
-       "Watch": "the watch app, listening live"}
+CLASS = {"File": "", "Phone recording": "mid", "Phone app": "alt2", "Watch": "alt"}
+TIP = {"File": "analysis of the clean file", "Phone recording": "iPhone recording of the speaker, analysed afterwards",
+       "Phone app": "the iPhone app, listening live", "Watch": "the watch app, listening live"}
 
 
 def row_html(genre, cond, t, first, span):
@@ -176,8 +186,8 @@ def table_html(rows):
     genres = sorted((g for g in ref if g != "all genres"), key=lambda g: -ref[g]["n"])
     body = []
     for gname in ["all genres"] + genres:
-        for i, cond in enumerate(("File", "Phone", "Watch")):
-            body.append(row_html(gname, cond, rows[cond].get(gname) if rows[cond] else None, i == 0, 3))
+        for i, cond in enumerate(CONDITIONS):
+            body.append(row_html(gname, cond, rows[cond].get(gname) if rows[cond] else None, i == 0, len(CONDITIONS)))
     return f'<div class="scroll"><table>{HEAD}<tbody>{"".join(body)}</tbody></table></div>'
 
 
@@ -208,6 +218,8 @@ td.sum{background:#f7f6fd}td.few{color:#b45309}
 tr.mid td{background:#fbfaff}tr.mid td.sum{background:#f3f1fc}
 tr.alt td{background:#f4f2fd}tr.alt td.sum{background:#ece9fa}
 tr.alt td.cond,tr.alt td.ex{color:#2a1f8f;font-weight:600}
+tr.alt2 td{background:#f0eefb}tr.alt2 td.sum{background:#e8e5f8}
+tr.alt2 td.cond,tr.alt2 td.ex{color:#2a1f8f;font-weight:600}
 td.pending{text-align:center;color:var(--muted);font-style:italic}
 .notes li{margin:.4rem 0}
 figure.side{float:right;width:19rem;margin:.3rem 0 1rem 1.6rem}
@@ -220,7 +232,7 @@ code{font-size:.9em;background:var(--tint);padding:.05rem .3rem;border-radius:4p
 
 
 def page(rows, full, generated, counts_line, src):
-    f, ph, w = (rows[k]["all genres"] if rows[k] else None for k in ("File", "Phone", "Watch"))
+    f, ph, w = (rows[k]["all genres"] if rows[k] else None for k in ("File", "Phone recording", "Watch"))
     n = f["n"]
     summary = (f"Across all genres, the file analysis finds the exact key for <b>{f['disp']['exact']}%</b> of the {n} clips, "
                f"the phone recording for <b>{ph['disp']['exact']}%</b> and the watch for <b>{w['disp']['exact']}%</b>. "
@@ -315,7 +327,21 @@ may do better or worse than shown.</li>
 """
 
 
+def splice_table(table):
+    """Replace the first <div class="scroll"><table>...</table></div> of index.html (the performance table)."""
+    path = OUT / "index.html"
+    text = path.read_text(encoding="utf-8")
+    start = text.index('<div class="scroll"><table>')
+    end = text.index("</table></div>", start) + len("</table></div>")
+    path.write_text(text[:start] + table + text[end:], encoding="utf-8")
+
+
 def main():
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--page", action="store_true", help="write a complete new index.html (overwrites hand edits)")
+    ap.add_argument("--splice-table", action="store_true", help="replace the performance table inside the existing index.html")
+    args = ap.parse_args()
     off = offline_clips()
     if not off:
         raise SystemExit("No offline evaluation data found in tools/data.")
@@ -329,11 +355,17 @@ def main():
     generated = dt.date.today().strftime("%B %-d, %Y")
     counts_line = f"{full['all genres']['n']} for the file-only evaluation, {len(res)} for the three experiments"
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "index.html").write_text(page(rows, full, generated, counts_line, src), encoding="utf-8")
+    table = table_html(rows)
+    (DATA / "web_table.html").write_text(table, encoding="utf-8")
+    if args.page:
+        (OUT / "index.html").write_text(page(rows, full, generated, counts_line, src), encoding="utf-8")
+    if args.splice_table:
+        splice_table(table)
     (OUT / "results.json").write_text(json.dumps({"generated": generated, "file_all_test_clips": full, **{k.lower(): v for k, v in rows.items()}},
                                                  indent=1, ensure_ascii=False), encoding="utf-8")
-    print(f"wrote {OUT / 'index.html'}")
-    for k in ("File", "Phone", "Watch"):
+    print("wrote", OUT / "results.json", DATA / "web_table.html",
+          *(["and a new index.html"] if args.page else []), *(["; table spliced into index.html"] if args.splice_table else []))
+    for k in CONDITIONS:
         t = rows[k]["all genres"] if rows[k] else None
         if t:
             print(f"  {k:6s} n={t['n']} exact {t['exact'] / t['n']:.1%} MIREX {t['mirex']:.3f}")
