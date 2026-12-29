@@ -3,6 +3,7 @@ import SwiftUI
 /// The circle of fifths, drawn so that it can show where the app's answer sits.
 /// Outer ring: the 12 major keys, a fifth apart going clockwise from C at the top.
 /// Inner ring: the 12 minor keys, each placed next to the major key that shares its notes.
+    /// Minor keys are labeled in lowercase (a, e, c♯ ...), as on the usual circle of fifths, so an inner "e" is never mistaken for an outer "E".
 /// Filled: the answer (orange when the app is unsure). The runner-up gets the same color, at the intensity of its probability
 /// divided by the answer's (at least 0.10), so a runner-up far behind is barely visible. Nothing else is colored:
 /// every highlighted cell is something the app reported.
@@ -19,7 +20,7 @@ struct CircleOfFifthsView: View {
 
     nonisolated private static func label(ring: Int, index: Int) -> String {
         let majorTonic = (index * 7) % 12
-        return ring == 0 ? KeyDetector.majorNames[majorTonic] : KeyDetector.minorNames[(majorTonic + 9) % 12]
+        return ring == 0 ? KeyDetector.majorNames[majorTonic] : KeyDetector.minorNames[(majorTonic + 9) % 12].lowercased()
     }
 
     /// One ring segment as a polygon (avoids the flipped-axis confusion of arc directions).

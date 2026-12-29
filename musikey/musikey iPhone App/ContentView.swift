@@ -1,7 +1,8 @@
 import SwiftUI
 import UIKit
 
-/// One screen: a big key name, a progress bar while listening, and a Listen/Stop button.
+/// One screen: a big key name, the circle of fifths with a countdown in its middle, and a Listen/Stop button.
+/// Tapping the middle of the circle starts a new listening round from zero, as on the watch.
 /// The analysis (KeyFinderModel, KeyPipeline, ...) is the same code the watch app runs.
 struct ContentView: View {
     @State private var model = KeyFinderModel()
@@ -31,11 +32,6 @@ struct ContentView: View {
                     .multilineTextAlignment(.center)
             default:
                 resultView
-            }
-
-            if model.phase == .listening {
-                ProgressView(value: min(model.secondsHeard / KeyFinderModel.listenSeconds, 1))
-                    .frame(maxWidth: 320)
             }
 
             Button {
@@ -98,10 +94,56 @@ struct ContentView: View {
                 .font(.title3)
                 .foregroundStyle(.secondary)
         }
-        CircleOfFifthsView(best: model.estimate?.best,
-                           runnerUp: model.estimate?.runnerUp,
-                           isConfident: model.estimate?.isConfident ?? true)
-            .frame(width: 240, height: 240)
+        let side: CGFloat = 240
+        ZStack {
+            CircleOfFifthsView(best: model.estimate?.best,
+                               runnerUp: model.estimate?.runnerUp,
+                               isConfident: model.estimate?.isConfident ?? true)
+            Button {
+                Task { await model.restart() }
+            } label: {
+                centerLabel(side: side)
+                    .frame(width: side * 0.4, height: side * 0.4)
+                    .contentShape(Circle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel(model.phase == .listening ? "Listen again from the start" : "Listen")
+        }
+        .frame(width: side, height: side)
+    }
+
+    /// The middle of the circle: a countdown ring while listening, the answer's tonic when finished, a microphone otherwise.
+    @ViewBuilder
+    private func centerLabel(side: CGFloat) -> some View {
+        switch model.phase {
+        case .listening:
+            let heard = min(model.secondsHeard / KeyFinderModel.listenSeconds, 1)
+            let remaining = max(0, Int((KeyFinderModel.listenSeconds - model.secondsHeard).rounded(.up)))
+            ZStack {
+                Circle().stroke(Color.secondary.opacity(0.3), lineWidth: 4)
+                Circle().trim(from: 0, to: heard)
+                    .stroke(Color.blue, style: StrokeStyle(lineWidth: 4, lineCap: .round))
+                    .rotationEffect(.degrees(-90))
+                Text("\(remaining)")
+                    .font(.system(size: side * 0.13, weight: .semibold).monospacedDigit())
+            }
+            .frame(width: side * 0.34, height: side * 0.34)
+        case .finished:
+            if let estimate = model.estimate {
+                let parts = estimate.best.name.split(separator: " ")
+                VStack(spacing: 0) {
+                    Text(String(parts.first ?? ""))
+                        .font(.system(size: side * 0.15, weight: .bold))
+                    Text(String(parts.dropFirst().first ?? ""))
+                        .font(.system(size: side * 0.07))
+                        .foregroundStyle(.secondary)
+                }
+            } else {
+                Image(systemName: "mic.fill").font(.system(size: side * 0.13))
+            }
+        default:
+            Image(systemName: "mic.fill").font(.system(size: side * 0.13))
+        }
     }
 }
 
