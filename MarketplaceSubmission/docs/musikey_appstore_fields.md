@@ -2,14 +2,10 @@
 
 ## App Information
 **Name** (max 30)
-```text
 Musikey
-```
 
 **Subtitle** (max 30)
-```text
 Find the key of a song
-```
 
 **Primary category:** Music    **Secondary:** Education
 
@@ -23,12 +19,9 @@ Free. All countries, subject to the Digital Services Act answer below.
 ## Version page
 
 **Promotional text** (max 170)
-```text
 What key is that? Let Musikey listen for twenty seconds and see its best answer, a runner-up, and both marked on the circle of fifths. No account, no network.
-```
 
 **Description** (max 4000)
-```text
 Musikey listens to music for about twenty seconds and tells you which key it is in, for example G major or E minor. It runs on Apple Watch, iPhone and iPad.
 
 Tap Listen while music is playing. The guess updates as Musikey hears more, then it stops by itself and shows the result.
@@ -48,34 +41,23 @@ All analysis happens on your device. Audio is not recorded or saved, and nothing
 
 HOW GOOD IS IT?
 Key detection is an estimate, and Musikey will sometimes be wrong. Common near misses are closely related keys, such as the relative minor. Results depend on the music, the loudness and the room, and an iPhone generally does better than a watch. Our test results, by genre, are on the support page.
-```
 
 **Keywords** (max 100 bytes)
-```text
 key finder,tonality,circle of fifths,song,major,minor,musician,theory,pitch,jam,transpose,scale
-```
 
 **Support URL**
-```text
 https://dresl.org/Musikey/
-```
 
 **Marketing URL** (optional)
-```text
 https://dresl.org/Musikey/
-```
 
 **Privacy Policy URL**
-```text
 https://dresl.org/Musikey/privacy.html
-```
 
 **Version:** 1.0
 
 **Copyright**
-```text
 2026 Andreas Paepcke
-```
 
 ## App Privacy
 - Do you or your third-party partners collect data from this app? **No** ("Data Not Collected")
@@ -92,7 +74,6 @@ Apple asks whether you are a "trader" in the EU. For a free hobby app with no in
 **Contact:** your name, phone (+1 ...), paepcke2000@gmail.com
 
 **Notes** (max 4000 bytes)
-```text
 Musikey identifies the musical key of music playing nearby. There is no account, sign-in or purchase.
 
 HOW TO TEST
@@ -115,7 +96,6 @@ The app behaves the same in all regions. It is not in a regulated industry and c
 
 MUSIC IN THE VIDEOS
 Minuet in G major, BWV Anh. 114 (Petzold), recording by KasraR, Wikimedia Commons, CC BY-SA 3.0.
-```
 
 ## Screenshots (no transparency; 1 to 10 each)
 | Device | Size | How |

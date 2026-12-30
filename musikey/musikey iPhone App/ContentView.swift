@@ -8,6 +8,19 @@ struct ContentView: View {
     @State private var model = KeyFinderModel()
 
     var body: some View {
+        GeometryReader { geo in
+            content(circleSide: Self.circleSide(for: geo.size))
+        }
+        // Dark, so the circle stands out the same way on every device, whatever the system appearance is.
+        .preferredColorScheme(.dark)
+    }
+
+    /// 240 pt on a phone; on an iPad the circle grows with the screen, up to 560 pt.
+    private static func circleSide(for size: CGSize) -> CGFloat {
+        max(240, min(size.width * 0.7, size.height * 0.42, 560))
+    }
+
+    private func content(circleSide: CGFloat) -> some View {
         VStack(spacing: 24) {
             Spacer(minLength: 0)
 
@@ -31,7 +44,7 @@ struct ContentView: View {
                     .font(.subheadline)
                     .multilineTextAlignment(.center)
             default:
-                resultView
+                resultView(circleSide: circleSide)
             }
 
             Button {
@@ -57,8 +70,7 @@ struct ContentView: View {
             Spacer(minLength: 0)
         }
         .padding()
-        .frame(maxWidth: 520, maxHeight: .infinity)
-        .frame(maxWidth: .infinity)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
         .onChange(of: model.phase) { _, phase in
             // Keep the screen on while listening, so the phone doesn't lock mid-session.
             UIApplication.shared.isIdleTimerDisabled = (phase == .listening)
@@ -73,10 +85,10 @@ struct ContentView: View {
     }
 
     @ViewBuilder
-    private var resultView: some View {
+    private func resultView(circleSide: CGFloat) -> some View {
         if let estimate = model.estimate {
             Text(estimate.isConfident ? estimate.best.name : estimate.best.name + "?")
-                .font(.system(size: 64, weight: .bold))
+                .font(.system(size: 64 * min(circleSide / 240, 1.6), weight: .bold))
                 .foregroundStyle(estimate.isConfident ? Color.primary : Color.orange)
                 .minimumScaleFactor(0.5)
                 .lineLimit(1)
@@ -91,10 +103,10 @@ struct ContentView: View {
                 .foregroundStyle(.secondary)
         } else {
             Text(model.phase == .listening ? "Listening…" : "Play some music")
-                .font(.title3)
+                .font(.system(size: 20 * min(circleSide / 240, 1.6)))
                 .foregroundStyle(.secondary)
         }
-        let side: CGFloat = 240
+        let side = circleSide
         ZStack {
             CircleOfFifthsView(best: model.estimate?.best,
                                runnerUp: model.estimate?.runnerUp,
