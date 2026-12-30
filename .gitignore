@@ -98,3 +98,4 @@ tools/data/phone_recording/overnight.m4a
 tools/data/web_table.html
 *.afphoto~lock~
 *.mp4
+MarketplaceSubmission/*/[0-9]*/
