@@ -46,6 +46,7 @@ code{font-size:.9em;background:var(--tint);padding:.05rem .3rem;border-radius:4p
 figure.wide{margin:1.2rem 0 1.6rem}figure.wide img{border:1px solid var(--line);background:#fff}figure.wide img{max-width:42rem;display:block;margin:0 auto}
 .shots{display:flex;gap:1.2rem;flex-wrap:wrap;justify-content:center;align-items:flex-start;margin:1rem 0 1.6rem}.shots figure{flex:1 1 15rem;max-width:19rem}.shots figcaption{font-size:.85rem;color:#555;margin-top:.4rem;text-align:center}
 @media (max-width:700px){dl.outcomes{grid-template-columns:1fr}dl.outcomes dd{margin-bottom:.7rem}}
+.shots.demo video{display:block;width:100%;height:auto;border-radius:10px;background:#000;box-shadow:0 4px 18px rgba(32,28,90,.14)}.credit{font-size:.82rem;color:var(--muted);text-align:center}
 </style></head>
 <body>
 <header class="hero"><div class="in">
@@ -56,6 +57,24 @@ for example “G major” or “F♯ minor”, with a plain “unsure” when it
 <span class="status">In development · figures updated December 28, 2026</span></div>
 </div></header>
 <main>
+
+<h2>See it work</h2>
+<div class="shots demo">
+<figure><video controls playsinline preload="metadata" width="886" height="1920" aria-label="Demo of Musikey on an iPhone"
+poster="assets/musikey_iphone_demo_poster.jpg">
+<source src="assets/musikey_iphone_demo.mp4" type="video/mp4">
+<a href="assets/musikey_iphone_demo.mp4">Download the video</a>
+</video><figcaption>Musikey on an iPhone (screen recording).</figcaption></figure>
+<figure><video controls playsinline preload="metadata" width="1080" height="1920" aria-label="Demo of Musikey on an Apple Watch"
+poster="assets/musikey_watch_demo_poster.jpg">
+<source src="assets/musikey_watch_demo.mp4" type="video/mp4">
+<a href="assets/musikey_watch_demo.mp4">Download the video</a>
+</video><figcaption>Musikey on an Apple Watch.</figcaption></figure>
+</div>
+<p class="credit">Music in both videos: Minuet in G major, BWV Anh. 114 (Christian Petzold, long attributed to Bach),
+from <a href="https://commons.wikimedia.org/wiki/File:Minuet-G-Major-BWV-Anh-114.ogv">a recording by KasraR on Wikimedia Commons</a>,
+<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. It was played through a speaker, in excerpt, while the app listened.
+These two videos are shared under the same license.</p>
 
 <h2>What the app shows</h2>
 <p>While it listens, the app shows its current best guess and updates it twice a second. After twenty seconds it stops by itself and
