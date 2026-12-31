@@ -11,6 +11,9 @@ nonisolated final class KeyPipeline: @unchecked Sendable {
     // (seen as error -10868 in the iPad simulator).
     private var engine = AVAudioEngine()
     private let queue = DispatchQueue(label: "musikey.analysis")
+#if DEBUG
+    private var demoTask: Task<Void, Never>?       // screenshot mode only: see ScreenshotMode/ScreenshotAudio.swift
+#endif
 
     // Touched only on `queue`.
     private var analyzer: ChromaAnalyzer?
@@ -22,6 +25,12 @@ nonisolated final class KeyPipeline: @unchecked Sendable {
     /// `@concurrent`: runs off the main actor, so the audio-session calls cannot hang the UI.
     @concurrent
     func start(onUpdate: @escaping @Sendable (KeyEstimate?, Double) -> Void) async throws {
+#if DEBUG
+        if let url = ScreenshotAudio.fileURL {
+            try startFromFile(url, onUpdate: onUpdate)
+            return
+        }
+#endif
         let session = AVAudioSession.sharedInstance()
         // .measurement turns off the system's automatic gain / voice processing,
         // which would otherwise distort the spectrum we want to measure.
@@ -69,7 +78,38 @@ nonisolated final class KeyPipeline: @unchecked Sendable {
         try engine.start()
     }
 
+#if DEBUG
+    /// Screenshot mode: feed an audio file to the analyzer, paced in real time, instead of using the microphone.
+    private func startFromFile(_ url: URL, onUpdate: @escaping @Sendable (KeyEstimate?, Double) -> Void) throws {
+        let (samples, rate) = try ScreenshotAudio.loadMono(url, from: ScreenshotAudio.startSeconds)
+        queue.sync {
+            self.analyzer = ChromaAnalyzer(sampleRate: rate)
+            self.onUpdate = onUpdate
+            self.samplesSeen = 0
+            self.samplesAtLastReport = 0
+        }
+        let chunk = Int(rate * 0.2)
+        demoTask = Task.detached { [weak self] in
+            var index = 0
+            while index < samples.count, !Task.isCancelled {
+                let piece = Array(samples[index..<min(index + chunk, samples.count)])
+                index += chunk
+                self?.queue.async { self?.handle(piece) }
+                try? await Task.sleep(for: .milliseconds(200))
+            }
+        }
+    }
+#endif
+
     func stop() {
+#if DEBUG
+        if let task = demoTask {
+            task.cancel()
+            demoTask = nil
+            queue.sync { self.onUpdate = nil }
+            return
+        }
+#endif
         engine.inputNode.removeTap(onBus: 0)
         engine.stop()
         if #available(iOS 27.0, watchOS 27.0, *) {
