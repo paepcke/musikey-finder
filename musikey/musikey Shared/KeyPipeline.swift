@@ -7,7 +7,9 @@ import Foundation
 /// `nonisolated` matters here: the audio tap runs on a real-time audio thread, and a
 /// main-actor-isolated closure would trap at runtime if called from there.
 nonisolated final class KeyPipeline: @unchecked Sendable {
-    private let engine = AVAudioEngine()
+    // Replaced in start(), once the audio session is active: an engine built earlier can keep a stale input format
+    // (seen as error -10868 in the iPad simulator).
+    private var engine = AVAudioEngine()
     private let queue = DispatchQueue(label: "musikey.analysis")
 
     // Touched only on `queue`.
@@ -33,6 +35,7 @@ nonisolated final class KeyPipeline: @unchecked Sendable {
             try session.setActive(true)
         }
 
+        engine = AVAudioEngine()
         let input = engine.inputNode
         let format = input.outputFormat(forBus: 0)
         let sampleRate = format.sampleRate
